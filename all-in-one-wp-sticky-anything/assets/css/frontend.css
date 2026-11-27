@@ -1,8 +1,14 @@
 .ai1wpsa-fix-sticky.sticky {
   position: fixed !important;
   width: 100% !important;
+  top: var(--ai1wpsa-sticky-top, var(--wp-admin--admin-bar--height, 0px));
 }
 
+@media screen and (max-width: 600px) {
+  .ai1wpsa-fix-sticky.sticky {
+    top: var(--ai1wpsa-sticky-top, 0px);
+  }
+}
 .customize-partial-edit-shortcuts-shown.wp-theme-astra .ai1wpsa-fix-sticky.sticky {
   display: block;
 }

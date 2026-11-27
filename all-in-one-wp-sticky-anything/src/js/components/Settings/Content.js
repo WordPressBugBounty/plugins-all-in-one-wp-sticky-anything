@@ -1,3 +1,4 @@
+import PromoCard from "./PromoCard";
 import General from "./General";
 import StickySidebar from "./StickySidebar";
 import Tools from "./Tools";
@@ -98,6 +99,7 @@ export default function Content() {
             </div>
           )
         }
+        <PromoCard />
       </div>
 
       {active && typeof active.render === 'function' && active.render()}

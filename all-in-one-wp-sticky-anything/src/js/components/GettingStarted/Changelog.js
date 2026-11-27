@@ -1,6 +1,18 @@
 export default function Changelog() {
     const logs = [
         {
+            version: 'v1.2.2',
+            date: '27-11-2026',
+            new: [
+                wp.i18n.__('A Pricing page with the Pro plans and a Free vs Pro comparison. Hidden when Pro is active.', 'all-in-one-wp-sticky-anything'),
+                wp.i18n.__('An early-bird offer card under the settings tabs. Never shown with Pro active.', 'all-in-one-wp-sticky-anything'),
+            ],
+            fix: [
+                wp.i18n.__('Click to Call now shows on pages without a Table of Contents (a "SmartTOC is not defined" error stopped it).', 'all-in-one-wp-sticky-anything'),
+                wp.i18n.__('The sticky header no longer floats down the screen when a top bar or notice sits above it.', 'all-in-one-wp-sticky-anything'),
+            ],
+        },
+        {
             version: 'v1.2.1',
             date: '13-10-2026',
             new: [],

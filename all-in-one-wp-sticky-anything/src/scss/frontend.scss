@@ -2,6 +2,18 @@
   &.sticky {
     position: fixed !important;
     width: 100% !important;
+    // A fixed element with no `top` stays where it sat in the page flow, so any
+    // content above the header (a theme top bar, a notice) left a gap above it.
+    // Pin it to the top of the screen, below the WordPress admin bar when that
+    // is showing. `--ai1wpsa-sticky-top` lets other code set a different offset.
+    top: var(--ai1wpsa-sticky-top, var(--wp-admin--admin-bar--height, 0px));
+  }
+}
+
+// On phones the admin bar scrolls away with the page, so there is nothing to clear.
+@media screen and (max-width: 600px) {
+  .ai1wpsa-fix-sticky.sticky {
+    top: var(--ai1wpsa-sticky-top, 0px);
   }
 }
 

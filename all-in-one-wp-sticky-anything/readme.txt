@@ -4,7 +4,7 @@ Tags: sticky header, sticky menu, fixed sidebar, sticky sidebar, social icons
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ You don’t need to worry about performance or loading speed. The plugin is buil
 
 == ▶️ VIDEO OVERVIEW ==
 https://youtu.be/vH4RnLXz0G8
+
+= Sticky Anything Pro: Black Friday - Cyber Monday - Early Bird =
+
+https://youtu.be/ARNZgaOAzgc
 
 
 == 🔥 Key Features of All-in-One Sticky Anything ==
@@ -247,6 +251,12 @@ Please use the support forum.
 
 
 == Changelog ==
+= 1.2.2 (27-11-2026) =
+* **New:** A Pricing page with the Pro plans and a Free vs Pro comparison. Hidden when Pro is active.
+* **New:** An early-bird offer card under the settings tabs. Never shown with Pro active.
+* **Fix:** Click to Call now shows on pages without a Table of Contents (a "SmartTOC is not defined" error stopped it).
+* **Fix:** The sticky header no longer floats down the screen when a top bar or notice sits above it.
+
 = 1.2.1 (13-10-2026) =
 * **Update:** The Custom CSS option has been removed. Use Appearance > Customize > Additional CSS (or the Site Editor's Styles panel) instead.
 * **Fix:** Plugin admin assets (SweetAlert2 and the settings stylesheet) no longer load on every admin screen.

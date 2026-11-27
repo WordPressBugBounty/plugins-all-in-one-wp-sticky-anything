@@ -242,6 +242,12 @@ class Enqueue
             $data['pickerNonce'] = wp_create_nonce('ai1wpsa_picker');
             $data['postTypes']     = ai1wpsa_get_public_post_types();
             $data['contactForms'] = $this->get_contact_forms();
+            $data['promo']        = $this->get_promo();
+            $data['pricingUrl']   = Pricing::available() ? admin_url('admin.php?page=' . Pricing::SLUG) : '';
+
+            if (Pricing::available() && is_string($hook) && false !== strpos($hook, Pricing::SLUG)) {
+                $data['pricing'] = Pricing::data();
+            }
 
 			// Sticky Notes data
 			if( (bool) ai1wpsa_get_settings('stickyNotes', false) ){
@@ -270,6 +276,41 @@ class Enqueue
         }
 
         return apply_filters('ai1wpsa_localize_data', $data, $hook);
+    }
+
+    /**
+     * The early-bird offer shown as a card under the settings tabs. Only for the free plugin: anyone running the
+     * Pro add-on never sees it. The `ai1wpsa_promo` filter can change or switch it off.
+     *
+     * @return array active, id, percent, coupon.
+     */
+    private function get_promo() {
+        $promo = array(
+            'active'  => ! defined('AI1WPSA_PRO_VERSION'),
+            'id'      => 'early-bird-2026',
+            'percent' => 50,
+            // The code shown on the card; a click copies it, to be used at checkout.
+            'coupon'  => 'EARLYBIRD',
+        );
+
+        /**
+         * Filters the Pro offer card in the settings menu.
+         *
+         * @param array $promo {
+         *     @type bool   $active  Show the card.
+         *     @type string $id      Offer id.
+         *     @type int    $percent Discount shown, 0 to 100.
+         *     @type string $coupon  Coupon code shown on the button (letters, numbers, dash, underscore).
+         * }
+         */
+        $promo = (array) apply_filters('ai1wpsa_promo', $promo);
+
+        return array(
+            'active'  => ! empty($promo['active']),
+            'id'      => sanitize_key($promo['id'] ?? ''),
+            'percent' => max(0, min(100, (int) ($promo['percent'] ?? 0))),
+            'coupon'  => substr(preg_replace('/[^A-Za-z0-9_-]/', '', (string) ($promo['coupon'] ?? '')), 0, 32),
+        );
     }
 
     /**

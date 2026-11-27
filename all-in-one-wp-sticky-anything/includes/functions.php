@@ -276,28 +276,53 @@ function ai1wpsa_get_public_post_types()
     return $result;
 }
 
+/**
+ * Clear the cached Sticky Notes list.
+ *
+ * Call after any write to the notes table.
+ *
+ * @param int $user_id User whose cache to clear. Defaults to the current user.
+ * @return void
+ */
+function ai1wpsa_flush_notes_cache($user_id = 0)
+{
+    $user_id = $user_id ? absint($user_id) : get_current_user_id();
+
+    wp_cache_delete('user_' . $user_id, 'ai1wpsa_notes');
+}
+
 function ai1wpsa_get_notes()
 {
-    
     if (! current_user_can('read')) {
         return;
     }
-   
-    $notes     = [];
-        
-	global $wpdb;
-	$table = $wpdb->prefix . 'ai1wpsa_sticky_notes';
-	$rows  = $wpdb->get_results(
-		$wpdb->prepare(
-			"SELECT * FROM $table WHERE id_user = %d AND status = 0", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
-			get_current_user_id()
-		),
-		ARRAY_A
-	);
+
+    $user_id   = get_current_user_id();
+    $cache_key = 'user_' . $user_id;
+    $cached    = wp_cache_get($cache_key, 'ai1wpsa_notes');
+
+    if (false !== $cached) {
+        return $cached;
+    }
+
+    $notes = [];
+
+    global $wpdb;
+    $table = $wpdb->prefix . 'ai1wpsa_sticky_notes';
+    // The notes table is custom, so there is no core API to read it. The result is cached above and cleared by ai1wpsa_flush_notes_cache() after every write.
+    $rows  = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching
+        $wpdb->prepare(
+            "SELECT * FROM $table WHERE id_user = %d AND status = 0", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+            $user_id
+        ),
+        ARRAY_A
+    );
 
     if (is_array($rows)) {
         $notes = array_map('ai1wpsa_format_row', $rows);
     }
+
+    wp_cache_set($cache_key, $notes, 'ai1wpsa_notes', HOUR_IN_SECONDS);
 
     return $notes;
 }

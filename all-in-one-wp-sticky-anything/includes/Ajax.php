@@ -152,6 +152,7 @@ class Ajax {
             wp_send_json_error(array('message' => __('Could not create note.', 'all-in-one-wp-sticky-anything')), 500);
         }
 
+        ai1wpsa_flush_notes_cache();
         wp_send_json_success(array('id' => $wpdb->insert_id));
     }
 
@@ -210,6 +211,8 @@ class Ajax {
             array('%d', '%d')
         );
 
+        ai1wpsa_flush_notes_cache();
+
         if (false === $updated) {
             wp_send_json_error(array('message' => __('Could not update note.', 'all-in-one-wp-sticky-anything')), 500);
         }
@@ -245,6 +248,8 @@ class Ajax {
             ),
             array('%d', '%d')
         );
+
+        ai1wpsa_flush_notes_cache();
 
         if (false === $deleted) {
             wp_send_json_error(array('message' => __('Could not delete note.', 'all-in-one-wp-sticky-anything')), 500);
@@ -306,6 +311,7 @@ class Ajax {
             wp_send_json_error(array('message' => __('Could not duplicate note.', 'all-in-one-wp-sticky-anything')), 500);
         }
 
+        ai1wpsa_flush_notes_cache();
         $data['id'] = $wpdb->insert_id;
         wp_send_json_success(ai1wpsa_format_row($data));
     }
@@ -340,6 +346,8 @@ class Ajax {
             array('%d', '%s'),
             array('%d', '%d')
         );
+
+        ai1wpsa_flush_notes_cache();
 
         if (false === $updated) {
             wp_send_json_error(array('message' => __('Could not archive note.', 'all-in-one-wp-sticky-anything')), 500);

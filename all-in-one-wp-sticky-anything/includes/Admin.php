@@ -67,9 +67,24 @@ class Admin {
             array($this, 'render_ai1wpsa_getting_started'),
         );
 
+        // The Pricing screen is for free-only sites: with the Pro add-on active it is not registered at all.
+        $pricing_hook = '';
+
+        if (Pricing::available()) {
+            $pricing_hook = add_submenu_page(
+                $slug,
+                __('Pricing - All-in-One Sticky Anything', 'all-in-one-wp-sticky-anything'),
+                __('Pricing', 'all-in-one-wp-sticky-anything'),
+                $capability,
+                Pricing::SLUG,
+                array($this, 'render_ai1wpsa_pricing'),
+            );
+        }
+
         self::$screen_hooks = array_values(array_unique(array_filter(array(
             $settings_hook,
             $getting_started_hook,
+            $pricing_hook,
         ))));
     }
 
@@ -95,6 +110,10 @@ class Admin {
 
     public function render_ai1wpsa_getting_started() {
         echo '<div id="ai1wpsa-getting-started" class="ai1wpsa-getting-started"></div>';
+    }
+
+    public function render_ai1wpsa_pricing() {
+        echo '<div id="ai1wpsa-pricing" class="ai1wpsa-pricing"></div>';
     }
 
     /**

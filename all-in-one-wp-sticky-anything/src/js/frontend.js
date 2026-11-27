@@ -445,6 +445,11 @@
                 onActivate: null,
             });
 
+            // The script is only loaded on the chosen post types; on any other page there is nothing to start.
+            if ('undefined' === typeof SmartTOC) {
+                return;
+            }
+
             new SmartTOC(options).init();
 
         },

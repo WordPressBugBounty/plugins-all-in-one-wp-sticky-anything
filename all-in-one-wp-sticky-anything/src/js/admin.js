@@ -1,5 +1,6 @@
 import Settings from "./components/Settings";
 import GettingStarted from "./components/GettingStarted";
+import Pricing from "./components/Pricing";
 import Dashboard from "./includes/dashboard";
 
 import SettingsContext from "./Contexts/SettingsContext";
@@ -29,6 +30,15 @@ if (window.ai1wpsa) {
             Dashboard.init();
             app.initSettings();
             app.initGettingStarted();
+            app.initPricing();
+        },
+
+        initPricing: () => {
+            const element = document.getElementById('ai1wpsa-pricing');
+
+            if (element) {
+                ReactDOM.render(<Pricing />, element);
+            }
         },
 
         initSettings: () => {

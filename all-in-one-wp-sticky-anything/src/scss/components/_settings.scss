@@ -81,6 +81,115 @@
             height: 18px;
           }
         }
+
+        // The Pro early-bird offer under the tabs.
+        .ai1wpsa-promo {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          margin: 12px;
+          padding: 16px 14px 14px;
+          border-radius: 10px;
+          background: linear-gradient(145deg, #0f2447, #004bcb);
+          color: #fff;
+
+          // The tab menu shrinks with the screen, so the card gets smaller too, then goes on phone widths (the
+          // settings screen itself is not laid out for those).
+          @media (max-width: 900px) {
+            gap: 4px;
+            margin: 8px;
+            padding: 12px 10px 10px;
+
+            .ai1wpsa-promo__tag {
+              font-size: 10px;
+            }
+
+            .ai1wpsa-promo__big {
+              font-size: 22px;
+            }
+
+            .ai1wpsa-promo__text {
+              display: none;
+            }
+
+            .ai1wpsa-promo__button {
+              padding: 7px 8px;
+              font-size: 12px;
+              text-align: center;
+            }
+          }
+
+          @media (max-width: 600px) {
+            display: none;
+          }
+
+          .ai1wpsa-promo__code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 16px;
+            letter-spacing: 0.12em;
+          }
+
+          .ai1wpsa-promo__hint {
+            font-size: 11px;
+            font-weight: 600;
+            opacity: 0.75;
+          }
+
+          &__tag {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #ffd166;
+          }
+
+          &__big {
+            font-size: 34px;
+            line-height: 1.05;
+            font-weight: 800;
+          }
+
+          &__text {
+            font-size: 13px;
+            line-height: 1.4;
+            color: #dbe6fb;
+          }
+
+          &__button {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 6px;
+            padding: 8px 12px;
+            border: 2px dashed #0f2447;
+            border-radius: 8px;
+            background: #ffd166;
+            color: #0f2447;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+
+            &.is-copied {
+              background: #b8f0c8;
+            }
+
+            &:hover {
+              background: #ffdd8a;
+              color: #0f2447;
+            }
+
+            &:focus-visible {
+              outline: 2px solid #fff;
+              outline-offset: 2px;
+              box-shadow: none;
+            }
+          }
+        }
       }
 
       >.ai1wpsa-settings-content {
