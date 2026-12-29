@@ -69,7 +69,7 @@ class Ajax {
             wp_send_json_error(__('You do not have permission to get tables', 'all-in-one-wp-sticky-anything'));
         }
 
-        $data = ! empty($_POST['data']) ? ai1wpsa_sanitize_css_settings(ai1wpsa_sanitize_array(wp_unslash($_POST['data']))) : [];
+        $data = ! empty($_POST['data']) ? ai1wpsa_sanitize_css_settings(ai1wpsa_sanitize_array(wp_unslash($_POST['data']))) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- sanitized by ai1wpsa_sanitize_array()
 
         if (empty($data)) {
             wp_send_json_error();
@@ -146,7 +146,7 @@ class Ajax {
 
         $formats = array('%s', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%s', '%d', '%d', '%d', '%d', '%s', '%s');
 
-        $inserted = $wpdb->insert($table, $data, $formats);
+        $inserted = $wpdb->insert($table, $data, $formats); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- custom notes table; the cached list is cleared by ai1wpsa_flush_notes_cache()
 
         if (false === $inserted) {
             wp_send_json_error(array('message' => __('Could not create note.', 'all-in-one-wp-sticky-anything')), 500);
@@ -188,7 +188,7 @@ class Ajax {
         $left        = isset($_POST['left']) ? absint($_POST['left']) : 200;
         $z_index     = isset($_POST['z']) ? absint($_POST['z']) : 1000;
 
-        $updated = $wpdb->update(
+        $updated = $wpdb->update( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- custom notes table; the cached list is cleared by ai1wpsa_flush_notes_cache()
             $table,
             array(
                 'content'     => $content,
@@ -240,7 +240,7 @@ class Ajax {
             wp_send_json_error(array('message' => __('Missing note ID.', 'all-in-one-wp-sticky-anything')), 400);
         }
 
-        $deleted = $wpdb->delete(
+        $deleted = $wpdb->delete( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- custom notes table; the cached list is cleared by ai1wpsa_flush_notes_cache()
             $table,
             array(
                 'id' => $id,
@@ -273,7 +273,7 @@ class Ajax {
 
         $id     = isset($_POST['id']) ? absint($_POST['id']) : 0;
         $table  = $wpdb->prefix . 'ai1wpsa_sticky_notes';
-        $source = $id ? $wpdb->get_row(
+        $source = $id ? $wpdb->get_row( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- single read of the user's own note, custom table
             $wpdb->prepare(
                 "SELECT * FROM $table WHERE id = %d AND id_user = %d", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
                 $id,
@@ -305,7 +305,7 @@ class Ajax {
         );
 
         $formats  = array('%s', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%s', '%d', '%d', '%d', '%d', '%s', '%s');
-        $inserted = $wpdb->insert($table, $data, $formats);
+        $inserted = $wpdb->insert($table, $data, $formats); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- custom notes table; the cached list is cleared by ai1wpsa_flush_notes_cache()
 
         if (false === $inserted) {
             wp_send_json_error(array('message' => __('Could not duplicate note.', 'all-in-one-wp-sticky-anything')), 500);
@@ -336,7 +336,7 @@ class Ajax {
             wp_send_json_error(array('message' => __('Missing note ID.', 'all-in-one-wp-sticky-anything')), 400);
         }
 
-        $updated = $wpdb->update(
+        $updated = $wpdb->update( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- custom notes table; the cached list is cleared by ai1wpsa_flush_notes_cache()
             $table,
             array('status' => 1, 'updated_at' => current_time('mysql')),
             array(

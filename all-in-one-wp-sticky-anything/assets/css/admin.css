@@ -1684,13 +1684,6 @@
   margin: 8px 0 0;
   color: #50575e;
 }
-.ai1wpsa-pricing-wrap .ai1wpsa-pricing__more {
-  margin: 24px 0 0;
-}
-.ai1wpsa-pricing-wrap .ai1wpsa-pricing__more .ai1wpsa-pricing__button {
-  width: auto;
-  padding: 13px 24px;
-}
 
 .ai1wpsa-settings-menu .ai1wpsa-promo__link {
   display: block;
@@ -1719,6 +1712,7 @@
 .ai1wpsa-review-notice .notice-btns {
   margin-top: 10px;
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 .ai1wpsa-review-notice .notice-btns a {

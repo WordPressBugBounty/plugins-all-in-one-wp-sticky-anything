@@ -8518,7 +8518,16 @@ function BasicUsage() {
     "class": "settings-col"
   }, /*#__PURE__*/React.createElement("h2", null, wp.i18n.__('Fixed Widget')), /*#__PURE__*/React.createElement("p", null, wp.i18n.__('You can easily create a fixed (sticky) widget using the All-in-One WP Sticky Anything plugin. Just follow the steps below.', 'all-in-one-wp-sticky-anything')), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, wp.i18n.__('1. Go to your WordPress Dashboard → Appearance → Widgets.', 'all-in-one-wp-sticky-anything')), /*#__PURE__*/React.createElement("li", null, wp.i18n.__('2. If you are using the Block Editor, wrap the widget inside a Group block, then enable the Fixed Widget option from the Group settings in the right sidebar.', 'all-in-one-wp-sticky-anything')), /*#__PURE__*/React.createElement("li", null, wp.i18n.__('3. If you are using the Classic Editor, simply enable the Fixed Widget option and click the Save button.', 'all-in-one-wp-sticky-anything')), /*#__PURE__*/React.createElement("li", null, wp.i18n.__('4. Your sidebar widget will now remain fixed while scrolling.', 'all-in-one-wp-sticky-anything')))), /*#__PURE__*/React.createElement("div", {
     "class": "settings-col"
-  })), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement("iframe", {
+    width: "100%",
+    height: "315",
+    src: "https://www.youtube.com/embed/ZvacCQDD1WM",
+    title: "Fixed Widget in WordPress",
+    frameborder: "0",
+    allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
+    referrerpolicy: "strict-origin-when-cross-origin",
+    allowfullscreen: true
+  }))), /*#__PURE__*/React.createElement("div", {
     "class": "settings-row bg-10"
   }, /*#__PURE__*/React.createElement("div", {
     "class": "settings-col"
@@ -8589,6 +8598,11 @@ function BasicUsage() {
 ;// ./src/js/components/GettingStarted/Changelog.js
 function Changelog() {
   var logs = [{
+    version: 'v1.2.3',
+    date: '29-12-2026',
+    "new": [wp.i18n.__('The Fixed Widget now stops above the footer instead of covering it, and keeps its place when you resize the window.', 'all-in-one-wp-sticky-anything')],
+    fix: [wp.i18n.__('Block widgets such as Latest Comments no longer fail with "fixedWidget is not a valid property" in Appearance > Widgets, and can be set as a Fixed Widget.', 'all-in-one-wp-sticky-anything'), wp.i18n.__('The cookie banner now stays above the chat button, forms button and other sticky elements, so nothing covers Accept and Reject.', 'all-in-one-wp-sticky-anything'), wp.i18n.__('The Pricing page no longer has a button that goes nowhere.', 'all-in-one-wp-sticky-anything'), wp.i18n.__('The review notice no longer makes admin pages scroll sideways on phones.', 'all-in-one-wp-sticky-anything')]
+  }, {
     version: 'v1.2.2',
     date: '27-11-2026',
     "new": [wp.i18n.__('A Pricing page with the Pro plans and a Free vs Pro comparison. Hidden when Pro is active.', 'all-in-one-wp-sticky-anything'), wp.i18n.__('An early-bird offer card under the settings tabs. Never shown with Pro active.', 'all-in-one-wp-sticky-anything')],
@@ -9028,7 +9042,6 @@ function Pricing() {
     plans = data.plans,
     compare = data.compare,
     faq = data.faq,
-    url = data.url,
     guaranteeDays = data.guaranteeDays;
   return /*#__PURE__*/React.createElement("div", {
     className: "ai1wpsa-getting-started-wrap ai1wpsa-pricing-wrap"
@@ -9064,7 +9077,7 @@ function Pricing() {
       className: "is-strong"
     }, /*#__PURE__*/React.createElement(Tick, null), plan.sites), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement(Tick, null), Pricing_('All Pro features')), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement(Tick, null), Pricing_('Updates for 1 year')), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement(Tick, null), Pricing_('Priority support'))), /*#__PURE__*/React.createElement("a", {
       className: "ai1wpsa-pricing__button".concat(plan.featured ? '' : ' is-ghost'),
-      href: plan.checkout || url,
+      href: plan.checkout,
       target: "_blank",
       rel: "noopener noreferrer"
     }, Pricing_('Get Pro'), /*#__PURE__*/React.createElement("span", {
@@ -9100,16 +9113,7 @@ function Pricing() {
     return /*#__PURE__*/React.createElement("details", {
       key: i
     }, /*#__PURE__*/React.createElement("summary", null, row[0]), /*#__PURE__*/React.createElement("p", null, row[1]));
-  })), /*#__PURE__*/React.createElement("p", {
-    className: "ai1wpsa-pricing__more"
-  }, /*#__PURE__*/React.createElement("a", {
-    className: "ai1wpsa-pricing__button",
-    href: url,
-    target: "_blank",
-    rel: "noopener noreferrer"
-  }, Pricing_('See Pro on our site'), /*#__PURE__*/React.createElement("span", {
-    className: "screen-reader-text"
-  }, " ", Pricing_('(opens in a new tab)'))))));
+  }))));
 }
 ;// ./src/js/includes/dashboard.js
 var dashboard_$ = jQuery;

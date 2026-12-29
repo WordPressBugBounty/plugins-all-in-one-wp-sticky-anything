@@ -1,4 +1,7 @@
 /******/ (() => { // webpackBootstrap
+function _createForOfIteratorHelper(r, e) { var t = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (!t) { if (Array.isArray(r) || (t = _unsupportedIterableToArray(r)) || e && r && "number" == typeof r.length) { t && (r = t); var _n = 0, F = function F() {}; return { s: F, n: function n() { return _n >= r.length ? { done: !0 } : { done: !1, value: r[_n++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var o, a = !0, u = !1; return { s: function s() { t = t.call(r); }, n: function n() { var r = t.next(); return a = r.done, r; }, e: function e(r) { u = !0, o = r; }, f: function f() { try { a || null == t["return"] || t["return"](); } finally { if (u) throw o; } } }; }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
 ;
 (function ($) {
   var applyFilters = wp.hooks.applyFilters;
@@ -256,49 +259,128 @@
       var fixedWidgets = $('[data-ai1wpsa-fixed="true"]');
       if (!fixedWidgets.length) return;
       var widgets = fixedWidgets.closest('.widget');
-      var widgetData = [];
-      widgets.each(function (i) {
-        var $el = $(this);
-        widgetData[i] = {
-          el: $el,
-          width: $el.outerWidth(),
-          left: $el.offset().left
-        };
+      var GAP = 10;
+      var MIN_SCREEN_WIDTH = 992;
+
+      // A placeholder keeps the widget's space in the sidebar while it is fixed, so the page (and the
+      // footer) does not jump up the moment the widget leaves the layout.
+      var spacers = widgets.map(function () {
+        return $('<div class="ai1wpsa-fixed-spacer" aria-hidden="true"></div>').hide().insertAfter(this)[0];
       });
-      var widgetOffset = widgets.first().offset().top;
-      $(window).on('scroll', function () {
-        // disable on small screen
-        if ($(window).width() < 992) {
-          widgets.css({
-            position: '',
-            top: '',
-            left: '',
-            width: ''
-          });
+      var data = [];
+      var startTop = 0;
+      var topOffset = function topOffset() {
+        var _ai1wpsa$settings$fix, _ai1wpsa9;
+        var value = parseInt((_ai1wpsa$settings$fix = (_ai1wpsa9 = ai1wpsa) === null || _ai1wpsa9 === void 0 || (_ai1wpsa9 = _ai1wpsa9.settings) === null || _ai1wpsa9 === void 0 ? void 0 : _ai1wpsa9.fixedWidgetTopOffset) !== null && _ai1wpsa$settings$fix !== void 0 ? _ai1wpsa$settings$fix : 100, 10);
+        return isNaN(value) ? 100 : value;
+      };
+
+      // The element the widgets stop above. A theme can point this somewhere else with the
+      // `ai1wpsa_fixed_widget_stop_selectors` filter (an array of selectors, first match wins).
+      var getStopElement = function getStopElement() {
+        var selectors = applyFilters('ai1wpsa_fixed_widget_stop_selectors', ['#colophon', '.site-footer', '#site-footer', '#footer', 'body > footer', '[role="contentinfo"]', '.footer']);
+        var _iterator = _createForOfIteratorHelper(selectors),
+          _step;
+        try {
+          for (_iterator.s(); !(_step = _iterator.n()).done;) {
+            var selector = _step.value;
+            var el = document.querySelector(selector);
+            if (el && !el.contains(widgets[0])) {
+              return el;
+            }
+          }
+        } catch (err) {
+          _iterator.e(err);
+        } finally {
+          _iterator.f();
+        }
+        return null;
+      };
+      var reset = function reset() {
+        widgets.css({
+          position: '',
+          top: '',
+          left: '',
+          right: '',
+          width: ''
+        });
+        $(spacers).hide();
+      };
+      var measure = function measure() {
+        reset();
+        data = widgets.map(function () {
+          var $el = $(this);
+          return {
+            el: $el,
+            width: $el.outerWidth(),
+            height: $el.outerHeight(),
+            marginTop: $el.css('margin-top'),
+            marginBottom: $el.css('margin-bottom')
+          };
+        }).get();
+        startTop = widgets.first().offset().top;
+      };
+      var update = function update() {
+        // Off on small screens, where the sidebar sits below the content.
+        if ($(window).width() < MIN_SCREEN_WIDTH) {
+          reset();
           return;
         }
-        if ($(window).scrollTop() > widgetOffset) {
-          var _ai1wpsa$settings$fix, _ai1wpsa9;
-          var topOffset = parseInt((_ai1wpsa$settings$fix = (_ai1wpsa9 = ai1wpsa) === null || _ai1wpsa9 === void 0 || (_ai1wpsa9 = _ai1wpsa9.settings) === null || _ai1wpsa9 === void 0 ? void 0 : _ai1wpsa9.fixedWidgetTopOffset) !== null && _ai1wpsa$settings$fix !== void 0 ? _ai1wpsa$settings$fix : 100, 10);
-          widgetData.forEach(function (item) {
-            item.el.css({
-              position: 'fixed',
-              top: "".concat(topOffset, "px"),
-              left: 'auto',
-              right: 'auto',
-              width: item.width + 'px'
-            });
-            topOffset += item.el.outerHeight() + 10; // 10px gap
-          });
-        } else {
-          widgets.css({
-            position: '',
-            top: '',
-            left: '',
-            width: ''
-          });
+        var offset = topOffset();
+
+        // Still at its natural place.
+        if ($(window).scrollTop() < startTop - offset) {
+          reset();
+          return;
         }
-      });
+        var stackHeight = data.reduce(function (sum, item) {
+          return sum + item.height;
+        }, 0) + GAP * (data.length - 1);
+
+        // Taller than the screen: fixing it would cut off the bottom, so it scrolls with the page.
+        if (stackHeight > window.innerHeight - offset - GAP) {
+          reset();
+          return;
+        }
+
+        // Stop above the footer: slide up with the page once the footer comes into view.
+        var stopEl = getStopElement();
+        var limit = stopEl ? stopEl.getBoundingClientRect().top - GAP : Infinity;
+        var top = Math.min(offset, limit - stackHeight);
+        data.forEach(function (item, i) {
+          item.el.css({
+            position: 'fixed',
+            top: "".concat(top, "px"),
+            left: 'auto',
+            right: 'auto',
+            width: "".concat(item.width, "px")
+          });
+          // Same height and margins as the widget, so the space around it collapses exactly as before.
+          $(spacers[i]).css({
+            height: "".concat(item.height, "px"),
+            marginTop: item.marginTop,
+            marginBottom: item.marginBottom
+          }).show();
+          top += item.height + GAP;
+        });
+      };
+      var queued = false;
+      var schedule = function schedule() {
+        if (queued) return;
+        queued = true;
+        window.requestAnimationFrame(function () {
+          queued = false;
+          update();
+        });
+      };
+      var remeasure = function remeasure() {
+        measure();
+        update();
+      };
+      measure();
+      update();
+      $(window).on('scroll', schedule);
+      $(window).on('resize load', remeasure);
     },
     handleClicktoCall: function handleClicktoCall() {
       var _ai1wpsa$settings, _ai1wpsa10;

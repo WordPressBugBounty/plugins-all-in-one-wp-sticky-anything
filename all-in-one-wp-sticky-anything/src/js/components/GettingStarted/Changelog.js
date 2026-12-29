@@ -1,6 +1,19 @@
 export default function Changelog() {
     const logs = [
         {
+            version: 'v1.2.3',
+            date: '29-12-2026',
+            new: [
+                wp.i18n.__('The Fixed Widget now stops above the footer instead of covering it, and keeps its place when you resize the window.', 'all-in-one-wp-sticky-anything'),
+            ],
+            fix: [
+                wp.i18n.__('Block widgets such as Latest Comments no longer fail with "fixedWidget is not a valid property" in Appearance > Widgets, and can be set as a Fixed Widget.', 'all-in-one-wp-sticky-anything'),
+                wp.i18n.__('The cookie banner now stays above the chat button, forms button and other sticky elements, so nothing covers Accept and Reject.', 'all-in-one-wp-sticky-anything'),
+                wp.i18n.__('The Pricing page no longer has a button that goes nowhere.', 'all-in-one-wp-sticky-anything'),
+                wp.i18n.__('The review notice no longer makes admin pages scroll sideways on phones.', 'all-in-one-wp-sticky-anything'),
+            ],
+        },
+        {
             version: 'v1.2.2',
             date: '27-11-2026',
             new: [

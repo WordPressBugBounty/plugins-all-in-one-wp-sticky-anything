@@ -288,58 +288,129 @@
             if (!fixedWidgets.length) return;
 
             const widgets = fixedWidgets.closest('.widget');
+            const GAP = 10;
+            const MIN_SCREEN_WIDTH = 992;
 
-            const widgetData = [];
-
-            widgets.each(function (i) {
-                const $el = $(this);
-                widgetData[i] = {
-                    el: $el,
-                    width: $el.outerWidth(),
-                    left: $el.offset().left
-                };
+            // A placeholder keeps the widget's space in the sidebar while it is fixed, so the page (and the
+            // footer) does not jump up the moment the widget leaves the layout.
+            const spacers = widgets.map(function () {
+                return $('<div class="ai1wpsa-fixed-spacer" aria-hidden="true"></div>').hide().insertAfter(this)[0];
             });
 
-            const widgetOffset = widgets.first().offset().top;
+            let data = [];
+            let startTop = 0;
 
-            $(window).on('scroll', function () {
-                // disable on small screen
-                if ($(window).width() < 992) {
-                    widgets.css({
-                        position: '',
-                        top: '',
-                        left: '',
-                        width: ''
-                    });
+            const topOffset = () => {
+                const value = parseInt(ai1wpsa?.settings?.fixedWidgetTopOffset ?? 100, 10);
+
+                return isNaN(value) ? 100 : value;
+            };
+
+            // The element the widgets stop above. A theme can point this somewhere else with the
+            // `ai1wpsa_fixed_widget_stop_selectors` filter (an array of selectors, first match wins).
+            const getStopElement = () => {
+                const selectors = applyFilters('ai1wpsa_fixed_widget_stop_selectors', [
+                    '#colophon',
+                    '.site-footer',
+                    '#site-footer',
+                    '#footer',
+                    'body > footer',
+                    '[role="contentinfo"]',
+                    '.footer',
+                ]);
+
+                for (const selector of selectors) {
+                    const el = document.querySelector(selector);
+
+                    if (el && !el.contains(widgets[0])) {
+                        return el;
+                    }
+                }
+
+                return null;
+            };
+
+            const reset = () => {
+                widgets.css({ position: '', top: '', left: '', right: '', width: '' });
+                $(spacers).hide();
+            };
+
+            const measure = () => {
+                reset();
+
+                data = widgets.map(function () {
+                    const $el = $(this);
+
+                    return {
+                        el: $el,
+                        width: $el.outerWidth(),
+                        height: $el.outerHeight(),
+                        marginTop: $el.css('margin-top'),
+                        marginBottom: $el.css('margin-bottom'),
+                    };
+                }).get();
+
+                startTop = widgets.first().offset().top;
+            };
+
+            const update = () => {
+                // Off on small screens, where the sidebar sits below the content.
+                if ($(window).width() < MIN_SCREEN_WIDTH) {
+                    reset();
                     return;
                 }
 
-                if ($(window).scrollTop() > widgetOffset) {
+                const offset = topOffset();
 
-                    let topOffset = parseInt(ai1wpsa?.settings?.fixedWidgetTopOffset ?? 100, 10);
-
-                    widgetData.forEach(item => {
-                        item.el.css({
-                            position: 'fixed',
-                            top: `${topOffset}px`,
-                            left: 'auto',
-                            right: 'auto',
-                            width: item.width + 'px'
-                        });
-
-                        topOffset += item.el.outerHeight() + 10; // 10px gap
-                    });
-
-                } else {
-                    widgets.css({
-                        position: '',
-                        top: '',
-                        left: '',
-                        width: ''
-                    });
+                // Still at its natural place.
+                if ($(window).scrollTop() < startTop - offset) {
+                    reset();
+                    return;
                 }
-            });
 
+                const stackHeight = data.reduce((sum, item) => sum + item.height, 0) + GAP * (data.length - 1);
+
+                // Taller than the screen: fixing it would cut off the bottom, so it scrolls with the page.
+                if (stackHeight > window.innerHeight - offset - GAP) {
+                    reset();
+                    return;
+                }
+
+                // Stop above the footer: slide up with the page once the footer comes into view.
+                const stopEl = getStopElement();
+                const limit = stopEl ? stopEl.getBoundingClientRect().top - GAP : Infinity;
+                let top = Math.min(offset, limit - stackHeight);
+
+                data.forEach((item, i) => {
+                    item.el.css({ position: 'fixed', top: `${top}px`, left: 'auto', right: 'auto', width: `${item.width}px` });
+                    // Same height and margins as the widget, so the space around it collapses exactly as before.
+                    $(spacers[i]).css({ height: `${item.height}px`, marginTop: item.marginTop, marginBottom: item.marginBottom }).show();
+                    top += item.height + GAP;
+                });
+            };
+
+            let queued = false;
+
+            const schedule = () => {
+                if (queued) return;
+
+                queued = true;
+                window.requestAnimationFrame(() => {
+                    queued = false;
+                    update();
+                });
+            };
+
+            const remeasure = () => {
+                measure();
+                update();
+            };
+
+            measure();
+            update();
+
+            $(window).on('scroll', schedule);
+            $(window).on('resize load', remeasure);
         },
 
         handleClicktoCall: () => {

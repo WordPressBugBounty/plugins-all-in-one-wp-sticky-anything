@@ -31,7 +31,7 @@ export default function Pricing() {
         return null;
     }
 
-    const { currency, plans, compare, faq, url, guaranteeDays } = data;
+    const { currency, plans, compare, faq, guaranteeDays } = data;
 
     return (
         <div className="ai1wpsa-getting-started-wrap ai1wpsa-pricing-wrap">
@@ -75,7 +75,7 @@ export default function Pricing() {
                                     <li><Tick />{__('Priority support')}</li>
                                 </ul>
 
-                                <a className={`ai1wpsa-pricing__button${plan.featured ? '' : ' is-ghost'}`} href={plan.checkout || url} target="_blank" rel="noopener noreferrer">
+                                <a className={`ai1wpsa-pricing__button${plan.featured ? '' : ' is-ghost'}`} href={plan.checkout} target="_blank" rel="noopener noreferrer">
                                     {__('Get Pro')}
                                     <span className="screen-reader-text"> {plan.name} {__('(opens in a new tab)')}</span>
                                 </a>
@@ -121,13 +121,6 @@ export default function Pricing() {
                         </details>
                     ))}
                 </div>
-
-                <p className="ai1wpsa-pricing__more">
-                    <a className="ai1wpsa-pricing__button" href={url} target="_blank" rel="noopener noreferrer">
-                        {__('See Pro on our site')}
-                        <span className="screen-reader-text"> {__('(opens in a new tab)')}</span>
-                    </a>
-                </p>
             </div>
         </div>
     );

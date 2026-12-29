@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: All-in-One Sticky Anything – Click to Call, Fixed Widget, Sticky Header, Menu & Sidebar 1.2.2\n"
+"Project-Id-Version: All-in-One Sticky Anything – Click to Call, Fixed Widget, Sticky Header, Menu & Sidebar 1.2.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/all-in-one-wp-sticky-anything\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-27T12:26:30+00:00\n"
+"POT-Creation-Date: 2026-12-29T04:43:54+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: all-in-one-wp-sticky-anything\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: all-in-one-wp-sticky-anything.php
-msgid "https://wordpress.org/plugins/all-in-one-all-in-one-wp-sticky-anything"
+msgid "https://wordpress.org/plugins/all-in-one-wp-sticky-anything"
 msgstr ""
 
 #. Description of the plugin
@@ -41,9 +41,9 @@ msgid "https://profiles.wordpress.org/monzuralam"
 msgstr ""
 
 #: includes/Admin.php:44
-#: assets/js/admin.js:2718
-#: assets/js/admin.js:2721
-#: assets/js/admin.js:4164
+#: assets/js/admin.js:2732
+#: assets/js/admin.js:2735
+#: assets/js/admin.js:4168
 msgid "All-in-One WP Sticky Anything"
 msgstr ""
 
@@ -142,7 +142,7 @@ msgid "Settings to configure Sticky Anything on your website."
 msgstr ""
 
 #: includes/Customizer.php:33
-#: assets/js/admin.js:2833
+#: assets/js/admin.js:2847
 msgid "Sticky Header"
 msgstr ""
 
@@ -156,7 +156,7 @@ msgstr ""
 
 #: includes/Customizer.php:75
 #: includes/Elementor.php:51
-#: assets/js/admin.js:2569
+#: assets/js/admin.js:2583
 msgid "Z-Index"
 msgstr ""
 
@@ -164,26 +164,26 @@ msgstr ""
 msgid "Enable"
 msgstr ""
 
-#: includes/Hooks.php:272
-#: assets/js/admin.js:4374
+#: includes/Hooks.php:274
+#: assets/js/admin.js:4378
 msgid "We use cookies to improve your experience on our site. By using our site, you consent to cookies."
 msgstr ""
 
-#: includes/Hooks.php:277
-#: assets/js/admin.js:4385
+#: includes/Hooks.php:279
+#: assets/js/admin.js:4389
 msgid "Accept"
 msgstr ""
 
-#: includes/Hooks.php:283
-#: assets/js/admin.js:4390
+#: includes/Hooks.php:285
+#: assets/js/admin.js:4394
 msgid "Reject"
 msgstr ""
 
-#: includes/Hooks.php:445
-#: assets/js/admin.js:2823
-#: assets/js/admin.js:3578
-#: assets/js/admin.js:3703
-#: assets/js/block-editor.js:40
+#: includes/Hooks.php:447
+#: assets/js/admin.js:2837
+#: assets/js/admin.js:3582
+#: assets/js/admin.js:3707
+#: assets/js/block-editor.js:43
 msgid "Fixed Widget"
 msgstr ""
 
@@ -285,12 +285,12 @@ msgid "Click to Call button"
 msgstr ""
 
 #: includes/Pricing.php:63
-#: assets/js/admin.js:8917
+#: assets/js/admin.js:8921
 msgid "Table of Contents"
 msgstr ""
 
 #: includes/Pricing.php:64
-#: assets/js/admin.js:2858
+#: assets/js/admin.js:2872
 msgid "Admin Sticky Notes"
 msgstr ""
 
@@ -367,7 +367,7 @@ msgid "Email Report (daily, weekly or monthly summary)"
 msgstr ""
 
 #: includes/Pricing.php:77
-#: assets/js/admin.js:2569
+#: assets/js/admin.js:2583
 msgid "Custom CSS"
 msgstr ""
 
@@ -408,7 +408,7 @@ msgid "Yes. If Pro is not right for you, ask for a refund within the guarantee p
 msgstr ""
 
 #: assets/js/admin.js:2375
-#: assets/js/admin.js:2669
+#: assets/js/admin.js:2683
 msgid "Basic Usage"
 msgstr ""
 
@@ -460,5400 +460,5420 @@ msgstr ""
 msgid "4. Your sidebar widget will now remain fixed while scrolling."
 msgstr ""
 
-#: assets/js/admin.js:2393
+#: assets/js/admin.js:2402
 msgid "You can make Sticky Header easily by All-in-one WP Sticky Anyting. You need to do some step for it."
 msgstr ""
 
-#: assets/js/admin.js:2393
+#: assets/js/admin.js:2402
 msgid "1. Go to WordPress Dashboard > Sticky Anything > Settings > General"
 msgstr ""
 
-#: assets/js/admin.js:2393
+#: assets/js/admin.js:2402
 msgid "2. In the \"Sticky Class\" field, enter the CSS selector of your header. Must you need to provide a valid css class or id selector. example: .header"
 msgstr ""
 
-#: assets/js/admin.js:2393
+#: assets/js/admin.js:2402
 msgid "3. If sticky header z-index issue on scroll, then you need to configure the \"Z-index\" field. Write the max big integer value. ex: 9999999"
 msgstr ""
 
-#: assets/js/admin.js:2393
+#: assets/js/admin.js:2402
 msgid "4. Now you can click save button on the header."
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "You can create a Sticky Header in Elementor without extra plugins. Just follow these steps:"
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "1. Open any page with Elementor editor."
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "2. Select the container or section you want to make sticky."
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "3. Go to the \"Advanced\" tab in the Elementor panel."
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "4. Scroll down to the \"Sticky Anything\" section and enable the \"Sticky\" option."
 msgstr ""
 
-#: assets/js/admin.js:2399
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2408
+#: assets/js/admin.js:2423
 msgid "6. Adjust \"Z-index\" if needed to control the stacking order."
 msgstr ""
 
-#: assets/js/admin.js:2399
+#: assets/js/admin.js:2408
 msgid "7. Update/Publish the page to apply the changes."
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "You can create a Sticky Header via Customizer without any hussle. Just follow these steps:"
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "1. Navigate Appearance > Customize."
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "2. Navigate to the \"Sticky Anything\" section."
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "3. Navigate to the \"Sticky Header\" section."
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "4. Enable the \"Sticky Header\" option."
 msgstr ""
 
-#: assets/js/admin.js:2414
+#: assets/js/admin.js:2423
 msgid "7. Click the Publish bytton on the customizer."
 msgstr ""
 
-#: assets/js/admin.js:2429
-#: assets/js/admin.js:2435
+#: assets/js/admin.js:2438
+#: assets/js/admin.js:2444
 msgid "You can make Sticky Social Icons easily by All-in-one WP Sticky Anyting. You need to do some step for it."
 msgstr ""
 
-#: assets/js/admin.js:2429
+#: assets/js/admin.js:2438
 msgid "1. Go to WordPress Dashboard → Sticky Anything → Settings → Social Icons."
 msgstr ""
 
-#: assets/js/admin.js:2429
+#: assets/js/admin.js:2438
 msgid "2. Enable the \"Sticky Social Icons\" option."
 msgstr ""
 
-#: assets/js/admin.js:2429
+#: assets/js/admin.js:2438
 msgid "3. Customize the social icons settings to your preference."
 msgstr ""
 
-#: assets/js/admin.js:2429
+#: assets/js/admin.js:2438
 msgid "4. Click \"Add Icon\" to insert social icons, then configure the icon and URL."
 msgstr ""
 
-#: assets/js/admin.js:2429
-#: assets/js/admin.js:2435
-#: assets/js/admin.js:2441
+#: assets/js/admin.js:2438
+#: assets/js/admin.js:2444
+#: assets/js/admin.js:2450
 msgid "5. Click the \"Save\" button at the top to apply your changes."
 msgstr ""
 
-#: assets/js/admin.js:2435
+#: assets/js/admin.js:2444
 msgid "1. Go to WordPress Dashboard → Sticky Anything → Settings → Sticky Cookie Consent."
 msgstr ""
 
-#: assets/js/admin.js:2435
+#: assets/js/admin.js:2444
 msgid "2. Enable the \"Sticky Cookie Consent\" option."
 msgstr ""
 
-#: assets/js/admin.js:2435
+#: assets/js/admin.js:2444
 msgid "3. Customize the cookie consent message, button text & style."
 msgstr ""
 
-#: assets/js/admin.js:2441
-#: assets/js/admin.js:2854
+#: assets/js/admin.js:2450
+#: assets/js/admin.js:2868
 msgid "Display a sticky table of contents to help users navigate your content."
 msgstr ""
 
-#: assets/js/admin.js:2441
+#: assets/js/admin.js:2450
 msgid "1. Go to WordPress Dashboard → Sticky Anything → Settings → Sticky Table of Contents."
 msgstr ""
 
-#: assets/js/admin.js:2441
+#: assets/js/admin.js:2450
 msgid "2. Enable the \"Table of Contents\" option."
 msgstr ""
 
-#: assets/js/admin.js:2441
+#: assets/js/admin.js:2450
 msgid "3. Enable the \"Sticky\" option."
 msgstr ""
 
-#: assets/js/admin.js:2441
+#: assets/js/admin.js:2450
 msgid "4. Customize the table of contents settings to your preference."
 msgstr ""
 
-#: assets/js/admin.js:2447
+#: assets/js/admin.js:2456
 msgid "You can make any sticky element or sidebar easily on your WordPress website by All-in-one WP Sticky Anyting. Integration is super easy. You need add a class on your target element. ex: sticky."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "Setting up a sticky sidebar on your WordPress site is simple with the All-in-One WP Sticky Anything plugin. Just follow these steps to get started:"
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "1. Go to your WordPress Dashboard. Navigate to: Sticky Anything > Settings > Sticky Sidebar."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "2. Enable the Sticky Sidebar. Toggle the option to enable the sticky sidebar functionality."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "3. Enter the Sidebar Selector. This is the class or ID of the sidebar you want to make sticky. Since it varies depending on your theme, right-click on your sidebar in the browser and select Inspect. Copy the relevant selector name (e.g., .sidebar or #secondary) and paste it into the Sidebar Selector field."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "4. Enter the Sidebar Container Selector. This is the outer container that holds the sidebar. Again, inspect the element in your browser and copy the correct selector. Paste it into the Sidebar Container Selector field."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "5. Adjust additonal settings based on your needs."
 msgstr ""
 
-#: assets/js/admin.js:2453
+#: assets/js/admin.js:2462
 msgid "6. Now you can click save button on the header."
 msgstr ""
 
-#: assets/js/admin.js:2474
+#: assets/js/admin.js:2483
+msgid "The Fixed Widget now stops above the footer instead of covering it, and keeps its place when you resize the window."
+msgstr ""
+
+#: assets/js/admin.js:2484
+msgid "Block widgets such as Latest Comments no longer fail with \"fixedWidget is not a valid property\" in Appearance > Widgets, and can be set as a Fixed Widget."
+msgstr ""
+
+#: assets/js/admin.js:2484
+msgid "The cookie banner now stays above the chat button, forms button and other sticky elements, so nothing covers Accept and Reject."
+msgstr ""
+
+#: assets/js/admin.js:2484
+msgid "The Pricing page no longer has a button that goes nowhere."
+msgstr ""
+
+#: assets/js/admin.js:2484
+msgid "The review notice no longer makes admin pages scroll sideways on phones."
+msgstr ""
+
+#: assets/js/admin.js:2488
 msgid "A Pricing page with the Pro plans and a Free vs Pro comparison. Hidden when Pro is active."
 msgstr ""
 
-#: assets/js/admin.js:2474
+#: assets/js/admin.js:2488
 msgid "An early-bird offer card under the settings tabs. Never shown with Pro active."
 msgstr ""
 
-#: assets/js/admin.js:2475
+#: assets/js/admin.js:2489
 msgid "Click to Call now shows on pages without a Table of Contents (a \"SmartTOC is not defined\" error stopped it)."
 msgstr ""
 
-#: assets/js/admin.js:2475
+#: assets/js/admin.js:2489
 msgid "The sticky header no longer floats down the screen when a top bar or notice sits above it."
 msgstr ""
 
-#: assets/js/admin.js:2480
+#: assets/js/admin.js:2494
 msgid "Plugin admin assets (SweetAlert2 and the settings stylesheet) no longer load on every admin screen."
 msgstr ""
 
-#: assets/js/admin.js:2480
+#: assets/js/admin.js:2494
 msgid "Colors, sizes and selectors printed into inline CSS (sticky header, social icons, cookie consent) are now validated against strict allowlists to prevent CSS injection."
 msgstr ""
 
-#: assets/js/admin.js:2480
+#: assets/js/admin.js:2494
 msgid "Sticky Notes table is now compatible with MySQL 5.5 and the install routine no longer runs on every admin page load."
 msgstr ""
 
-#: assets/js/admin.js:2481
+#: assets/js/admin.js:2495
 msgid "The Custom CSS option has been removed. Use Appearance > Customize > Additional CSS instead."
 msgstr ""
 
-#: assets/js/admin.js:2486
+#: assets/js/admin.js:2500
 msgid "Pro only settings are no longer restricted in the free plugin."
 msgstr ""
 
-#: assets/js/admin.js:2491
+#: assets/js/admin.js:2505
 msgid "Introduced the Sticky Scroll Offset setting for the Sticky Header."
 msgstr ""
 
-#: assets/js/admin.js:2491
+#: assets/js/admin.js:2505
 msgid "Introduced the Shrink Header on Sticky setting (Experimental) for the Sticky Header."
 msgstr ""
 
-#: assets/js/admin.js:2491
+#: assets/js/admin.js:2505
 msgid "Introduced the Logo Swap on Sticky setting for the Sticky Header."
 msgstr ""
 
-#: assets/js/admin.js:2495
+#: assets/js/admin.js:2509
 msgid "Sticky Header Background color, gradient (Pro), or image (Pro) added."
 msgstr ""
 
-#: assets/js/admin.js:2495
+#: assets/js/admin.js:2509
 msgid "\"Pick Header on Page\" — click your header on your live site to auto-fill the Sticky Class selector."
 msgstr ""
 
-#: assets/js/admin.js:2496
+#: assets/js/admin.js:2510
 msgid "Sticky header no longer lags/blinks while scrolling; removed the \"Fix Sticky\" toggle."
 msgstr ""
 
-#: assets/js/admin.js:2500
+#: assets/js/admin.js:2514
 msgid "Introduce Admin Sticky Notes"
 msgstr ""
 
-#: assets/js/admin.js:2505
+#: assets/js/admin.js:2519
 msgid "Disable Sticky on Mobile setting added on the General settings(PRO)."
 msgstr ""
 
-#: assets/js/admin.js:2505
+#: assets/js/admin.js:2519
 msgid "Introduce Sticky Forms (Pro)."
 msgstr ""
 
-#: assets/js/admin.js:2506
+#: assets/js/admin.js:2520
 msgid "Custom CSS containing quotes was being mangled on output."
 msgstr ""
 
-#: assets/js/admin.js:2510
+#: assets/js/admin.js:2524
 msgid "Delete Data on Uninstall."
 msgstr ""
 
-#: assets/js/admin.js:2514
+#: assets/js/admin.js:2528
 msgid "Click to call button style."
 msgstr ""
 
-#: assets/js/admin.js:2515
+#: assets/js/admin.js:2529
 msgid "Expiry and Reject Redirect settings added on the Cookie Consent."
 msgstr ""
 
-#: assets/js/admin.js:2519
+#: assets/js/admin.js:2533
 msgid "Introduce Sticky Table of Contents(toc)."
 msgstr ""
 
-#: assets/js/admin.js:2523
+#: assets/js/admin.js:2537
 msgid "Introduce Click to Call."
 msgstr ""
 
-#: assets/js/admin.js:2527
+#: assets/js/admin.js:2541
 msgid "Introduce Fixed Widget."
 msgstr ""
 
-#: assets/js/admin.js:2528
+#: assets/js/admin.js:2542
 msgid "Settings sync on the multiple devices."
 msgstr ""
 
-#: assets/js/admin.js:2532
+#: assets/js/admin.js:2546
 msgid "Introduce Sticky Cookie Consent."
 msgstr ""
 
-#: assets/js/admin.js:2533
+#: assets/js/admin.js:2547
 msgid "WordPress 6.9 Compatibility."
 msgstr ""
 
-#: assets/js/admin.js:2537
+#: assets/js/admin.js:2551
 msgid "Introduce Sticky Social Icons."
 msgstr ""
 
-#: assets/js/admin.js:2541
+#: assets/js/admin.js:2555
 msgid "Introduce Customizer support for Astra, Blocksy, GeneratePress, Kadence, Neve, OceanWP, Storefront, and Zakra themes."
 msgstr ""
 
-#: assets/js/admin.js:2545
+#: assets/js/admin.js:2559
 msgid "Astra theme compatibility."
 msgstr ""
 
-#: assets/js/admin.js:2549
+#: assets/js/admin.js:2563
 msgid "Introduce Elementor Page Builder Sticky Option."
 msgstr ""
 
-#: assets/js/admin.js:2553
+#: assets/js/admin.js:2567
 msgid "New Option to Fix Sticky Header."
 msgstr ""
 
-#: assets/js/admin.js:2557
+#: assets/js/admin.js:2571
 msgid "Fixed close icon."
 msgstr ""
 
-#: assets/js/admin.js:2561
+#: assets/js/admin.js:2575
 msgid "Introduce Sticky Sidebar."
 msgstr ""
 
-#: assets/js/admin.js:2565
+#: assets/js/admin.js:2579
 msgid "Migrate old data."
 msgstr ""
 
-#: assets/js/admin.js:2569
+#: assets/js/admin.js:2583
 msgid "Reset Settings"
 msgstr ""
 
-#: assets/js/admin.js:2570
+#: assets/js/admin.js:2584
 msgid "Improved Dashboard"
 msgstr ""
 
-#: assets/js/admin.js:2574
+#: assets/js/admin.js:2588
 msgid "Initial Version"
 msgstr ""
 
-#: assets/js/admin.js:2584
-#: assets/js/admin.js:2677
+#: assets/js/admin.js:2598
+#: assets/js/admin.js:2691
 msgid "Changelog"
 msgstr ""
 
-#: assets/js/admin.js:2586
+#: assets/js/admin.js:2600
 msgid "Check out the latest change logs."
 msgstr ""
 
-#: assets/js/admin.js:2600
+#: assets/js/admin.js:2614
 msgid "New Features"
 msgstr ""
 
-#: assets/js/admin.js:2608
+#: assets/js/admin.js:2622
 msgid "Fixs"
 msgstr ""
 
-#: assets/js/admin.js:2616
+#: assets/js/admin.js:2630
 msgid "Enhancements"
 msgstr ""
 
-#: assets/js/admin.js:2665
-#: assets/js/admin.js:2867
+#: assets/js/admin.js:2679
+#: assets/js/admin.js:2881
 msgid "Introduction"
 msgstr ""
 
-#: assets/js/admin.js:2673
-#: assets/js/admin.js:2775
+#: assets/js/admin.js:2687
+#: assets/js/admin.js:2789
 msgid "Help"
 msgstr ""
 
-#: assets/js/admin.js:2721
+#: assets/js/admin.js:2735
 msgid "All-in-One WP Sticky Anything on Scroll plugin allows to you make any elements sticky or sticky Header on your website."
 msgstr ""
 
-#: assets/js/admin.js:2746
+#: assets/js/admin.js:2760
 msgid "Just use .sticky class."
 msgstr ""
 
-#: assets/js/admin.js:2749
+#: assets/js/admin.js:2763
 msgid "Open any page with Elementor → Select a container or section → Go to the `Advanced Tab` → `Sticky Anything` Settings."
 msgstr ""
 
-#: assets/js/admin.js:2752
+#: assets/js/admin.js:2766
 msgid "No."
 msgstr ""
 
-#: assets/js/admin.js:2755
+#: assets/js/admin.js:2769
 msgid "Popular classic themes such as Astra, Blocksy, GeneratePress, Kadence, Neve, OceanWP, Storefront, and Zakra provide seamless Sticky Header compatibility."
 msgstr ""
 
-#: assets/js/admin.js:2758
+#: assets/js/admin.js:2772
 msgid "Just remove class from settings."
 msgstr ""
 
-#: assets/js/admin.js:2796
+#: assets/js/admin.js:2810
 msgid "Please use the support forum."
 msgstr ""
 
-#: assets/js/admin.js:2818
-#: assets/js/admin.js:3276
-#: assets/js/admin.js:3571
+#: assets/js/admin.js:2832
+#: assets/js/admin.js:3280
+#: assets/js/admin.js:3575
 msgid "Click to Call"
 msgstr ""
 
-#: assets/js/admin.js:2819
+#: assets/js/admin.js:2833
 msgid "Add a click-to-call button to your website to make it more user-friendly."
 msgstr ""
 
-#: assets/js/admin.js:2824
+#: assets/js/admin.js:2838
 msgid "Easily make your sidebar widgets sticky to enhance user engagement and accessibility."
 msgstr ""
 
-#: assets/js/admin.js:2828
+#: assets/js/admin.js:2842
 msgid "Sticky Element"
 msgstr ""
 
-#: assets/js/admin.js:2829
+#: assets/js/admin.js:2843
 msgid "Choose any element on your site to make it sticky as users scroll."
 msgstr ""
 
-#: assets/js/admin.js:2834
+#: assets/js/admin.js:2848
 msgid "Keep your header visible while scrolling for better navigation and branding."
 msgstr ""
 
-#: assets/js/admin.js:2838
-#: assets/js/admin.js:3585
-#: assets/js/admin.js:4921
+#: assets/js/admin.js:2852
+#: assets/js/admin.js:3589
+#: assets/js/admin.js:4925
 msgid "Sticky Sidebar"
 msgstr ""
 
-#: assets/js/admin.js:2839
+#: assets/js/admin.js:2853
 msgid "Make your sidebar stay in view as visitors scroll through your content."
 msgstr ""
 
-#: assets/js/admin.js:2843
-#: assets/js/admin.js:3592
-#: assets/js/admin.js:8603
+#: assets/js/admin.js:2857
+#: assets/js/admin.js:3596
+#: assets/js/admin.js:8607
 msgid "Sticky Social Icons"
 msgstr ""
 
-#: assets/js/admin.js:2844
+#: assets/js/admin.js:2858
 msgid "Display your social media icons on your site and make them sticky as users scroll."
 msgstr ""
 
-#: assets/js/admin.js:2848
-#: assets/js/admin.js:3599
-#: assets/js/admin.js:4433
+#: assets/js/admin.js:2862
+#: assets/js/admin.js:3603
+#: assets/js/admin.js:4437
 msgid "Sticky Cookie Consent"
 msgstr ""
 
-#: assets/js/admin.js:2849
+#: assets/js/admin.js:2863
 msgid "Make your cookie consent banner sticky to ensure compliance and visibility."
 msgstr ""
 
-#: assets/js/admin.js:2853
+#: assets/js/admin.js:2867
 msgid "Sticky Table of Contents"
 msgstr ""
 
-#: assets/js/admin.js:2859
+#: assets/js/admin.js:2873
 msgid "Add sticky notes in the WordPress admin area to keep important information visible."
 msgstr ""
 
-#: assets/js/admin.js:3119
+#: assets/js/admin.js:3123
 msgid "Settings saved successfully."
 msgstr ""
 
-#: assets/js/admin.js:3130
+#: assets/js/admin.js:3134
 msgid "Settings Reset successfully."
 msgstr ""
 
-#: assets/js/admin.js:3233
+#: assets/js/admin.js:3237
 msgid "Support"
 msgstr ""
 
-#: assets/js/admin.js:3241
+#: assets/js/admin.js:3245
 msgid "Call Us Now"
 msgstr ""
 
-#: assets/js/admin.js:3243
+#: assets/js/admin.js:3247
 msgid "Top Left"
 msgstr ""
 
-#: assets/js/admin.js:3246
+#: assets/js/admin.js:3250
 msgid "Top Right"
 msgstr ""
 
-#: assets/js/admin.js:3249
+#: assets/js/admin.js:3253
 msgid "Top Center"
 msgstr ""
 
-#: assets/js/admin.js:3252
+#: assets/js/admin.js:3256
 msgid "Bottom Left"
 msgstr ""
 
-#: assets/js/admin.js:3255
+#: assets/js/admin.js:3259
 msgid "Bottom Right"
 msgstr ""
 
-#: assets/js/admin.js:3258
+#: assets/js/admin.js:3262
 msgid "Bottom Center"
 msgstr ""
 
-#: assets/js/admin.js:3267
+#: assets/js/admin.js:3271
 msgid "Click to Call Settings"
 msgstr ""
 
-#: assets/js/admin.js:3271
-#: assets/js/admin.js:3564
-#: assets/js/admin.js:4428
-#: assets/js/admin.js:8912
+#: assets/js/admin.js:3275
+#: assets/js/admin.js:3568
+#: assets/js/admin.js:4432
+#: assets/js/admin.js:8916
 msgid "General"
 msgstr ""
 
-#: assets/js/admin.js:3287
+#: assets/js/admin.js:3291
 msgid "Enable or disable the sticky click to call."
 msgstr ""
 
-#: assets/js/admin.js:3295
-#: assets/js/admin.js:9171
+#: assets/js/admin.js:3299
+#: assets/js/admin.js:9175
 msgid "Position"
 msgstr ""
 
-#: assets/js/admin.js:3309
+#: assets/js/admin.js:3313
 msgid "Select the position of the click to call widget."
 msgstr ""
 
-#: assets/js/admin.js:3316
+#: assets/js/admin.js:3320
 msgid "Phone Number"
 msgstr ""
 
-#: assets/js/admin.js:3316
+#: assets/js/admin.js:3320
 msgid "Add multiple lines with labels"
 msgstr ""
 
-#: assets/js/admin.js:3326
+#: assets/js/admin.js:3330
 msgid "ex: +8801512345678"
 msgstr ""
 
-#: assets/js/admin.js:3337
+#: assets/js/admin.js:3341
 msgid "ex: Call Now"
 msgstr ""
 
-#: assets/js/admin.js:3359
-#: assets/js/admin.js:9191
+#: assets/js/admin.js:3363
+#: assets/js/admin.js:9195
 msgid "Theme & Styling"
 msgstr ""
 
-#: assets/js/admin.js:3368
-#: assets/js/admin.js:3953
-#: assets/js/admin.js:4611
-#: assets/js/admin.js:4668
-#: assets/js/admin.js:4704
-#: assets/js/admin.js:9211
+#: assets/js/admin.js:3372
+#: assets/js/admin.js:3957
+#: assets/js/admin.js:4615
+#: assets/js/admin.js:4672
+#: assets/js/admin.js:4708
+#: assets/js/admin.js:9215
 msgid "Background Color"
 msgstr ""
 
-#: assets/js/admin.js:3379
+#: assets/js/admin.js:3383
 msgid "Set the background color of the widget."
 msgstr ""
 
-#: assets/js/admin.js:3383
-#: assets/js/admin.js:8751
+#: assets/js/admin.js:3387
+#: assets/js/admin.js:8755
 msgid "Icon Color"
 msgstr ""
 
-#: assets/js/admin.js:3394
+#: assets/js/admin.js:3398
 msgid "Set the icon color of the widget."
 msgstr ""
 
-#: assets/js/admin.js:3404
+#: assets/js/admin.js:3408
 msgid "Labels"
 msgstr ""
 
-#: assets/js/admin.js:3409
+#: assets/js/admin.js:3413
 msgid "CTA Text"
 msgstr ""
 
-#: assets/js/admin.js:3420
+#: assets/js/admin.js:3424
 msgid "Set the CTA text of the widget."
 msgstr ""
 
-#: assets/js/admin.js:3606
+#: assets/js/admin.js:3610
 msgid "Sticky Table of Content"
 msgstr ""
 
-#: assets/js/admin.js:3613
-#: assets/js/admin.js:4814
+#: assets/js/admin.js:3617
+#: assets/js/admin.js:4818
 msgid "Sticky Notes"
 msgstr ""
 
-#: assets/js/admin.js:3620
-#: assets/js/admin.js:9278
+#: assets/js/admin.js:3624
+#: assets/js/admin.js:9282
 msgid "Tools"
 msgstr ""
 
-#: assets/js/admin.js:3697
+#: assets/js/admin.js:3701
 msgid "Fixed Widget Settings"
 msgstr ""
 
-#: assets/js/admin.js:3714
+#: assets/js/admin.js:3718
 msgid "Enable or disable the fixed widget."
 msgstr ""
 
-#: assets/js/admin.js:3718
+#: assets/js/admin.js:3722
 msgid "Fixed Widget Top Offset"
 msgstr ""
 
-#: assets/js/admin.js:3722
-#: assets/js/admin.js:3903
+#: assets/js/admin.js:3726
+#: assets/js/admin.js:3907
 msgid "ex: 100"
 msgstr ""
 
-#: assets/js/admin.js:3730
+#: assets/js/admin.js:3734
 msgid "Set the top offset when fixed the sticky widget. Example: 100. don't include px, rem, em etc."
 msgstr ""
 
-#: assets/js/admin.js:3769
+#: assets/js/admin.js:3773
 msgid "All"
 msgstr ""
 
-#: assets/js/admin.js:3772
+#: assets/js/admin.js:3776
 msgid "Desktop"
 msgstr ""
 
-#: assets/js/admin.js:3775
+#: assets/js/admin.js:3779
 msgid "Tablet"
 msgstr ""
 
-#: assets/js/admin.js:3778
+#: assets/js/admin.js:3782
 msgid "Mobile"
 msgstr ""
 
-#: assets/js/admin.js:3789
+#: assets/js/admin.js:3793
 msgid "Color"
 msgstr ""
 
-#: assets/js/admin.js:3793
+#: assets/js/admin.js:3797
 msgid "Solid"
 msgstr ""
 
-#: assets/js/admin.js:3838
+#: assets/js/admin.js:3842
 msgid "Select Sticky Logo Image"
 msgstr ""
 
-#: assets/js/admin.js:3840
+#: assets/js/admin.js:3844
 msgid "Use this Image"
 msgstr ""
 
-#: assets/js/admin.js:3863
+#: assets/js/admin.js:3867
 msgid "General Settings"
 msgstr ""
 
-#: assets/js/admin.js:3869
+#: assets/js/admin.js:3873
 msgid "Sticky Class"
 msgstr ""
 
-#: assets/js/admin.js:3875
+#: assets/js/admin.js:3879
 msgid "ex: #main-navigaion or .header"
 msgstr ""
 
-#: assets/js/admin.js:3892
+#: assets/js/admin.js:3896
 msgid "🖱️ Pick Header on Page"
 msgstr ""
 
-#: assets/js/admin.js:3894
+#: assets/js/admin.js:3898
 msgid "Write your sticky selector here, or click \"Pick Header on Page\" to click your header directly on your live site instead. Make anything sticky by use sticky class. example: `<div class=\"sticky\">I am sticky</div>`"
 msgstr ""
 
-#: assets/js/admin.js:3898
+#: assets/js/admin.js:3902
 msgid "Scroll Offset"
 msgstr ""
 
-#: assets/js/admin.js:3911
+#: assets/js/admin.js:3915
 msgid "Number of pixels the page must be scrolled before the header becomes sticky. ex: 100 makes the header stick only after scrolling 100px. Leave empty to stick as soon as it reaches the top."
 msgstr ""
 
-#: assets/js/admin.js:3915
+#: assets/js/admin.js:3919
 msgid "Sticky Header Background"
 msgstr ""
 
-#: assets/js/admin.js:3931
+#: assets/js/admin.js:3935
 msgid "Applied only while the header is actually stuck to the top of the screen (its \"active\" sticky state) — leave everything below empty to keep your theme's own header background."
 msgstr ""
 
-#: assets/js/admin.js:3935
+#: assets/js/admin.js:3939
 msgid "Color Type"
 msgstr ""
 
-#: assets/js/admin.js:3973
+#: assets/js/admin.js:3977
 msgid "Shrink Header on Sticky"
 msgstr ""
 
-#: assets/js/admin.js:3985
+#: assets/js/admin.js:3989
 msgid "Reduce the header (and optionally its logo) once it becomes sticky, so it takes up less space while visitors scroll."
 msgstr ""
 
-#: assets/js/admin.js:3989
+#: assets/js/admin.js:3993
 msgid "Sticky Header Height"
 msgstr ""
 
-#: assets/js/admin.js:3994
+#: assets/js/admin.js:3998
 msgid "ex: 60"
 msgstr ""
 
-#: assets/js/admin.js:4002
+#: assets/js/admin.js:4006
 msgid "Height (in px) the header shrinks to once it's stuck to the top."
 msgstr ""
 
-#: assets/js/admin.js:4006
+#: assets/js/admin.js:4010
 msgid "Sticky Logo"
 msgstr ""
 
-#: assets/js/admin.js:4012
-#: assets/js/admin.js:4068
+#: assets/js/admin.js:4016
+#: assets/js/admin.js:4072
 msgid "ex: .site-logo img"
 msgstr ""
 
-#: assets/js/admin.js:4031
-#: assets/js/admin.js:4087
+#: assets/js/admin.js:4035
+#: assets/js/admin.js:4091
 msgid "🖱️ Pick Logo on Page"
 msgstr ""
 
-#: assets/js/admin.js:4034
+#: assets/js/admin.js:4038
 msgid "ex: 120"
 msgstr ""
 
-#: assets/js/admin.js:4042
+#: assets/js/admin.js:4046
 msgid "Optional. Pick your logo and set the width (in px) it should shrink to. Leave the selector empty to only shrink the header height."
 msgstr ""
 
-#: assets/js/admin.js:4046
+#: assets/js/admin.js:4050
 msgid "Logo Swap on Sticky"
 msgstr ""
 
-#: assets/js/admin.js:4058
+#: assets/js/admin.js:4062
 msgid "Show a different logo (e.g. a smaller or dark/light variant) once the header becomes sticky, then switch back when it un-sticks."
 msgstr ""
 
-#: assets/js/admin.js:4062
+#: assets/js/admin.js:4066
 msgid "Logo Element"
 msgstr ""
 
-#: assets/js/admin.js:4089
+#: assets/js/admin.js:4093
 msgid "The `<img>` on your live site whose source should swap once sticky."
 msgstr ""
 
-#: assets/js/admin.js:4093
+#: assets/js/admin.js:4097
 msgid "Sticky Logo Image"
 msgstr ""
 
-#: assets/js/admin.js:4104
+#: assets/js/admin.js:4108
 msgid "Change Image"
 msgstr ""
 
-#: assets/js/admin.js:4104
+#: assets/js/admin.js:4108
 msgid "Select Image"
 msgstr ""
 
-#: assets/js/admin.js:4112
+#: assets/js/admin.js:4116
 msgid "Remove"
 msgstr ""
 
-#: assets/js/admin.js:4114
+#: assets/js/admin.js:4118
 msgid "Picked from your Media Library. Swapped in only while the header is stuck to the top; your original logo returns once it un-sticks."
 msgstr ""
 
-#: assets/js/admin.js:4122
+#: assets/js/admin.js:4126
 msgid "z-index"
 msgstr ""
 
-#: assets/js/admin.js:4126
+#: assets/js/admin.js:4130
 msgid "ex: 9999"
 msgstr ""
 
-#: assets/js/admin.js:4134
+#: assets/js/admin.js:4138
 msgid "Set your desire z-index value for your target element."
 msgstr ""
 
-#: assets/js/admin.js:4165
+#: assets/js/admin.js:4169
 msgid "All-in-One WP Sticky Anything Settings"
 msgstr ""
 
-#: assets/js/admin.js:4173
+#: assets/js/admin.js:4177
 msgid "Save"
 msgstr ""
 
-#: assets/js/admin.js:4384
-#: assets/js/admin.js:4662
+#: assets/js/admin.js:4388
+#: assets/js/admin.js:4666
 msgid "Accept Button"
 msgstr ""
 
-#: assets/js/admin.js:4389
-#: assets/js/admin.js:4698
+#: assets/js/admin.js:4393
+#: assets/js/admin.js:4702
 msgid "Reject Button"
 msgstr ""
 
-#: assets/js/admin.js:4424
+#: assets/js/admin.js:4428
 msgid "Sticky Cookie Consent Settings"
 msgstr ""
 
-#: assets/js/admin.js:4444
+#: assets/js/admin.js:4448
 msgid "Enable or disable the sticky cookie consent."
 msgstr ""
 
-#: assets/js/admin.js:4452
+#: assets/js/admin.js:4456
 msgid "Message"
 msgstr ""
 
-#: assets/js/admin.js:4466
+#: assets/js/admin.js:4470
 msgid "Cookie Expiry (days)"
 msgstr ""
 
-#: assets/js/admin.js:4478
+#: assets/js/admin.js:4482
 msgid "Set the number of days until the cookie consent expires."
 msgstr ""
 
-#: assets/js/admin.js:4482
+#: assets/js/admin.js:4486
 msgid "Reject Redirect"
 msgstr ""
 
-#: assets/js/admin.js:4493
+#: assets/js/admin.js:4497
 msgid "Redirect to a specific page/url when user reject cookie consent."
 msgstr ""
 
-#: assets/js/admin.js:4497
+#: assets/js/admin.js:4501
 msgid "Reject Redirect URL"
 msgstr ""
 
-#: assets/js/admin.js:4510
+#: assets/js/admin.js:4514
 msgid "Write the URL you want to redirect when user reject cookie consent."
 msgstr ""
 
-#: assets/js/admin.js:4514
+#: assets/js/admin.js:4518
 msgid "Close Button"
 msgstr ""
 
-#: assets/js/admin.js:4525
+#: assets/js/admin.js:4529
 msgid "Show or hide the close button on the cookie consent banner."
 msgstr ""
 
-#: assets/js/admin.js:4527
-#: assets/js/admin.js:4532
+#: assets/js/admin.js:4531
+#: assets/js/admin.js:4536
 msgid "Buttons"
 msgstr ""
 
-#: assets/js/admin.js:4596
+#: assets/js/admin.js:4600
 msgid "Set your cookie consent buttons."
 msgstr ""
 
-#: assets/js/admin.js:4598
+#: assets/js/admin.js:4602
 msgid "Styles"
 msgstr ""
 
-#: assets/js/admin.js:4603
+#: assets/js/admin.js:4607
 msgid "Banner Style"
 msgstr ""
 
-#: assets/js/admin.js:4626
-#: assets/js/admin.js:4683
-#: assets/js/admin.js:4719
+#: assets/js/admin.js:4630
+#: assets/js/admin.js:4687
+#: assets/js/admin.js:4723
 msgid "Text Color"
 msgstr ""
 
-#: assets/js/admin.js:4641
+#: assets/js/admin.js:4645
 msgid "Font Size"
 msgstr ""
 
-#: assets/js/admin.js:4644
+#: assets/js/admin.js:4648
 msgid "16px"
 msgstr ""
 
-#: assets/js/admin.js:4656
+#: assets/js/admin.js:4660
 msgid "Button Style"
 msgstr ""
 
-#: assets/js/admin.js:4797
+#: assets/js/admin.js:4801
 msgid "Dashboard Only"
 msgstr ""
 
-#: assets/js/admin.js:4800
+#: assets/js/admin.js:4804
 msgid "Everywhere"
 msgstr ""
 
-#: assets/js/admin.js:4808
+#: assets/js/admin.js:4812
 msgid "Sticky Notes Settings"
 msgstr ""
 
-#: assets/js/admin.js:4825
+#: assets/js/admin.js:4829
 msgid "Enable draggable, resizable sticky notes on the WordPress admin dashboard. Each logged-in user gets their own notes, and can show/hide them from the \"Sticky Notes\" button in the admin bar."
 msgstr ""
 
-#: assets/js/admin.js:4829
+#: assets/js/admin.js:4833
 msgid "Show Notes On"
 msgstr ""
 
-#: assets/js/admin.js:4843
+#: assets/js/admin.js:4847
 msgid "\"Dashboard Only\" shows notes just on the WordPress Dashboard screen. \"Everywhere\" shows them on every wp-admin screen."
 msgstr ""
 
-#: assets/js/admin.js:4847
+#: assets/js/admin.js:4851
 msgid "Default Font"
 msgstr ""
 
-#: assets/js/admin.js:4860
+#: assets/js/admin.js:4864
 msgid "The font used for newly created notes. Each note can still have its font changed individually from its own settings popover."
 msgstr ""
 
-#: assets/js/admin.js:4915
+#: assets/js/admin.js:4919
 msgid "Sticky Sidebar Settings"
 msgstr ""
 
-#: assets/js/admin.js:4932
+#: assets/js/admin.js:4936
 msgid "Enable or disable the sticky sidebar."
 msgstr ""
 
-#: assets/js/admin.js:4936
+#: assets/js/admin.js:4940
 msgid "Sticky Sidebar Selector"
 msgstr ""
 
-#: assets/js/admin.js:4940
+#: assets/js/admin.js:4944
 msgid "ex: #sidebar or .sidebar"
 msgstr ""
 
-#: assets/js/admin.js:4948
+#: assets/js/admin.js:4952
 msgid "Write your sidebar element CSS selector (class or id) here. Astra: #secondary, Neve: .blog-sidebar"
 msgstr ""
 
-#: assets/js/admin.js:4952
+#: assets/js/admin.js:4956
 msgid "Sidebar Container Selector"
 msgstr ""
 
-#: assets/js/admin.js:4956
+#: assets/js/admin.js:4960
 msgid "ex: #main"
 msgstr ""
 
-#: assets/js/admin.js:4964
+#: assets/js/admin.js:4968
 msgid "Write your sidebar container element CSS selector (class or id) here. It must be element that contains both sidebar and content. If left blank script will try to guess. Usually it's #main or #main-content. Astra: .ast-container, Neve: .archive-container .row"
 msgstr ""
 
-#: assets/js/admin.js:4972
+#: assets/js/admin.js:4976
 msgid "Additional Top Margin"
 msgstr ""
 
-#: assets/js/admin.js:4977
-#: assets/js/admin.js:4994
+#: assets/js/admin.js:4981
+#: assets/js/admin.js:4998
 msgid "ex: 30"
 msgstr ""
 
-#: assets/js/admin.js:4985
+#: assets/js/admin.js:4989
 msgid "Set additional top margin for your sidebar."
 msgstr ""
 
-#: assets/js/admin.js:4989
+#: assets/js/admin.js:4993
 msgid "Additional Bottom Margin"
 msgstr ""
 
-#: assets/js/admin.js:5002
+#: assets/js/admin.js:5006
 msgid "Set additional bottom margin for your sidebar."
 msgstr ""
 
-#: assets/js/admin.js:5006
+#: assets/js/admin.js:5010
 msgid "Disable in small screens"
 msgstr ""
 
-#: assets/js/admin.js:5011
+#: assets/js/admin.js:5015
 msgid "ex: 767"
 msgstr ""
 
-#: assets/js/admin.js:5019
+#: assets/js/admin.js:5023
 msgid "Disable if screen width is smaller than this value. Set only width value. Don't add px."
 msgstr ""
 
-#: assets/js/admin.js:5023
+#: assets/js/admin.js:5027
 msgid "Update sidebar height"
 msgstr ""
 
-#: assets/js/admin.js:5034
+#: assets/js/admin.js:5038
 msgid "Troubleshooting option, try this if your sidebar loses its background color."
 msgstr ""
 
-#: assets/js/admin.js:5092
+#: assets/js/admin.js:5096
 msgid "Circle"
 msgstr ""
 
-#: assets/js/admin.js:5095
+#: assets/js/admin.js:5099
 msgid "Square"
 msgstr ""
 
-#: assets/js/admin.js:5098
+#: assets/js/admin.js:5102
 msgid "Rounded"
 msgstr ""
 
-#: assets/js/admin.js:5102
-#: assets/js/admin.js:6264
-#: assets/js/admin.js:6736
-#: assets/js/admin.js:6983
-#: assets/js/admin.js:7851
+#: assets/js/admin.js:5106
+#: assets/js/admin.js:6268
+#: assets/js/admin.js:6740
+#: assets/js/admin.js:6987
+#: assets/js/admin.js:7855
 msgid "Select Icon"
 msgstr ""
 
-#: assets/js/admin.js:5105
-#: assets/js/admin.js:5232
-#: assets/js/admin.js:6745
-#: assets/js/admin.js:7872
+#: assets/js/admin.js:5109
+#: assets/js/admin.js:5236
+#: assets/js/admin.js:6749
+#: assets/js/admin.js:7876
 msgid "Amazon"
 msgstr ""
 
-#: assets/js/admin.js:5108
+#: assets/js/admin.js:5112
 msgid "bbPress"
 msgstr ""
 
-#: assets/js/admin.js:5111
+#: assets/js/admin.js:5115
 msgid "BuddyPress"
 msgstr ""
 
-#: assets/js/admin.js:5114
-#: assets/js/admin.js:5631
-#: assets/js/admin.js:6802
-#: assets/js/admin.js:8082
+#: assets/js/admin.js:5118
+#: assets/js/admin.js:5635
+#: assets/js/admin.js:6806
+#: assets/js/admin.js:8086
 msgid "Facebook"
 msgstr ""
 
-#: assets/js/admin.js:5117
+#: assets/js/admin.js:5121
 msgid "Facebook (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5120
-#: assets/js/admin.js:5763
-#: assets/js/admin.js:6814
-#: assets/js/admin.js:8139
+#: assets/js/admin.js:5124
+#: assets/js/admin.js:5767
+#: assets/js/admin.js:6818
+#: assets/js/admin.js:8143
 msgid "Google"
 msgstr ""
 
-#: assets/js/admin.js:5123
-#: assets/js/admin.js:6549
-#: assets/js/admin.js:6937
+#: assets/js/admin.js:5127
+#: assets/js/admin.js:6553
+#: assets/js/admin.js:6941
 msgid "Twitter"
 msgstr ""
 
-#: assets/js/admin.js:5126
+#: assets/js/admin.js:5130
 msgid "Twitter (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5129
-#: assets/js/admin.js:5847
-#: assets/js/admin.js:6820
-#: assets/js/admin.js:8175
+#: assets/js/admin.js:5133
+#: assets/js/admin.js:5851
+#: assets/js/admin.js:6824
+#: assets/js/admin.js:8179
 msgid "Instagram"
 msgstr ""
 
-#: assets/js/admin.js:5132
-#: assets/js/admin.js:5940
-#: assets/js/admin.js:6829
-#: assets/js/admin.js:8223
+#: assets/js/admin.js:5136
+#: assets/js/admin.js:5944
+#: assets/js/admin.js:6833
+#: assets/js/admin.js:8227
 msgid "LinkedIn"
 msgstr ""
 
-#: assets/js/admin.js:5135
-#: assets/js/admin.js:6729
-#: assets/js/admin.js:6979
-#: assets/js/admin.js:8574
+#: assets/js/admin.js:5139
+#: assets/js/admin.js:6733
+#: assets/js/admin.js:6983
+#: assets/js/admin.js:8578
 msgid "YouTube"
 msgstr ""
 
-#: assets/js/admin.js:5138
-#: assets/js/admin.js:6150
-#: assets/js/admin.js:6868
-#: assets/js/admin.js:8343
+#: assets/js/admin.js:5142
+#: assets/js/admin.js:6154
+#: assets/js/admin.js:6872
+#: assets/js/admin.js:8347
 msgid "Pinterest"
 msgstr ""
 
-#: assets/js/admin.js:5141
+#: assets/js/admin.js:5145
 msgid "Podio"
 msgstr ""
 
-#: assets/js/admin.js:5144
-#: assets/js/admin.js:6213
-#: assets/js/admin.js:6877
-#: assets/js/admin.js:8388
+#: assets/js/admin.js:5148
+#: assets/js/admin.js:6217
+#: assets/js/admin.js:6881
+#: assets/js/admin.js:8392
 msgid "Reddit"
 msgstr ""
 
-#: assets/js/admin.js:5147
-#: assets/js/admin.js:6651
-#: assets/js/admin.js:6961
-#: assets/js/admin.js:8541
+#: assets/js/admin.js:5151
+#: assets/js/admin.js:6655
+#: assets/js/admin.js:6965
+#: assets/js/admin.js:8545
 msgid "WhatsApp"
 msgstr ""
 
-#: assets/js/admin.js:5150
-#: assets/js/admin.js:6678
-#: assets/js/admin.js:6970
-#: assets/js/admin.js:8550
+#: assets/js/admin.js:5154
+#: assets/js/admin.js:6682
+#: assets/js/admin.js:6974
+#: assets/js/admin.js:8554
 msgid "WordPress"
 msgstr ""
 
-#: assets/js/admin.js:5153
+#: assets/js/admin.js:5157
 msgid "WordPress (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5156
-#: assets/js/admin.js:6546
-#: assets/js/admin.js:6934
-#: assets/js/admin.js:8484
+#: assets/js/admin.js:5160
+#: assets/js/admin.js:6550
+#: assets/js/admin.js:6938
+#: assets/js/admin.js:8488
 msgid "Twitch"
 msgstr ""
 
-#: assets/js/admin.js:5159
-#: assets/js/admin.js:6336
-#: assets/js/admin.js:6898
-#: assets/js/admin.js:8424
+#: assets/js/admin.js:5163
+#: assets/js/admin.js:6340
+#: assets/js/admin.js:6902
+#: assets/js/admin.js:8428
 msgid "Spotify"
 msgstr ""
 
-#: assets/js/admin.js:5162
+#: assets/js/admin.js:5166
 msgid "RSS"
 msgstr ""
 
-#: assets/js/admin.js:5165
+#: assets/js/admin.js:5169
 msgid "Email"
 msgstr ""
 
-#: assets/js/admin.js:5168
+#: assets/js/admin.js:5172
 msgid "Email (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5171
+#: assets/js/admin.js:5175
 msgid "Email (alt2)"
 msgstr ""
 
-#: assets/js/admin.js:5174
+#: assets/js/admin.js:5178
 msgid "Phone"
 msgstr ""
 
-#: assets/js/admin.js:5177
+#: assets/js/admin.js:5181
 msgid "Links"
 msgstr ""
 
-#: assets/js/admin.js:5180
+#: assets/js/admin.js:5184
 msgid "Share"
 msgstr ""
 
-#: assets/js/admin.js:5183
+#: assets/js/admin.js:5187
 msgid "Share (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5186
+#: assets/js/admin.js:5190
 msgid "Share (alt2)"
 msgstr ""
 
-#: assets/js/admin.js:5189
+#: assets/js/admin.js:5193
 msgid "Site"
 msgstr ""
 
-#: assets/js/admin.js:5192
+#: assets/js/admin.js:5196
 msgid "Site (alt)"
 msgstr ""
 
-#: assets/js/admin.js:5195
+#: assets/js/admin.js:5199
 msgid "Site (alt2)"
 msgstr ""
 
-#: assets/js/admin.js:5198
+#: assets/js/admin.js:5202
 msgid "Site (alt3)"
 msgstr ""
 
-#: assets/js/admin.js:5201
-#: assets/js/admin.js:6702
+#: assets/js/admin.js:5205
+#: assets/js/admin.js:6706
 msgid "Xing"
 msgstr ""
 
-#: assets/js/admin.js:5205
+#: assets/js/admin.js:5209
 msgid "42 Group"
 msgstr ""
 
-#: assets/js/admin.js:5208
-#: assets/js/admin.js:7854
+#: assets/js/admin.js:5212
+#: assets/js/admin.js:7858
 msgid "500px"
 msgstr ""
 
-#: assets/js/admin.js:5211
+#: assets/js/admin.js:5215
 msgid "Accusoft"
 msgstr ""
 
-#: assets/js/admin.js:5214
+#: assets/js/admin.js:5218
 msgid "Accessible Icon"
 msgstr ""
 
-#: assets/js/admin.js:5217
+#: assets/js/admin.js:5221
 msgid "ADN"
 msgstr ""
 
-#: assets/js/admin.js:5220
+#: assets/js/admin.js:5224
 msgid "Affiliatetheme"
 msgstr ""
 
-#: assets/js/admin.js:5223
-#: assets/js/admin.js:7863
+#: assets/js/admin.js:5227
+#: assets/js/admin.js:7867
 msgid "Airbnb"
 msgstr ""
 
-#: assets/js/admin.js:5226
+#: assets/js/admin.js:5230
 msgid "Algolia"
 msgstr ""
 
-#: assets/js/admin.js:5229
-#: assets/js/admin.js:6742
+#: assets/js/admin.js:5233
+#: assets/js/admin.js:6746
 msgid "Alipay"
 msgstr ""
 
-#: assets/js/admin.js:5235
-#: assets/js/admin.js:7878
+#: assets/js/admin.js:5239
+#: assets/js/admin.js:7882
 msgid "Amazon Pay"
 msgstr ""
 
-#: assets/js/admin.js:5238
+#: assets/js/admin.js:5242
 msgid "Amilia"
 msgstr ""
 
-#: assets/js/admin.js:5241
-#: assets/js/admin.js:6751
-#: assets/js/admin.js:7887
+#: assets/js/admin.js:5245
+#: assets/js/admin.js:6755
+#: assets/js/admin.js:7891
 msgid "Android"
 msgstr ""
 
-#: assets/js/admin.js:5244
+#: assets/js/admin.js:5248
 msgid "AngelList"
 msgstr ""
 
-#: assets/js/admin.js:5247
+#: assets/js/admin.js:5251
 msgid "Angry Creative"
 msgstr ""
 
-#: assets/js/admin.js:5250
-#: assets/js/admin.js:7896
+#: assets/js/admin.js:5254
+#: assets/js/admin.js:7900
 msgid "Angular"
 msgstr ""
 
-#: assets/js/admin.js:5253
-#: assets/js/admin.js:7899
+#: assets/js/admin.js:5257
+#: assets/js/admin.js:7903
 msgid "App Store"
 msgstr ""
 
-#: assets/js/admin.js:5256
+#: assets/js/admin.js:5260
 msgid "App Store iOS"
 msgstr ""
 
-#: assets/js/admin.js:5259
+#: assets/js/admin.js:5263
 msgid "Apper"
 msgstr ""
 
-#: assets/js/admin.js:5262
-#: assets/js/admin.js:6760
+#: assets/js/admin.js:5266
+#: assets/js/admin.js:6764
 msgid "Apple"
 msgstr ""
 
-#: assets/js/admin.js:5265
-#: assets/js/admin.js:7911
+#: assets/js/admin.js:5269
+#: assets/js/admin.js:7915
 msgid "Apple Pay"
 msgstr ""
 
-#: assets/js/admin.js:5268
+#: assets/js/admin.js:5272
 msgid "ArtStation"
 msgstr ""
 
-#: assets/js/admin.js:5271
+#: assets/js/admin.js:5275
 msgid "Asymmetrik"
 msgstr ""
 
-#: assets/js/admin.js:5274
-#: assets/js/admin.js:7923
+#: assets/js/admin.js:5278
+#: assets/js/admin.js:7927
 msgid "Atlassian"
 msgstr ""
 
-#: assets/js/admin.js:5277
+#: assets/js/admin.js:5281
 msgid "Audible"
 msgstr ""
 
-#: assets/js/admin.js:5280
+#: assets/js/admin.js:5284
 msgid "Autoprefixer"
 msgstr ""
 
-#: assets/js/admin.js:5283
+#: assets/js/admin.js:5287
 msgid "Avianex"
 msgstr ""
 
-#: assets/js/admin.js:5286
+#: assets/js/admin.js:5290
 msgid "Aviato"
 msgstr ""
 
-#: assets/js/admin.js:5289
-#: assets/js/admin.js:7932
+#: assets/js/admin.js:5293
+#: assets/js/admin.js:7936
 msgid "AWS"
 msgstr ""
 
-#: assets/js/admin.js:5292
+#: assets/js/admin.js:5296
 msgid "Bandcamp"
 msgstr ""
 
-#: assets/js/admin.js:5295
+#: assets/js/admin.js:5299
 msgid "Battle.net"
 msgstr ""
 
-#: assets/js/admin.js:5298
-#: assets/js/admin.js:6766
-#: assets/js/admin.js:7938
+#: assets/js/admin.js:5302
+#: assets/js/admin.js:6770
+#: assets/js/admin.js:7942
 msgid "Behance"
 msgstr ""
 
-#: assets/js/admin.js:5301
+#: assets/js/admin.js:5305
 msgid "Bilibili"
 msgstr ""
 
-#: assets/js/admin.js:5304
+#: assets/js/admin.js:5308
 msgid "Bimobject"
 msgstr ""
 
-#: assets/js/admin.js:5307
-#: assets/js/admin.js:7947
+#: assets/js/admin.js:5311
+#: assets/js/admin.js:7951
 msgid "Bitcoin"
 msgstr ""
 
-#: assets/js/admin.js:5310
-#: assets/js/admin.js:7944
+#: assets/js/admin.js:5314
+#: assets/js/admin.js:7948
 msgid "Bitbucket"
 msgstr ""
 
-#: assets/js/admin.js:5313
+#: assets/js/admin.js:5317
 msgid "Bity"
 msgstr ""
 
-#: assets/js/admin.js:5316
+#: assets/js/admin.js:5320
 msgid "Black Tie"
 msgstr ""
 
-#: assets/js/admin.js:5319
+#: assets/js/admin.js:5323
 msgid "BlackBerry"
 msgstr ""
 
-#: assets/js/admin.js:5322
-#: assets/js/admin.js:7953
+#: assets/js/admin.js:5326
+#: assets/js/admin.js:7957
 msgid "Blogger"
 msgstr ""
 
-#: assets/js/admin.js:5325
+#: assets/js/admin.js:5329
 msgid "Blogger B"
 msgstr ""
 
-#: assets/js/admin.js:5328
-#: assets/js/admin.js:7959
+#: assets/js/admin.js:5332
+#: assets/js/admin.js:7963
 msgid "Bluetooth"
 msgstr ""
 
-#: assets/js/admin.js:5331
+#: assets/js/admin.js:5335
 msgid "Bluetooth B"
 msgstr ""
 
-#: assets/js/admin.js:5334
+#: assets/js/admin.js:5338
 msgid "Bootstrap"
 msgstr ""
 
-#: assets/js/admin.js:5337
+#: assets/js/admin.js:5341
 msgid "Bots"
 msgstr ""
 
-#: assets/js/admin.js:5340
-#: assets/js/admin.js:7974
+#: assets/js/admin.js:5344
+#: assets/js/admin.js:7978
 msgid "Brave"
 msgstr ""
 
-#: assets/js/admin.js:5343
+#: assets/js/admin.js:5347
 msgid "Brave Reverse"
 msgstr ""
 
-#: assets/js/admin.js:5346
-#: assets/js/admin.js:7977
+#: assets/js/admin.js:5350
+#: assets/js/admin.js:7981
 msgid "BTC"
 msgstr ""
 
-#: assets/js/admin.js:5349
+#: assets/js/admin.js:5353
 msgid "Buffer"
 msgstr ""
 
-#: assets/js/admin.js:5352
+#: assets/js/admin.js:5356
 msgid "Buy n Large"
 msgstr ""
 
-#: assets/js/admin.js:5355
+#: assets/js/admin.js:5359
 msgid "BuySellAds"
 msgstr ""
 
-#: assets/js/admin.js:5358
+#: assets/js/admin.js:5362
 msgid "Buromobelexperte"
 msgstr ""
 
-#: assets/js/admin.js:5361
+#: assets/js/admin.js:5365
 msgid "CC Amazon Pay"
 msgstr ""
 
-#: assets/js/admin.js:5364
+#: assets/js/admin.js:5368
 msgid "CC Amex"
 msgstr ""
 
-#: assets/js/admin.js:5367
+#: assets/js/admin.js:5371
 msgid "CC Apple Pay"
 msgstr ""
 
-#: assets/js/admin.js:5370
+#: assets/js/admin.js:5374
 msgid "CC Diners Club"
 msgstr ""
 
-#: assets/js/admin.js:5373
+#: assets/js/admin.js:5377
 msgid "CC Discover"
 msgstr ""
 
-#: assets/js/admin.js:5376
+#: assets/js/admin.js:5380
 msgid "CC JCB"
 msgstr ""
 
-#: assets/js/admin.js:5379
+#: assets/js/admin.js:5383
 msgid "CC Mastercard"
 msgstr ""
 
-#: assets/js/admin.js:5382
+#: assets/js/admin.js:5386
 msgid "CC PayPal"
 msgstr ""
 
-#: assets/js/admin.js:5385
+#: assets/js/admin.js:5389
 msgid "CC Stripe"
 msgstr ""
 
-#: assets/js/admin.js:5388
+#: assets/js/admin.js:5392
 msgid "CC Visa"
 msgstr ""
 
-#: assets/js/admin.js:5391
+#: assets/js/admin.js:5395
 msgid "Canadian Maple Leaf"
 msgstr ""
 
-#: assets/js/admin.js:5394
-#: assets/js/admin.js:7983
+#: assets/js/admin.js:5398
+#: assets/js/admin.js:7987
 msgid "Cash App"
 msgstr ""
 
-#: assets/js/admin.js:5397
+#: assets/js/admin.js:5401
 msgid "Centercode"
 msgstr ""
 
-#: assets/js/admin.js:5400
+#: assets/js/admin.js:5404
 msgid "CentOS"
 msgstr ""
 
-#: assets/js/admin.js:5403
-#: assets/js/admin.js:7986
+#: assets/js/admin.js:5407
+#: assets/js/admin.js:7990
 msgid "Chrome"
 msgstr ""
 
-#: assets/js/admin.js:5406
-#: assets/js/admin.js:7989
+#: assets/js/admin.js:5410
+#: assets/js/admin.js:7993
 msgid "Chromecast"
 msgstr ""
 
-#: assets/js/admin.js:5409
-#: assets/js/admin.js:8001
+#: assets/js/admin.js:5413
+#: assets/js/admin.js:8005
 msgid "Cloudflare"
 msgstr ""
 
-#: assets/js/admin.js:5412
+#: assets/js/admin.js:5416
 msgid "Cloudscale"
 msgstr ""
 
-#: assets/js/admin.js:5415
+#: assets/js/admin.js:5419
 msgid "Cloudsmith"
 msgstr ""
 
-#: assets/js/admin.js:5418
+#: assets/js/admin.js:5422
 msgid "Cloudversify"
 msgstr ""
 
-#: assets/js/admin.js:5421
+#: assets/js/admin.js:5425
 msgid "Cmplid"
 msgstr ""
 
-#: assets/js/admin.js:5424
+#: assets/js/admin.js:5428
 msgid "Codie Pie"
 msgstr ""
 
-#: assets/js/admin.js:5427
+#: assets/js/admin.js:5431
 msgid "CodePen"
 msgstr ""
 
-#: assets/js/admin.js:5430
+#: assets/js/admin.js:5434
 msgid "Confluence"
 msgstr ""
 
-#: assets/js/admin.js:5433
+#: assets/js/admin.js:5437
 msgid "Connect Develop"
 msgstr ""
 
-#: assets/js/admin.js:5436
+#: assets/js/admin.js:5440
 msgid "Contao"
 msgstr ""
 
-#: assets/js/admin.js:5439
+#: assets/js/admin.js:5443
 msgid "Cotton Bureau"
 msgstr ""
 
-#: assets/js/admin.js:5442
+#: assets/js/admin.js:5446
 msgid "cPanel"
 msgstr ""
 
-#: assets/js/admin.js:5445
-#: assets/js/admin.js:8022
+#: assets/js/admin.js:5449
+#: assets/js/admin.js:8026
 msgid "Creative Commons"
 msgstr ""
 
-#: assets/js/admin.js:5448
+#: assets/js/admin.js:5452
 msgid "Creative Commons BY"
 msgstr ""
 
-#: assets/js/admin.js:5451
+#: assets/js/admin.js:5455
 msgid "Creative Commons NC"
 msgstr ""
 
-#: assets/js/admin.js:5454
+#: assets/js/admin.js:5458
 msgid "Creative Commons NC EU"
 msgstr ""
 
-#: assets/js/admin.js:5457
+#: assets/js/admin.js:5461
 msgid "Creative Commons NC JP"
 msgstr ""
 
-#: assets/js/admin.js:5460
+#: assets/js/admin.js:5464
 msgid "Creative Commons ND"
 msgstr ""
 
-#: assets/js/admin.js:5463
+#: assets/js/admin.js:5467
 msgid "Creative Commons PD"
 msgstr ""
 
-#: assets/js/admin.js:5466
+#: assets/js/admin.js:5470
 msgid "Creative Commons PD Alt"
 msgstr ""
 
-#: assets/js/admin.js:5469
+#: assets/js/admin.js:5473
 msgid "Creative Commons Remix"
 msgstr ""
 
-#: assets/js/admin.js:5472
+#: assets/js/admin.js:5476
 msgid "Creative Commons SA"
 msgstr ""
 
-#: assets/js/admin.js:5475
+#: assets/js/admin.js:5479
 msgid "Creative Commons Sampling"
 msgstr ""
 
-#: assets/js/admin.js:5478
+#: assets/js/admin.js:5482
 msgid "Creative Commons Sampling Plus"
 msgstr ""
 
-#: assets/js/admin.js:5481
+#: assets/js/admin.js:5485
 msgid "Creative Commons Share"
 msgstr ""
 
-#: assets/js/admin.js:5484
+#: assets/js/admin.js:5488
 msgid "Creative Commons Zero"
 msgstr ""
 
-#: assets/js/admin.js:5487
+#: assets/js/admin.js:5491
 msgid "Critical Role"
 msgstr ""
 
-#: assets/js/admin.js:5490
-#: assets/js/admin.js:6790
+#: assets/js/admin.js:5494
+#: assets/js/admin.js:6794
 msgid "CSS"
 msgstr ""
 
-#: assets/js/admin.js:5493
-#: assets/js/admin.js:8025
+#: assets/js/admin.js:5497
+#: assets/js/admin.js:8029
 msgid "CSS3"
 msgstr ""
 
-#: assets/js/admin.js:5496
+#: assets/js/admin.js:5500
 msgid "CSS3 Alt"
 msgstr ""
 
-#: assets/js/admin.js:5499
+#: assets/js/admin.js:5503
 msgid "Cuttlefish"
 msgstr ""
 
-#: assets/js/admin.js:5502
+#: assets/js/admin.js:5506
 msgid "D and D"
 msgstr ""
 
-#: assets/js/admin.js:5505
+#: assets/js/admin.js:5509
 msgid "D and D Beyond"
 msgstr ""
 
-#: assets/js/admin.js:5508
+#: assets/js/admin.js:5512
 msgid "Dailymotion"
 msgstr ""
 
-#: assets/js/admin.js:5511
+#: assets/js/admin.js:5515
 msgid "Dart Lang"
 msgstr ""
 
-#: assets/js/admin.js:5514
+#: assets/js/admin.js:5518
 msgid "Dashcube"
 msgstr ""
 
-#: assets/js/admin.js:5517
+#: assets/js/admin.js:5521
 msgid "Deezer"
 msgstr ""
 
-#: assets/js/admin.js:5520
+#: assets/js/admin.js:5524
 msgid "Debian"
 msgstr ""
 
-#: assets/js/admin.js:5523
+#: assets/js/admin.js:5527
 msgid "Delicious"
 msgstr ""
 
-#: assets/js/admin.js:5526
+#: assets/js/admin.js:5530
 msgid "Deploydog"
 msgstr ""
 
-#: assets/js/admin.js:5529
+#: assets/js/admin.js:5533
 msgid "Deskpro"
 msgstr ""
 
-#: assets/js/admin.js:5532
-#: assets/js/admin.js:8031
+#: assets/js/admin.js:5536
+#: assets/js/admin.js:8035
 msgid "Dev"
 msgstr ""
 
-#: assets/js/admin.js:5535
+#: assets/js/admin.js:5539
 msgid "DeviantArt"
 msgstr ""
 
-#: assets/js/admin.js:5538
+#: assets/js/admin.js:5542
 msgid "DHL"
 msgstr ""
 
-#: assets/js/admin.js:5541
+#: assets/js/admin.js:5545
 msgid "Diaspora"
 msgstr ""
 
-#: assets/js/admin.js:5544
+#: assets/js/admin.js:5548
 msgid "Digg"
 msgstr ""
 
-#: assets/js/admin.js:5547
+#: assets/js/admin.js:5551
 msgid "Digital Ocean"
 msgstr ""
 
-#: assets/js/admin.js:5550
-#: assets/js/admin.js:6793
-#: assets/js/admin.js:8043
+#: assets/js/admin.js:5554
+#: assets/js/admin.js:6797
+#: assets/js/admin.js:8047
 msgid "Discord"
 msgstr ""
 
-#: assets/js/admin.js:5553
+#: assets/js/admin.js:5557
 msgid "Discourse"
 msgstr ""
 
-#: assets/js/admin.js:5556
+#: assets/js/admin.js:5560
 msgid "Disqus"
 msgstr ""
 
-#: assets/js/admin.js:5559
+#: assets/js/admin.js:5563
 msgid "DocHub"
 msgstr ""
 
-#: assets/js/admin.js:5562
-#: assets/js/admin.js:8052
+#: assets/js/admin.js:5566
+#: assets/js/admin.js:8056
 msgid "Docker"
 msgstr ""
 
-#: assets/js/admin.js:5565
+#: assets/js/admin.js:5569
 msgid "Draft2digital"
 msgstr ""
 
-#: assets/js/admin.js:5568
-#: assets/js/admin.js:6796
-#: assets/js/admin.js:8055
+#: assets/js/admin.js:5572
+#: assets/js/admin.js:6800
+#: assets/js/admin.js:8059
 msgid "Dribbble"
 msgstr ""
 
-#: assets/js/admin.js:5571
-#: assets/js/admin.js:6799
-#: assets/js/admin.js:8064
+#: assets/js/admin.js:5575
+#: assets/js/admin.js:6803
+#: assets/js/admin.js:8068
 msgid "Dropbox"
 msgstr ""
 
-#: assets/js/admin.js:5574
-#: assets/js/admin.js:8067
+#: assets/js/admin.js:5578
+#: assets/js/admin.js:8071
 msgid "Drupal"
 msgstr ""
 
-#: assets/js/admin.js:5577
+#: assets/js/admin.js:5581
 msgid "Duolingo"
 msgstr ""
 
-#: assets/js/admin.js:5580
+#: assets/js/admin.js:5584
 msgid "Dyalog"
 msgstr ""
 
-#: assets/js/admin.js:5583
+#: assets/js/admin.js:5587
 msgid "Earlybirds"
 msgstr ""
 
-#: assets/js/admin.js:5586
+#: assets/js/admin.js:5590
 msgid "eBay"
 msgstr ""
 
-#: assets/js/admin.js:5589
-#: assets/js/admin.js:8070
+#: assets/js/admin.js:5593
+#: assets/js/admin.js:8074
 msgid "Edge"
 msgstr ""
 
-#: assets/js/admin.js:5592
+#: assets/js/admin.js:5596
 msgid "Edge Legacy"
 msgstr ""
 
-#: assets/js/admin.js:5595
+#: assets/js/admin.js:5599
 msgid "Elementor"
 msgstr ""
 
-#: assets/js/admin.js:5598
+#: assets/js/admin.js:5602
 msgid "Eleventy"
 msgstr ""
 
-#: assets/js/admin.js:5601
+#: assets/js/admin.js:5605
 msgid "Ello"
 msgstr ""
 
-#: assets/js/admin.js:5604
+#: assets/js/admin.js:5608
 msgid "Ember"
 msgstr ""
 
-#: assets/js/admin.js:5607
+#: assets/js/admin.js:5611
 msgid "Empire"
 msgstr ""
 
-#: assets/js/admin.js:5610
+#: assets/js/admin.js:5614
 msgid "Envira"
 msgstr ""
 
-#: assets/js/admin.js:5613
+#: assets/js/admin.js:5617
 msgid "Erlang"
 msgstr ""
 
-#: assets/js/admin.js:5616
+#: assets/js/admin.js:5620
 msgid "Ethereum"
 msgstr ""
 
-#: assets/js/admin.js:5619
+#: assets/js/admin.js:5623
 msgid "Etsy"
 msgstr ""
 
-#: assets/js/admin.js:5622
+#: assets/js/admin.js:5626
 msgid "Evernote"
 msgstr ""
 
-#: assets/js/admin.js:5625
+#: assets/js/admin.js:5629
 msgid "ExpeditedSSL"
 msgstr ""
 
-#: assets/js/admin.js:5628
+#: assets/js/admin.js:5632
 msgid "Fantasy Flight Games"
 msgstr ""
 
-#: assets/js/admin.js:5634
+#: assets/js/admin.js:5638
 msgid "Facebook F"
 msgstr ""
 
-#: assets/js/admin.js:5637
-#: assets/js/admin.js:8085
+#: assets/js/admin.js:5641
+#: assets/js/admin.js:8089
 msgid "Facebook Messenger"
 msgstr ""
 
-#: assets/js/admin.js:5640
+#: assets/js/admin.js:5644
 msgid "FedEx"
 msgstr ""
 
-#: assets/js/admin.js:5643
+#: assets/js/admin.js:5647
 msgid "Fedora"
 msgstr ""
 
-#: assets/js/admin.js:5646
-#: assets/js/admin.js:8097
+#: assets/js/admin.js:5650
+#: assets/js/admin.js:8101
 msgid "Figma"
 msgstr ""
 
-#: assets/js/admin.js:5649
+#: assets/js/admin.js:5653
 msgid "Files Pinwheel"
 msgstr ""
 
-#: assets/js/admin.js:5652
-#: assets/js/admin.js:8103
+#: assets/js/admin.js:5656
+#: assets/js/admin.js:8107
 msgid "Firefox"
 msgstr ""
 
-#: assets/js/admin.js:5655
+#: assets/js/admin.js:5659
 msgid "Firefox Browser"
 msgstr ""
 
-#: assets/js/admin.js:5658
+#: assets/js/admin.js:5662
 msgid "First Order"
 msgstr ""
 
-#: assets/js/admin.js:5661
+#: assets/js/admin.js:5665
 msgid "First Order Alt"
 msgstr ""
 
-#: assets/js/admin.js:5664
+#: assets/js/admin.js:5668
 msgid "Firstdraft"
 msgstr ""
 
-#: assets/js/admin.js:5667
-#: assets/js/admin.js:8109
+#: assets/js/admin.js:5671
+#: assets/js/admin.js:8113
 msgid "Flickr"
 msgstr ""
 
-#: assets/js/admin.js:5670
+#: assets/js/admin.js:5674
 msgid "Flipboard"
 msgstr ""
 
-#: assets/js/admin.js:5673
-#: assets/js/admin.js:8112
+#: assets/js/admin.js:5677
+#: assets/js/admin.js:8116
 msgid "Flutter"
 msgstr ""
 
-#: assets/js/admin.js:5676
+#: assets/js/admin.js:5680
 msgid "Fly"
 msgstr ""
 
-#: assets/js/admin.js:5679
+#: assets/js/admin.js:5683
 msgid "Font Awesome"
 msgstr ""
 
-#: assets/js/admin.js:5682
+#: assets/js/admin.js:5686
 msgid "Fonticons"
 msgstr ""
 
-#: assets/js/admin.js:5685
+#: assets/js/admin.js:5689
 msgid "Fonticons Fi"
 msgstr ""
 
-#: assets/js/admin.js:5688
+#: assets/js/admin.js:5692
 msgid "Fort Awesome"
 msgstr ""
 
-#: assets/js/admin.js:5691
+#: assets/js/admin.js:5695
 msgid "Fort Awesome Alt"
 msgstr ""
 
-#: assets/js/admin.js:5694
+#: assets/js/admin.js:5698
 msgid "Forumbee"
 msgstr ""
 
-#: assets/js/admin.js:5697
+#: assets/js/admin.js:5701
 msgid "Foursquare"
 msgstr ""
 
-#: assets/js/admin.js:5700
+#: assets/js/admin.js:5704
 msgid "Free Code Camp"
 msgstr ""
 
-#: assets/js/admin.js:5703
+#: assets/js/admin.js:5707
 msgid "FreeBSD"
 msgstr ""
 
-#: assets/js/admin.js:5706
+#: assets/js/admin.js:5710
 msgid "Fulcrum"
 msgstr ""
 
-#: assets/js/admin.js:5709
+#: assets/js/admin.js:5713
 msgid "Galactic Republic"
 msgstr ""
 
-#: assets/js/admin.js:5712
+#: assets/js/admin.js:5716
 msgid "Galactic Senate"
 msgstr ""
 
-#: assets/js/admin.js:5715
+#: assets/js/admin.js:5719
 msgid "Get Pocket"
 msgstr ""
 
-#: assets/js/admin.js:5718
+#: assets/js/admin.js:5722
 msgid "GG"
 msgstr ""
 
-#: assets/js/admin.js:5721
+#: assets/js/admin.js:5725
 msgid "GG Circle"
 msgstr ""
 
-#: assets/js/admin.js:5724
-#: assets/js/admin.js:6805
-#: assets/js/admin.js:8127
+#: assets/js/admin.js:5728
+#: assets/js/admin.js:6809
+#: assets/js/admin.js:8131
 msgid "Git"
 msgstr ""
 
-#: assets/js/admin.js:5727
+#: assets/js/admin.js:5731
 msgid "Git Alt"
 msgstr ""
 
-#: assets/js/admin.js:5730
-#: assets/js/admin.js:6808
+#: assets/js/admin.js:5734
+#: assets/js/admin.js:6812
 msgid "GitHub"
 msgstr ""
 
-#: assets/js/admin.js:5733
+#: assets/js/admin.js:5737
 msgid "GitHub Alt"
 msgstr ""
 
-#: assets/js/admin.js:5736
+#: assets/js/admin.js:5740
 msgid "GitKraken"
 msgstr ""
 
-#: assets/js/admin.js:5739
-#: assets/js/admin.js:6811
+#: assets/js/admin.js:5743
+#: assets/js/admin.js:6815
 msgid "GitLab"
 msgstr ""
 
-#: assets/js/admin.js:5742
+#: assets/js/admin.js:5746
 msgid "Gitter"
 msgstr ""
 
-#: assets/js/admin.js:5745
+#: assets/js/admin.js:5749
 msgid "Glide"
 msgstr ""
 
-#: assets/js/admin.js:5748
+#: assets/js/admin.js:5752
 msgid "Glide G"
 msgstr ""
 
-#: assets/js/admin.js:5751
+#: assets/js/admin.js:5755
 msgid "Gofore"
 msgstr ""
 
-#: assets/js/admin.js:5754
+#: assets/js/admin.js:5758
 msgid "Golang"
 msgstr ""
 
-#: assets/js/admin.js:5757
-#: assets/js/admin.js:8136
+#: assets/js/admin.js:5761
+#: assets/js/admin.js:8140
 msgid "Goodreads"
 msgstr ""
 
-#: assets/js/admin.js:5760
+#: assets/js/admin.js:5764
 msgid "Goodreads G"
 msgstr ""
 
-#: assets/js/admin.js:5766
-#: assets/js/admin.js:8145
+#: assets/js/admin.js:5770
+#: assets/js/admin.js:8149
 msgid "Google Drive"
 msgstr ""
 
-#: assets/js/admin.js:5769
-#: assets/js/admin.js:8151
+#: assets/js/admin.js:5773
+#: assets/js/admin.js:8155
 msgid "Google Pay"
 msgstr ""
 
-#: assets/js/admin.js:5772
-#: assets/js/admin.js:6817
+#: assets/js/admin.js:5776
+#: assets/js/admin.js:6821
 msgid "Google Play"
 msgstr ""
 
-#: assets/js/admin.js:5775
+#: assets/js/admin.js:5779
 msgid "Google Plus"
 msgstr ""
 
-#: assets/js/admin.js:5778
+#: assets/js/admin.js:5782
 msgid "Google Plus G"
 msgstr ""
 
-#: assets/js/admin.js:5781
+#: assets/js/admin.js:5785
 msgid "Google Scholar"
 msgstr ""
 
-#: assets/js/admin.js:5784
-#: assets/js/admin.js:8154
+#: assets/js/admin.js:5788
+#: assets/js/admin.js:8158
 msgid "Google Wallet"
 msgstr ""
 
-#: assets/js/admin.js:5787
+#: assets/js/admin.js:5791
 msgid "Gratipay"
 msgstr ""
 
-#: assets/js/admin.js:5790
+#: assets/js/admin.js:5794
 msgid "Grav"
 msgstr ""
 
-#: assets/js/admin.js:5793
+#: assets/js/admin.js:5797
 msgid "Gripfire"
 msgstr ""
 
-#: assets/js/admin.js:5796
+#: assets/js/admin.js:5800
 msgid "Grunt"
 msgstr ""
 
-#: assets/js/admin.js:5799
+#: assets/js/admin.js:5803
 msgid "Guilded"
 msgstr ""
 
-#: assets/js/admin.js:5802
+#: assets/js/admin.js:5806
 msgid "Gulp"
 msgstr ""
 
-#: assets/js/admin.js:5805
-#: assets/js/admin.js:8160
+#: assets/js/admin.js:5809
+#: assets/js/admin.js:8164
 msgid "Hacker News"
 msgstr ""
 
-#: assets/js/admin.js:5808
+#: assets/js/admin.js:5812
 msgid "HackerRank"
 msgstr ""
 
-#: assets/js/admin.js:5811
-#: assets/js/admin.js:8163
+#: assets/js/admin.js:5815
+#: assets/js/admin.js:8167
 msgid "Hashnode"
 msgstr ""
 
-#: assets/js/admin.js:5814
+#: assets/js/admin.js:5818
 msgid "Hire A Helper"
 msgstr ""
 
-#: assets/js/admin.js:5817
+#: assets/js/admin.js:5821
 msgid "Hive"
 msgstr ""
 
-#: assets/js/admin.js:5820
+#: assets/js/admin.js:5824
 msgid "HIPS"
 msgstr ""
 
-#: assets/js/admin.js:5823
+#: assets/js/admin.js:5827
 msgid "Hooli"
 msgstr ""
 
-#: assets/js/admin.js:5826
+#: assets/js/admin.js:5830
 msgid "Hornbill"
 msgstr ""
 
-#: assets/js/admin.js:5829
+#: assets/js/admin.js:5833
 msgid "Hotjar"
 msgstr ""
 
-#: assets/js/admin.js:5832
+#: assets/js/admin.js:5836
 msgid "Houzz"
 msgstr ""
 
-#: assets/js/admin.js:5835
-#: assets/js/admin.js:8166
+#: assets/js/admin.js:5839
+#: assets/js/admin.js:8170
 msgid "HTML5"
 msgstr ""
 
-#: assets/js/admin.js:5838
+#: assets/js/admin.js:5842
 msgid "HubSpot"
 msgstr ""
 
-#: assets/js/admin.js:5841
+#: assets/js/admin.js:5845
 msgid "Ideal"
 msgstr ""
 
-#: assets/js/admin.js:5844
-#: assets/js/admin.js:8172
+#: assets/js/admin.js:5848
+#: assets/js/admin.js:8176
 msgid "IMDB"
 msgstr ""
 
-#: assets/js/admin.js:5850
+#: assets/js/admin.js:5854
 msgid "Instalod"
 msgstr ""
 
-#: assets/js/admin.js:5853
+#: assets/js/admin.js:5857
 msgid "Intercom"
 msgstr ""
 
-#: assets/js/admin.js:5856
+#: assets/js/admin.js:5860
 msgid "Internet Explorer"
 msgstr ""
 
-#: assets/js/admin.js:5859
+#: assets/js/admin.js:5863
 msgid "Invision"
 msgstr ""
 
-#: assets/js/admin.js:5862
+#: assets/js/admin.js:5866
 msgid "IOXHost"
 msgstr ""
 
-#: assets/js/admin.js:5865
+#: assets/js/admin.js:5869
 msgid "Itch.io"
 msgstr ""
 
-#: assets/js/admin.js:5868
+#: assets/js/admin.js:5872
 msgid "iTunes"
 msgstr ""
 
-#: assets/js/admin.js:5871
+#: assets/js/admin.js:5875
 msgid "iTunes Note"
 msgstr ""
 
-#: assets/js/admin.js:5874
-#: assets/js/admin.js:8193
+#: assets/js/admin.js:5878
+#: assets/js/admin.js:8197
 msgid "Java"
 msgstr ""
 
-#: assets/js/admin.js:5877
+#: assets/js/admin.js:5881
 msgid "Jedi Order"
 msgstr ""
 
-#: assets/js/admin.js:5880
+#: assets/js/admin.js:5884
 msgid "Jenkins"
 msgstr ""
 
-#: assets/js/admin.js:5883
+#: assets/js/admin.js:5887
 msgid "Jira"
 msgstr ""
 
-#: assets/js/admin.js:5886
-#: assets/js/admin.js:8202
+#: assets/js/admin.js:5890
+#: assets/js/admin.js:8206
 msgid "Joomla"
 msgstr ""
 
-#: assets/js/admin.js:5889
+#: assets/js/admin.js:5893
 msgid "Joget"
 msgstr ""
 
-#: assets/js/admin.js:5892
+#: assets/js/admin.js:5896
 msgid "JS"
 msgstr ""
 
-#: assets/js/admin.js:5895
-#: assets/js/admin.js:8205
+#: assets/js/admin.js:5899
+#: assets/js/admin.js:8209
 msgid "JSFiddle"
 msgstr ""
 
-#: assets/js/admin.js:5898
+#: assets/js/admin.js:5902
 msgid "JXL"
 msgstr ""
 
-#: assets/js/admin.js:5901
+#: assets/js/admin.js:5905
 msgid "Kaggle"
 msgstr ""
 
-#: assets/js/admin.js:5904
+#: assets/js/admin.js:5908
 msgid "Kakao Talk"
 msgstr ""
 
-#: assets/js/admin.js:5907
+#: assets/js/admin.js:5911
 msgid "Keybase"
 msgstr ""
 
-#: assets/js/admin.js:5910
+#: assets/js/admin.js:5914
 msgid "KeyCDN"
 msgstr ""
 
-#: assets/js/admin.js:5913
+#: assets/js/admin.js:5917
 msgid "Kickstarter"
 msgstr ""
 
-#: assets/js/admin.js:5916
+#: assets/js/admin.js:5920
 msgid "Kickstarter K"
 msgstr ""
 
-#: assets/js/admin.js:5919
+#: assets/js/admin.js:5923
 msgid "Korvue"
 msgstr ""
 
-#: assets/js/admin.js:5922
-#: assets/js/admin.js:8211
+#: assets/js/admin.js:5926
+#: assets/js/admin.js:8215
 msgid "Laravel"
 msgstr ""
 
-#: assets/js/admin.js:5925
+#: assets/js/admin.js:5929
 msgid "Last.fm"
 msgstr ""
 
-#: assets/js/admin.js:5928
+#: assets/js/admin.js:5932
 msgid "Leanpub"
 msgstr ""
 
-#: assets/js/admin.js:5931
+#: assets/js/admin.js:5935
 msgid "Less"
 msgstr ""
 
-#: assets/js/admin.js:5934
+#: assets/js/admin.js:5938
 msgid "Letterboxd"
 msgstr ""
 
-#: assets/js/admin.js:5937
-#: assets/js/admin.js:6826
-#: assets/js/admin.js:8217
+#: assets/js/admin.js:5941
+#: assets/js/admin.js:6830
+#: assets/js/admin.js:8221
 msgid "Line"
 msgstr ""
 
-#: assets/js/admin.js:5943
+#: assets/js/admin.js:5947
 msgid "LinkedIn In"
 msgstr ""
 
-#: assets/js/admin.js:5946
+#: assets/js/admin.js:5950
 msgid "Linode"
 msgstr ""
 
-#: assets/js/admin.js:5949
+#: assets/js/admin.js:5953
 msgid "Linktree"
 msgstr ""
 
-#: assets/js/admin.js:5952
+#: assets/js/admin.js:5956
 msgid "Linux"
 msgstr ""
 
-#: assets/js/admin.js:5955
+#: assets/js/admin.js:5959
 msgid "Lumon"
 msgstr ""
 
-#: assets/js/admin.js:5958
+#: assets/js/admin.js:5962
 msgid "Lumon Drop"
 msgstr ""
 
-#: assets/js/admin.js:5961
+#: assets/js/admin.js:5965
 msgid "Lyft"
 msgstr ""
 
-#: assets/js/admin.js:5964
-#: assets/js/admin.js:8229
+#: assets/js/admin.js:5968
+#: assets/js/admin.js:8233
 msgid "Magento"
 msgstr ""
 
-#: assets/js/admin.js:5967
-#: assets/js/admin.js:8232
+#: assets/js/admin.js:5971
+#: assets/js/admin.js:8236
 msgid "Mailchimp"
 msgstr ""
 
-#: assets/js/admin.js:5970
+#: assets/js/admin.js:5974
 msgid "Mandalorian"
 msgstr ""
 
-#: assets/js/admin.js:5973
-#: assets/js/admin.js:8235
+#: assets/js/admin.js:5977
+#: assets/js/admin.js:8239
 msgid "Markdown"
 msgstr ""
 
-#: assets/js/admin.js:5976
-#: assets/js/admin.js:6832
+#: assets/js/admin.js:5980
+#: assets/js/admin.js:6836
 msgid "Mastodon"
 msgstr ""
 
-#: assets/js/admin.js:5979
+#: assets/js/admin.js:5983
 msgid "MaxCDN"
 msgstr ""
 
-#: assets/js/admin.js:5982
+#: assets/js/admin.js:5986
 msgid "MDB"
 msgstr ""
 
-#: assets/js/admin.js:5985
+#: assets/js/admin.js:5989
 msgid "Medapps"
 msgstr ""
 
-#: assets/js/admin.js:5988
+#: assets/js/admin.js:5992
 msgid "MedRT"
 msgstr ""
 
-#: assets/js/admin.js:5991
-#: assets/js/admin.js:6835
-#: assets/js/admin.js:8241
+#: assets/js/admin.js:5995
+#: assets/js/admin.js:6839
+#: assets/js/admin.js:8245
 msgid "Medium"
 msgstr ""
 
-#: assets/js/admin.js:5994
+#: assets/js/admin.js:5998
 msgid "Meetup"
 msgstr ""
 
-#: assets/js/admin.js:5997
+#: assets/js/admin.js:6001
 msgid "Megaport"
 msgstr ""
 
-#: assets/js/admin.js:6000
+#: assets/js/admin.js:6004
 msgid "Mendeley"
 msgstr ""
 
-#: assets/js/admin.js:6003
-#: assets/js/admin.js:6841
-#: assets/js/admin.js:8250
+#: assets/js/admin.js:6007
+#: assets/js/admin.js:6845
+#: assets/js/admin.js:8254
 msgid "Meta"
 msgstr ""
 
-#: assets/js/admin.js:6006
-#: assets/js/admin.js:6844
-#: assets/js/admin.js:8256
+#: assets/js/admin.js:6010
+#: assets/js/admin.js:6848
+#: assets/js/admin.js:8260
 msgid "Microsoft"
 msgstr ""
 
-#: assets/js/admin.js:6009
+#: assets/js/admin.js:6013
 msgid "Mintbit"
 msgstr ""
 
-#: assets/js/admin.js:6012
+#: assets/js/admin.js:6016
 msgid "Mix"
 msgstr ""
 
-#: assets/js/admin.js:6015
+#: assets/js/admin.js:6019
 msgid "Mixcloud"
 msgstr ""
 
-#: assets/js/admin.js:6018
+#: assets/js/admin.js:6022
 msgid "Mixer"
 msgstr ""
 
-#: assets/js/admin.js:6021
+#: assets/js/admin.js:6025
 msgid "Mizuni"
 msgstr ""
 
-#: assets/js/admin.js:6024
+#: assets/js/admin.js:6028
 msgid "MODX"
 msgstr ""
 
-#: assets/js/admin.js:6027
+#: assets/js/admin.js:6031
 msgid "Monero"
 msgstr ""
 
-#: assets/js/admin.js:6030
+#: assets/js/admin.js:6034
 msgid "Napster"
 msgstr ""
 
-#: assets/js/admin.js:6033
+#: assets/js/admin.js:6037
 msgid "Neos"
 msgstr ""
 
-#: assets/js/admin.js:6036
+#: assets/js/admin.js:6040
 msgid "NFC Directional"
 msgstr ""
 
-#: assets/js/admin.js:6039
+#: assets/js/admin.js:6043
 msgid "NFC Symbol"
 msgstr ""
 
-#: assets/js/admin.js:6042
+#: assets/js/admin.js:6046
 msgid "Nimblr"
 msgstr ""
 
-#: assets/js/admin.js:6045
+#: assets/js/admin.js:6049
 msgid "Node"
 msgstr ""
 
-#: assets/js/admin.js:6048
+#: assets/js/admin.js:6052
 msgid "Node JS"
 msgstr ""
 
-#: assets/js/admin.js:6051
-#: assets/js/admin.js:8295
+#: assets/js/admin.js:6055
+#: assets/js/admin.js:8299
 msgid "Notion"
 msgstr ""
 
-#: assets/js/admin.js:6054
-#: assets/js/admin.js:8298
+#: assets/js/admin.js:6058
+#: assets/js/admin.js:8302
 msgid "NPM"
 msgstr ""
 
-#: assets/js/admin.js:6057
+#: assets/js/admin.js:6061
 msgid "NS8"
 msgstr ""
 
-#: assets/js/admin.js:6060
+#: assets/js/admin.js:6064
 msgid "Nutritionix"
 msgstr ""
 
-#: assets/js/admin.js:6063
+#: assets/js/admin.js:6067
 msgid "Octopus Deploy"
 msgstr ""
 
-#: assets/js/admin.js:6066
+#: assets/js/admin.js:6070
 msgid "Odnoklassniki"
 msgstr ""
 
-#: assets/js/admin.js:6069
+#: assets/js/admin.js:6073
 msgid "Odysee"
 msgstr ""
 
-#: assets/js/admin.js:6072
+#: assets/js/admin.js:6076
 msgid "Old Republic"
 msgstr ""
 
-#: assets/js/admin.js:6075
-#: assets/js/admin.js:6856
-#: assets/js/admin.js:8310
+#: assets/js/admin.js:6079
+#: assets/js/admin.js:6860
+#: assets/js/admin.js:8314
 msgid "OpenAI"
 msgstr ""
 
-#: assets/js/admin.js:6078
+#: assets/js/admin.js:6082
 msgid "OpenCart"
 msgstr ""
 
-#: assets/js/admin.js:6081
+#: assets/js/admin.js:6085
 msgid "OpenID"
 msgstr ""
 
-#: assets/js/admin.js:6084
+#: assets/js/admin.js:6088
 msgid "OpenSUSE"
 msgstr ""
 
-#: assets/js/admin.js:6087
+#: assets/js/admin.js:6091
 msgid "Opera"
 msgstr ""
 
-#: assets/js/admin.js:6090
+#: assets/js/admin.js:6094
 msgid "OptinMonster"
 msgstr ""
 
-#: assets/js/admin.js:6093
+#: assets/js/admin.js:6097
 msgid "ORCID"
 msgstr ""
 
-#: assets/js/admin.js:6096
+#: assets/js/admin.js:6100
 msgid "OSI"
 msgstr ""
 
-#: assets/js/admin.js:6099
+#: assets/js/admin.js:6103
 msgid "Padlet"
 msgstr ""
 
-#: assets/js/admin.js:6102
+#: assets/js/admin.js:6106
 msgid "Page4"
 msgstr ""
 
-#: assets/js/admin.js:6105
+#: assets/js/admin.js:6109
 msgid "Pagelines"
 msgstr ""
 
-#: assets/js/admin.js:6108
+#: assets/js/admin.js:6112
 msgid "Palfed"
 msgstr ""
 
-#: assets/js/admin.js:6111
+#: assets/js/admin.js:6115
 msgid "Pandora"
 msgstr ""
 
-#: assets/js/admin.js:6114
-#: assets/js/admin.js:8322
+#: assets/js/admin.js:6118
+#: assets/js/admin.js:8326
 msgid "Patreon"
 msgstr ""
 
-#: assets/js/admin.js:6117
-#: assets/js/admin.js:6862
-#: assets/js/admin.js:8328
+#: assets/js/admin.js:6121
+#: assets/js/admin.js:6866
+#: assets/js/admin.js:8332
 msgid "PayPal"
 msgstr ""
 
-#: assets/js/admin.js:6120
+#: assets/js/admin.js:6124
 msgid "Perbyte"
 msgstr ""
 
-#: assets/js/admin.js:6123
+#: assets/js/admin.js:6127
 msgid "Periscope"
 msgstr ""
 
-#: assets/js/admin.js:6126
+#: assets/js/admin.js:6130
 msgid "Phabricator"
 msgstr ""
 
-#: assets/js/admin.js:6129
+#: assets/js/admin.js:6133
 msgid "Phoenix Framework"
 msgstr ""
 
-#: assets/js/admin.js:6132
+#: assets/js/admin.js:6136
 msgid "Phoenix Squadron"
 msgstr ""
 
-#: assets/js/admin.js:6135
-#: assets/js/admin.js:8334
+#: assets/js/admin.js:6139
+#: assets/js/admin.js:8338
 msgid "PHP"
 msgstr ""
 
-#: assets/js/admin.js:6138
+#: assets/js/admin.js:6142
 msgid "Pied Piper"
 msgstr ""
 
-#: assets/js/admin.js:6141
+#: assets/js/admin.js:6145
 msgid "Pied Piper Alt"
 msgstr ""
 
-#: assets/js/admin.js:6144
+#: assets/js/admin.js:6148
 msgid "Pied Piper Hat"
 msgstr ""
 
-#: assets/js/admin.js:6147
+#: assets/js/admin.js:6151
 msgid "Pied Piper PP"
 msgstr ""
 
-#: assets/js/admin.js:6153
+#: assets/js/admin.js:6157
 msgid "Pinterest P"
 msgstr ""
 
-#: assets/js/admin.js:6156
+#: assets/js/admin.js:6160
 msgid "Pix"
 msgstr ""
 
-#: assets/js/admin.js:6159
+#: assets/js/admin.js:6163
 msgid "PixelFed"
 msgstr ""
 
-#: assets/js/admin.js:6162
+#: assets/js/admin.js:6166
 msgid "Pixiv"
 msgstr ""
 
-#: assets/js/admin.js:6165
-#: assets/js/admin.js:6871
+#: assets/js/admin.js:6169
+#: assets/js/admin.js:6875
 msgid "PlayStation"
 msgstr ""
 
-#: assets/js/admin.js:6168
+#: assets/js/admin.js:6172
 msgid "Product Hunt"
 msgstr ""
 
-#: assets/js/admin.js:6171
+#: assets/js/admin.js:6175
 msgid "Pushed"
 msgstr ""
 
-#: assets/js/admin.js:6174
-#: assets/js/admin.js:8376
+#: assets/js/admin.js:6178
+#: assets/js/admin.js:8380
 msgid "Python"
 msgstr ""
 
-#: assets/js/admin.js:6177
+#: assets/js/admin.js:6181
 msgid "QQ"
 msgstr ""
 
-#: assets/js/admin.js:6180
+#: assets/js/admin.js:6184
 msgid "Quinscape"
 msgstr ""
 
-#: assets/js/admin.js:6183
-#: assets/js/admin.js:6874
-#: assets/js/admin.js:8379
+#: assets/js/admin.js:6187
+#: assets/js/admin.js:6878
+#: assets/js/admin.js:8383
 msgid "Quora"
 msgstr ""
 
-#: assets/js/admin.js:6186
+#: assets/js/admin.js:6190
 msgid "R Project"
 msgstr ""
 
-#: assets/js/admin.js:6189
+#: assets/js/admin.js:6193
 msgid "Raspberry Pi"
 msgstr ""
 
-#: assets/js/admin.js:6192
+#: assets/js/admin.js:6196
 msgid "Ravelry"
 msgstr ""
 
-#: assets/js/admin.js:6195
-#: assets/js/admin.js:8385
+#: assets/js/admin.js:6199
+#: assets/js/admin.js:8389
 msgid "React"
 msgstr ""
 
-#: assets/js/admin.js:6198
+#: assets/js/admin.js:6202
 msgid "Reacteurope"
 msgstr ""
 
-#: assets/js/admin.js:6201
+#: assets/js/admin.js:6205
 msgid "Readme"
 msgstr ""
 
-#: assets/js/admin.js:6204
+#: assets/js/admin.js:6208
 msgid "Rebel"
 msgstr ""
 
-#: assets/js/admin.js:6207
+#: assets/js/admin.js:6211
 msgid "Red Hat"
 msgstr ""
 
-#: assets/js/admin.js:6210
+#: assets/js/admin.js:6214
 msgid "Red River"
 msgstr ""
 
-#: assets/js/admin.js:6216
+#: assets/js/admin.js:6220
 msgid "Reddit Alien"
 msgstr ""
 
-#: assets/js/admin.js:6219
+#: assets/js/admin.js:6223
 msgid "Renren"
 msgstr ""
 
-#: assets/js/admin.js:6222
+#: assets/js/admin.js:6226
 msgid "Replyd"
 msgstr ""
 
-#: assets/js/admin.js:6225
+#: assets/js/admin.js:6229
 msgid "ResearchGate"
 msgstr ""
 
-#: assets/js/admin.js:6228
+#: assets/js/admin.js:6232
 msgid "Resolving"
 msgstr ""
 
-#: assets/js/admin.js:6231
+#: assets/js/admin.js:6235
 msgid "Rev"
 msgstr ""
 
-#: assets/js/admin.js:6234
+#: assets/js/admin.js:6238
 msgid "Rocketchat"
 msgstr ""
 
-#: assets/js/admin.js:6237
+#: assets/js/admin.js:6241
 msgid "Rockrms"
 msgstr ""
 
-#: assets/js/admin.js:6240
+#: assets/js/admin.js:6244
 msgid "Rust"
 msgstr ""
 
-#: assets/js/admin.js:6243
-#: assets/js/admin.js:8394
+#: assets/js/admin.js:6247
+#: assets/js/admin.js:8398
 msgid "Safari"
 msgstr ""
 
-#: assets/js/admin.js:6246
+#: assets/js/admin.js:6250
 msgid "Salesforce"
 msgstr ""
 
-#: assets/js/admin.js:6249
+#: assets/js/admin.js:6253
 msgid "Sass"
 msgstr ""
 
-#: assets/js/admin.js:6252
+#: assets/js/admin.js:6256
 msgid "Schlix"
 msgstr ""
 
-#: assets/js/admin.js:6255
+#: assets/js/admin.js:6259
 msgid "ScreenPal"
 msgstr ""
 
-#: assets/js/admin.js:6258
+#: assets/js/admin.js:6262
 msgid "Scribd"
 msgstr ""
 
-#: assets/js/admin.js:6261
+#: assets/js/admin.js:6265
 msgid "Searchengin"
 msgstr ""
 
-#: assets/js/admin.js:6267
+#: assets/js/admin.js:6271
 msgid "Sellcast"
 msgstr ""
 
-#: assets/js/admin.js:6270
+#: assets/js/admin.js:6274
 msgid "Sellsy"
 msgstr ""
 
-#: assets/js/admin.js:6273
+#: assets/js/admin.js:6277
 msgid "Servicestack"
 msgstr ""
 
-#: assets/js/admin.js:6276
+#: assets/js/admin.js:6280
 msgid "Shirts In Bulk"
 msgstr ""
 
-#: assets/js/admin.js:6279
+#: assets/js/admin.js:6283
 msgid "Shoelace"
 msgstr ""
 
-#: assets/js/admin.js:6282
+#: assets/js/admin.js:6286
 msgid "Shopify"
 msgstr ""
 
-#: assets/js/admin.js:6285
+#: assets/js/admin.js:6289
 msgid "Shopware"
 msgstr ""
 
-#: assets/js/admin.js:6288
+#: assets/js/admin.js:6292
 msgid "Signal Messenger"
 msgstr ""
 
-#: assets/js/admin.js:6291
+#: assets/js/admin.js:6295
 msgid "SimplyBuilt"
 msgstr ""
 
-#: assets/js/admin.js:6294
+#: assets/js/admin.js:6298
 msgid "Sistrix"
 msgstr ""
 
-#: assets/js/admin.js:6297
+#: assets/js/admin.js:6301
 msgid "Sith"
 msgstr ""
 
-#: assets/js/admin.js:6300
+#: assets/js/admin.js:6304
 msgid "Sitrox"
 msgstr ""
 
-#: assets/js/admin.js:6303
-#: assets/js/admin.js:8403
+#: assets/js/admin.js:6307
+#: assets/js/admin.js:8407
 msgid "Sketch"
 msgstr ""
 
-#: assets/js/admin.js:6306
+#: assets/js/admin.js:6310
 msgid "SkyAtlas"
 msgstr ""
 
-#: assets/js/admin.js:6309
-#: assets/js/admin.js:6886
-#: assets/js/admin.js:8406
+#: assets/js/admin.js:6313
+#: assets/js/admin.js:6890
+#: assets/js/admin.js:8410
 msgid "Skype"
 msgstr ""
 
-#: assets/js/admin.js:6312
-#: assets/js/admin.js:6889
-#: assets/js/admin.js:8409
+#: assets/js/admin.js:6316
+#: assets/js/admin.js:6893
+#: assets/js/admin.js:8413
 msgid "Slack"
 msgstr ""
 
-#: assets/js/admin.js:6315
+#: assets/js/admin.js:6319
 msgid "SlideShare"
 msgstr ""
 
-#: assets/js/admin.js:6318
-#: assets/js/admin.js:6892
-#: assets/js/admin.js:8415
+#: assets/js/admin.js:6322
+#: assets/js/admin.js:6896
+#: assets/js/admin.js:8419
 msgid "Snapchat"
 msgstr ""
 
-#: assets/js/admin.js:6321
+#: assets/js/admin.js:6325
 msgid "SoundCloud"
 msgstr ""
 
-#: assets/js/admin.js:6324
+#: assets/js/admin.js:6328
 msgid "Sourcetree"
 msgstr ""
 
-#: assets/js/admin.js:6327
+#: assets/js/admin.js:6331
 msgid "Space Awesome"
 msgstr ""
 
-#: assets/js/admin.js:6330
+#: assets/js/admin.js:6334
 msgid "Speakap"
 msgstr ""
 
-#: assets/js/admin.js:6333
+#: assets/js/admin.js:6337
 msgid "Speaker Deck"
 msgstr ""
 
-#: assets/js/admin.js:6339
+#: assets/js/admin.js:6343
 msgid "Square Behance"
 msgstr ""
 
-#: assets/js/admin.js:6342
+#: assets/js/admin.js:6346
 msgid "Square Bluesky"
 msgstr ""
 
-#: assets/js/admin.js:6345
+#: assets/js/admin.js:6349
 msgid "Square Dribbble"
 msgstr ""
 
-#: assets/js/admin.js:6348
+#: assets/js/admin.js:6352
 msgid "Square Facebook"
 msgstr ""
 
-#: assets/js/admin.js:6351
+#: assets/js/admin.js:6355
 msgid "Square Figma"
 msgstr ""
 
-#: assets/js/admin.js:6354
+#: assets/js/admin.js:6358
 msgid "Square Font Awesome"
 msgstr ""
 
-#: assets/js/admin.js:6357
+#: assets/js/admin.js:6361
 msgid "Square Font Awesome Stroke"
 msgstr ""
 
-#: assets/js/admin.js:6360
+#: assets/js/admin.js:6364
 msgid "Square Git"
 msgstr ""
 
-#: assets/js/admin.js:6363
+#: assets/js/admin.js:6367
 msgid "Square GitHub"
 msgstr ""
 
-#: assets/js/admin.js:6366
+#: assets/js/admin.js:6370
 msgid "Square GitLab"
 msgstr ""
 
-#: assets/js/admin.js:6369
+#: assets/js/admin.js:6373
 msgid "Square Google Plus"
 msgstr ""
 
-#: assets/js/admin.js:6372
+#: assets/js/admin.js:6376
 msgid "Square Hacker News"
 msgstr ""
 
-#: assets/js/admin.js:6375
+#: assets/js/admin.js:6379
 msgid "Square Instagram"
 msgstr ""
 
-#: assets/js/admin.js:6378
+#: assets/js/admin.js:6382
 msgid "Square JS"
 msgstr ""
 
-#: assets/js/admin.js:6381
+#: assets/js/admin.js:6385
 msgid "Square Last.fm"
 msgstr ""
 
-#: assets/js/admin.js:6384
+#: assets/js/admin.js:6388
 msgid "Square Letterboxd"
 msgstr ""
 
-#: assets/js/admin.js:6387
+#: assets/js/admin.js:6391
 msgid "Square LinkedIn"
 msgstr ""
 
-#: assets/js/admin.js:6390
+#: assets/js/admin.js:6394
 msgid "Square Odnoklassniki"
 msgstr ""
 
-#: assets/js/admin.js:6393
+#: assets/js/admin.js:6397
 msgid "Square Pied Piper"
 msgstr ""
 
-#: assets/js/admin.js:6396
+#: assets/js/admin.js:6400
 msgid "Square Pinterest"
 msgstr ""
 
-#: assets/js/admin.js:6399
+#: assets/js/admin.js:6403
 msgid "Square Reddit"
 msgstr ""
 
-#: assets/js/admin.js:6402
+#: assets/js/admin.js:6406
 msgid "Square Snapchat"
 msgstr ""
 
-#: assets/js/admin.js:6405
+#: assets/js/admin.js:6409
 msgid "Square Steam"
 msgstr ""
 
-#: assets/js/admin.js:6408
+#: assets/js/admin.js:6412
 msgid "Square Threads"
 msgstr ""
 
-#: assets/js/admin.js:6411
+#: assets/js/admin.js:6415
 msgid "Square Tumblr"
 msgstr ""
 
-#: assets/js/admin.js:6414
+#: assets/js/admin.js:6418
 msgid "Square Twitter"
 msgstr ""
 
-#: assets/js/admin.js:6417
+#: assets/js/admin.js:6421
 msgid "Square Upwork"
 msgstr ""
 
-#: assets/js/admin.js:6420
+#: assets/js/admin.js:6424
 msgid "Square Viadeo"
 msgstr ""
 
-#: assets/js/admin.js:6423
+#: assets/js/admin.js:6427
 msgid "Square Vimeo"
 msgstr ""
 
-#: assets/js/admin.js:6426
+#: assets/js/admin.js:6430
 msgid "Square Web Awesome"
 msgstr ""
 
-#: assets/js/admin.js:6429
+#: assets/js/admin.js:6433
 msgid "Square Web Awesome Stroke"
 msgstr ""
 
-#: assets/js/admin.js:6432
+#: assets/js/admin.js:6436
 msgid "Square WhatsApp"
 msgstr ""
 
-#: assets/js/admin.js:6435
+#: assets/js/admin.js:6439
 msgid "Square X Twitter"
 msgstr ""
 
-#: assets/js/admin.js:6438
+#: assets/js/admin.js:6442
 msgid "Square Xing"
 msgstr ""
 
-#: assets/js/admin.js:6441
+#: assets/js/admin.js:6445
 msgid "Square YouTube"
 msgstr ""
 
-#: assets/js/admin.js:6444
-#: assets/js/admin.js:8430
+#: assets/js/admin.js:6448
+#: assets/js/admin.js:8434
 msgid "Squarespace"
 msgstr ""
 
-#: assets/js/admin.js:6447
+#: assets/js/admin.js:6451
 msgid "Stack Exchange"
 msgstr ""
 
-#: assets/js/admin.js:6450
-#: assets/js/admin.js:6901
+#: assets/js/admin.js:6454
+#: assets/js/admin.js:6905
 msgid "Stack Overflow"
 msgstr ""
 
-#: assets/js/admin.js:6453
+#: assets/js/admin.js:6457
 msgid "Stackpath"
 msgstr ""
 
-#: assets/js/admin.js:6456
+#: assets/js/admin.js:6460
 msgid "Staylinked"
 msgstr ""
 
-#: assets/js/admin.js:6459
-#: assets/js/admin.js:6904
-#: assets/js/admin.js:8439
+#: assets/js/admin.js:6463
+#: assets/js/admin.js:6908
+#: assets/js/admin.js:8443
 msgid "Steam"
 msgstr ""
 
-#: assets/js/admin.js:6462
+#: assets/js/admin.js:6466
 msgid "Steam Symbol"
 msgstr ""
 
-#: assets/js/admin.js:6465
+#: assets/js/admin.js:6469
 msgid "Sticker Mule"
 msgstr ""
 
-#: assets/js/admin.js:6468
-#: assets/js/admin.js:6907
+#: assets/js/admin.js:6472
+#: assets/js/admin.js:6911
 msgid "Strava"
 msgstr ""
 
-#: assets/js/admin.js:6471
-#: assets/js/admin.js:6910
-#: assets/js/admin.js:8442
+#: assets/js/admin.js:6475
+#: assets/js/admin.js:6914
+#: assets/js/admin.js:8446
 msgid "Stripe"
 msgstr ""
 
-#: assets/js/admin.js:6474
+#: assets/js/admin.js:6478
 msgid "Stripe S"
 msgstr ""
 
-#: assets/js/admin.js:6477
+#: assets/js/admin.js:6481
 msgid "Stubber"
 msgstr ""
 
-#: assets/js/admin.js:6480
+#: assets/js/admin.js:6484
 msgid "Studiovinari"
 msgstr ""
 
-#: assets/js/admin.js:6483
+#: assets/js/admin.js:6487
 msgid "StumbleUpon"
 msgstr ""
 
-#: assets/js/admin.js:6486
+#: assets/js/admin.js:6490
 msgid "StumbleUpon Circle"
 msgstr ""
 
-#: assets/js/admin.js:6489
+#: assets/js/admin.js:6493
 msgid "Superpowers"
 msgstr ""
 
-#: assets/js/admin.js:6492
+#: assets/js/admin.js:6496
 msgid "Supple"
 msgstr ""
 
-#: assets/js/admin.js:6495
+#: assets/js/admin.js:6499
 msgid "SUSE"
 msgstr ""
 
-#: assets/js/admin.js:6498
-#: assets/js/admin.js:8454
+#: assets/js/admin.js:6502
+#: assets/js/admin.js:8458
 msgid "Swift"
 msgstr ""
 
-#: assets/js/admin.js:6501
+#: assets/js/admin.js:6505
 msgid "Symfony"
 msgstr ""
 
-#: assets/js/admin.js:6504
+#: assets/js/admin.js:6508
 msgid "TeamSpeak"
 msgstr ""
 
-#: assets/js/admin.js:6507
+#: assets/js/admin.js:6511
 msgid "TeX"
 msgstr ""
 
-#: assets/js/admin.js:6510
-#: assets/js/admin.js:6916
-#: assets/js/admin.js:8460
+#: assets/js/admin.js:6514
+#: assets/js/admin.js:6920
+#: assets/js/admin.js:8464
 msgid "Telegram"
 msgstr ""
 
-#: assets/js/admin.js:6513
+#: assets/js/admin.js:6517
 msgid "Tencent Weibo"
 msgstr ""
 
-#: assets/js/admin.js:6516
+#: assets/js/admin.js:6520
 msgid "The Red Yeti"
 msgstr ""
 
-#: assets/js/admin.js:6519
+#: assets/js/admin.js:6523
 msgid "Themeco"
 msgstr ""
 
-#: assets/js/admin.js:6522
+#: assets/js/admin.js:6526
 msgid "ThemeIsle"
 msgstr ""
 
-#: assets/js/admin.js:6525
+#: assets/js/admin.js:6529
 msgid "Think Peaks"
 msgstr ""
 
-#: assets/js/admin.js:6528
-#: assets/js/admin.js:6922
+#: assets/js/admin.js:6532
+#: assets/js/admin.js:6926
 msgid "Threads"
 msgstr ""
 
-#: assets/js/admin.js:6531
+#: assets/js/admin.js:6535
 msgid "Tidal"
 msgstr ""
 
-#: assets/js/admin.js:6534
-#: assets/js/admin.js:6928
-#: assets/js/admin.js:8466
+#: assets/js/admin.js:6538
+#: assets/js/admin.js:6932
+#: assets/js/admin.js:8470
 msgid "TikTok"
 msgstr ""
 
-#: assets/js/admin.js:6537
+#: assets/js/admin.js:6541
 msgid "Trade Federation"
 msgstr ""
 
-#: assets/js/admin.js:6540
-#: assets/js/admin.js:6931
-#: assets/js/admin.js:8475
+#: assets/js/admin.js:6544
+#: assets/js/admin.js:6935
+#: assets/js/admin.js:8479
 msgid "Trello"
 msgstr ""
 
-#: assets/js/admin.js:6543
-#: assets/js/admin.js:8478
+#: assets/js/admin.js:6547
+#: assets/js/admin.js:8482
 msgid "Tumblr"
 msgstr ""
 
-#: assets/js/admin.js:6552
+#: assets/js/admin.js:6556
 msgid "Typo3"
 msgstr ""
 
-#: assets/js/admin.js:6555
-#: assets/js/admin.js:8493
+#: assets/js/admin.js:6559
+#: assets/js/admin.js:8497
 msgid "Uber"
 msgstr ""
 
-#: assets/js/admin.js:6558
-#: assets/js/admin.js:6949
-#: assets/js/admin.js:8499
+#: assets/js/admin.js:6562
+#: assets/js/admin.js:6953
+#: assets/js/admin.js:8503
 msgid "Ubuntu"
 msgstr ""
 
-#: assets/js/admin.js:6561
+#: assets/js/admin.js:6565
 msgid "UIkit"
 msgstr ""
 
-#: assets/js/admin.js:6564
+#: assets/js/admin.js:6568
 msgid "Umbraco"
 msgstr ""
 
-#: assets/js/admin.js:6567
+#: assets/js/admin.js:6571
 msgid "Uncharted"
 msgstr ""
 
-#: assets/js/admin.js:6570
-#: assets/js/admin.js:6952
+#: assets/js/admin.js:6574
+#: assets/js/admin.js:6956
 msgid "Unity"
 msgstr ""
 
-#: assets/js/admin.js:6573
+#: assets/js/admin.js:6577
 msgid "Uniregistry"
 msgstr ""
 
-#: assets/js/admin.js:6576
-#: assets/js/admin.js:8502
+#: assets/js/admin.js:6580
+#: assets/js/admin.js:8506
 msgid "Unsplash"
 msgstr ""
 
-#: assets/js/admin.js:6579
+#: assets/js/admin.js:6583
 msgid "Untappd"
 msgstr ""
 
-#: assets/js/admin.js:6582
+#: assets/js/admin.js:6586
 msgid "UPS"
 msgstr ""
 
-#: assets/js/admin.js:6585
+#: assets/js/admin.js:6589
 msgid "Upwork"
 msgstr ""
 
-#: assets/js/admin.js:6588
+#: assets/js/admin.js:6592
 msgid "USB"
 msgstr ""
 
-#: assets/js/admin.js:6591
+#: assets/js/admin.js:6595
 msgid "USPS"
 msgstr ""
 
-#: assets/js/admin.js:6594
+#: assets/js/admin.js:6598
 msgid "Ussunnah"
 msgstr ""
 
-#: assets/js/admin.js:6597
+#: assets/js/admin.js:6601
 msgid "Vaadin"
 msgstr ""
 
-#: assets/js/admin.js:6600
+#: assets/js/admin.js:6604
 msgid "Viacoin"
 msgstr ""
 
-#: assets/js/admin.js:6603
+#: assets/js/admin.js:6607
 msgid "Viadeo"
 msgstr ""
 
-#: assets/js/admin.js:6606
+#: assets/js/admin.js:6610
 msgid "Viber"
 msgstr ""
 
-#: assets/js/admin.js:6609
-#: assets/js/admin.js:6955
-#: assets/js/admin.js:8508
+#: assets/js/admin.js:6613
+#: assets/js/admin.js:6959
+#: assets/js/admin.js:8512
 msgid "Vimeo"
 msgstr ""
 
-#: assets/js/admin.js:6612
+#: assets/js/admin.js:6616
 msgid "Vimeo V"
 msgstr ""
 
-#: assets/js/admin.js:6615
+#: assets/js/admin.js:6619
 msgid "Vine"
 msgstr ""
 
-#: assets/js/admin.js:6618
-#: assets/js/admin.js:8517
+#: assets/js/admin.js:6622
+#: assets/js/admin.js:8521
 msgid "VK"
 msgstr ""
 
-#: assets/js/admin.js:6621
+#: assets/js/admin.js:6625
 msgid "VNV"
 msgstr ""
 
-#: assets/js/admin.js:6624
+#: assets/js/admin.js:6628
 msgid "VSCO"
 msgstr ""
 
-#: assets/js/admin.js:6627
+#: assets/js/admin.js:6631
 msgid "VueJS"
 msgstr ""
 
-#: assets/js/admin.js:6630
+#: assets/js/admin.js:6634
 msgid "Watchman Monitoring"
 msgstr ""
 
-#: assets/js/admin.js:6633
+#: assets/js/admin.js:6637
 msgid "Waze"
 msgstr ""
 
-#: assets/js/admin.js:6636
-#: assets/js/admin.js:8532
+#: assets/js/admin.js:6640
+#: assets/js/admin.js:8536
 msgid "Webflow"
 msgstr ""
 
-#: assets/js/admin.js:6639
+#: assets/js/admin.js:6643
 msgid "Web Awesome"
 msgstr ""
 
-#: assets/js/admin.js:6642
+#: assets/js/admin.js:6646
 msgid "Weebly"
 msgstr ""
 
-#: assets/js/admin.js:6645
+#: assets/js/admin.js:6649
 msgid "Weibo"
 msgstr ""
 
-#: assets/js/admin.js:6648
+#: assets/js/admin.js:6652
 msgid "Weixin"
 msgstr ""
 
-#: assets/js/admin.js:6654
+#: assets/js/admin.js:6658
 msgid "WHMCS"
 msgstr ""
 
-#: assets/js/admin.js:6657
+#: assets/js/admin.js:6661
 msgid "Wikipedia W"
 msgstr ""
 
-#: assets/js/admin.js:6660
-#: assets/js/admin.js:6967
-#: assets/js/admin.js:8544
+#: assets/js/admin.js:6664
+#: assets/js/admin.js:6971
+#: assets/js/admin.js:8548
 msgid "Windows"
 msgstr ""
 
-#: assets/js/admin.js:6663
+#: assets/js/admin.js:6667
 msgid "Wirsindhandwerk"
 msgstr ""
 
-#: assets/js/admin.js:6666
+#: assets/js/admin.js:6670
 msgid "Wix"
 msgstr ""
 
-#: assets/js/admin.js:6669
+#: assets/js/admin.js:6673
 msgid "Wizards of the Coast"
 msgstr ""
 
-#: assets/js/admin.js:6672
+#: assets/js/admin.js:6676
 msgid "Wodu"
 msgstr ""
 
-#: assets/js/admin.js:6675
+#: assets/js/admin.js:6679
 msgid "Wolf Pack Battalion"
 msgstr ""
 
-#: assets/js/admin.js:6681
+#: assets/js/admin.js:6685
 msgid "WordPress Simple"
 msgstr ""
 
-#: assets/js/admin.js:6684
+#: assets/js/admin.js:6688
 msgid "WPBeginner"
 msgstr ""
 
-#: assets/js/admin.js:6687
+#: assets/js/admin.js:6691
 msgid "WPExplorer"
 msgstr ""
 
-#: assets/js/admin.js:6690
+#: assets/js/admin.js:6694
 msgid "WPForms"
 msgstr ""
 
-#: assets/js/admin.js:6693
+#: assets/js/admin.js:6697
 msgid "W3C"
 msgstr ""
 
-#: assets/js/admin.js:6696
+#: assets/js/admin.js:6700
 msgid "X Twitter"
 msgstr ""
 
-#: assets/js/admin.js:6699
-#: assets/js/admin.js:6973
-#: assets/js/admin.js:8559
+#: assets/js/admin.js:6703
+#: assets/js/admin.js:6977
+#: assets/js/admin.js:8563
 msgid "Xbox"
 msgstr ""
 
-#: assets/js/admin.js:6705
+#: assets/js/admin.js:6709
 msgid "Y Combinator"
 msgstr ""
 
-#: assets/js/admin.js:6708
-#: assets/js/admin.js:8565
+#: assets/js/admin.js:6712
+#: assets/js/admin.js:8569
 msgid "Yahoo"
 msgstr ""
 
-#: assets/js/admin.js:6711
+#: assets/js/admin.js:6715
 msgid "Yammer"
 msgstr ""
 
-#: assets/js/admin.js:6714
+#: assets/js/admin.js:6718
 msgid "Yandex"
 msgstr ""
 
-#: assets/js/admin.js:6717
+#: assets/js/admin.js:6721
 msgid "Yandex International"
 msgstr ""
 
-#: assets/js/admin.js:6720
-#: assets/js/admin.js:8568
+#: assets/js/admin.js:6724
+#: assets/js/admin.js:8572
 msgid "Yarn"
 msgstr ""
 
-#: assets/js/admin.js:6723
-#: assets/js/admin.js:6976
+#: assets/js/admin.js:6727
+#: assets/js/admin.js:6980
 msgid "Yelp"
 msgstr ""
 
-#: assets/js/admin.js:6726
+#: assets/js/admin.js:6730
 msgid "Yoast"
 msgstr ""
 
-#: assets/js/admin.js:6732
+#: assets/js/admin.js:6736
 msgid "Zhihu"
 msgstr ""
 
-#: assets/js/admin.js:6739
+#: assets/js/admin.js:6743
 msgid "Alexa"
 msgstr ""
 
-#: assets/js/admin.js:6748
-#: assets/js/admin.js:7881
+#: assets/js/admin.js:6752
+#: assets/js/admin.js:7885
 msgid "AMD"
 msgstr ""
 
-#: assets/js/admin.js:6754
+#: assets/js/admin.js:6758
 msgid "Android2"
 msgstr ""
 
-#: assets/js/admin.js:6757
+#: assets/js/admin.js:6761
 msgid "Anthropic"
 msgstr ""
 
-#: assets/js/admin.js:6763
-#: assets/js/admin.js:7905
+#: assets/js/admin.js:6767
+#: assets/js/admin.js:7909
 msgid "Apple Music"
 msgstr ""
 
-#: assets/js/admin.js:6769
-#: assets/js/admin.js:7941
+#: assets/js/admin.js:6773
+#: assets/js/admin.js:7945
 msgid "Bing"
 msgstr ""
 
-#: assets/js/admin.js:6772
+#: assets/js/admin.js:6776
 msgid "Bluesky"
 msgstr ""
 
-#: assets/js/admin.js:6775
+#: assets/js/admin.js:6779
 msgid "Browser Chrome"
 msgstr ""
 
-#: assets/js/admin.js:6778
+#: assets/js/admin.js:6782
 msgid "Browser Edge"
 msgstr ""
 
-#: assets/js/admin.js:6781
+#: assets/js/admin.js:6785
 msgid "Browser Firefox"
 msgstr ""
 
-#: assets/js/admin.js:6784
+#: assets/js/admin.js:6788
 msgid "Browser Safari"
 msgstr ""
 
-#: assets/js/admin.js:6787
-#: assets/js/admin.js:7995
+#: assets/js/admin.js:6791
+#: assets/js/admin.js:7999
 msgid "Claude"
 msgstr ""
 
-#: assets/js/admin.js:6823
+#: assets/js/admin.js:6827
 msgid "JavaScript"
 msgstr ""
 
-#: assets/js/admin.js:6838
+#: assets/js/admin.js:6842
 msgid "Messenger"
 msgstr ""
 
-#: assets/js/admin.js:6847
-#: assets/js/admin.js:8262
+#: assets/js/admin.js:6851
+#: assets/js/admin.js:8266
 msgid "Microsoft Teams"
 msgstr ""
 
-#: assets/js/admin.js:6850
+#: assets/js/admin.js:6854
 msgid "Nintendo Switch"
 msgstr ""
 
-#: assets/js/admin.js:6853
-#: assets/js/admin.js:8304
+#: assets/js/admin.js:6857
+#: assets/js/admin.js:8308
 msgid "Nvidia"
 msgstr ""
 
-#: assets/js/admin.js:6859
+#: assets/js/admin.js:6863
 msgid "OpenCollective"
 msgstr ""
 
-#: assets/js/admin.js:6865
+#: assets/js/admin.js:6869
 msgid "Perplexity"
 msgstr ""
 
-#: assets/js/admin.js:6880
+#: assets/js/admin.js:6884
 msgid "Signal"
 msgstr ""
 
-#: assets/js/admin.js:6883
+#: assets/js/admin.js:6887
 msgid "Sina Weibo"
 msgstr ""
 
-#: assets/js/admin.js:6895
+#: assets/js/admin.js:6899
 msgid "SourceForge"
 msgstr ""
 
-#: assets/js/admin.js:6913
+#: assets/js/admin.js:6917
 msgid "Substack"
 msgstr ""
 
-#: assets/js/admin.js:6919
+#: assets/js/admin.js:6923
 msgid "Tencent QQ"
 msgstr ""
 
-#: assets/js/admin.js:6925
-#: assets/js/admin.js:7670
+#: assets/js/admin.js:6929
+#: assets/js/admin.js:7674
 msgid "Threads Fill"
 msgstr ""
 
-#: assets/js/admin.js:6940
+#: assets/js/admin.js:6944
 msgid "Twitter X"
 msgstr ""
 
-#: assets/js/admin.js:6943
+#: assets/js/admin.js:6947
 msgid "Tux"
 msgstr ""
 
-#: assets/js/admin.js:6946
+#: assets/js/admin.js:6950
 msgid "TypeScript"
 msgstr ""
 
-#: assets/js/admin.js:6958
-#: assets/js/admin.js:8538
+#: assets/js/admin.js:6962
+#: assets/js/admin.js:8542
 msgid "WeChat"
 msgstr ""
 
-#: assets/js/admin.js:6964
+#: assets/js/admin.js:6968
 msgid "Wikipedia"
 msgstr ""
 
-#: assets/js/admin.js:6986
+#: assets/js/admin.js:6990
 msgid "Alibaba Cloud Fill"
 msgstr ""
 
-#: assets/js/admin.js:6989
+#: assets/js/admin.js:6993
 msgid "Alibaba Cloud Line"
 msgstr ""
 
-#: assets/js/admin.js:6992
+#: assets/js/admin.js:6996
 msgid "Alipay Fill"
 msgstr ""
 
-#: assets/js/admin.js:6995
+#: assets/js/admin.js:6999
 msgid "Alipay Line"
 msgstr ""
 
-#: assets/js/admin.js:6998
+#: assets/js/admin.js:7002
 msgid "Amazon Fill"
 msgstr ""
 
-#: assets/js/admin.js:7001
+#: assets/js/admin.js:7005
 msgid "Amazon Line"
 msgstr ""
 
-#: assets/js/admin.js:7004
+#: assets/js/admin.js:7008
 msgid "Android Fill"
 msgstr ""
 
-#: assets/js/admin.js:7007
+#: assets/js/admin.js:7011
 msgid "Android Line"
 msgstr ""
 
-#: assets/js/admin.js:7010
+#: assets/js/admin.js:7014
 msgid "AngularJS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7013
+#: assets/js/admin.js:7017
 msgid "AngularJS Line"
 msgstr ""
 
-#: assets/js/admin.js:7016
+#: assets/js/admin.js:7020
 msgid "Anthropic Fill"
 msgstr ""
 
-#: assets/js/admin.js:7019
+#: assets/js/admin.js:7023
 msgid "Anthropic Line"
 msgstr ""
 
-#: assets/js/admin.js:7022
+#: assets/js/admin.js:7026
 msgid "App Store Fill"
 msgstr ""
 
-#: assets/js/admin.js:7025
+#: assets/js/admin.js:7029
 msgid "App Store Line"
 msgstr ""
 
-#: assets/js/admin.js:7028
+#: assets/js/admin.js:7032
 msgid "Apple Fill"
 msgstr ""
 
-#: assets/js/admin.js:7031
+#: assets/js/admin.js:7035
 msgid "Apple Line"
 msgstr ""
 
-#: assets/js/admin.js:7034
+#: assets/js/admin.js:7038
 msgid "Baidu Fill"
 msgstr ""
 
-#: assets/js/admin.js:7037
+#: assets/js/admin.js:7041
 msgid "Baidu Line"
 msgstr ""
 
-#: assets/js/admin.js:7040
+#: assets/js/admin.js:7044
 msgid "Bard Fill"
 msgstr ""
 
-#: assets/js/admin.js:7043
+#: assets/js/admin.js:7047
 msgid "Bard Line"
 msgstr ""
 
-#: assets/js/admin.js:7046
+#: assets/js/admin.js:7050
 msgid "Behance Fill"
 msgstr ""
 
-#: assets/js/admin.js:7049
+#: assets/js/admin.js:7053
 msgid "Behance Line"
 msgstr ""
 
-#: assets/js/admin.js:7052
+#: assets/js/admin.js:7056
 msgid "Bilibili Fill"
 msgstr ""
 
-#: assets/js/admin.js:7055
+#: assets/js/admin.js:7059
 msgid "Bilibili Line"
 msgstr ""
 
-#: assets/js/admin.js:7058
+#: assets/js/admin.js:7062
 msgid "Blender Fill"
 msgstr ""
 
-#: assets/js/admin.js:7061
+#: assets/js/admin.js:7065
 msgid "Blender Line"
 msgstr ""
 
-#: assets/js/admin.js:7064
+#: assets/js/admin.js:7068
 msgid "Blogger Fill"
 msgstr ""
 
-#: assets/js/admin.js:7067
+#: assets/js/admin.js:7071
 msgid "Blogger Line"
 msgstr ""
 
-#: assets/js/admin.js:7070
+#: assets/js/admin.js:7074
 msgid "Bluesky Fill"
 msgstr ""
 
-#: assets/js/admin.js:7073
+#: assets/js/admin.js:7077
 msgid "Bluesky Line"
 msgstr ""
 
-#: assets/js/admin.js:7076
+#: assets/js/admin.js:7080
 msgid "BNB Fill"
 msgstr ""
 
-#: assets/js/admin.js:7079
+#: assets/js/admin.js:7083
 msgid "BNB Line"
 msgstr ""
 
-#: assets/js/admin.js:7082
+#: assets/js/admin.js:7086
 msgid "Bootstrap Fill"
 msgstr ""
 
-#: assets/js/admin.js:7085
+#: assets/js/admin.js:7089
 msgid "Bootstrap Line"
 msgstr ""
 
-#: assets/js/admin.js:7088
+#: assets/js/admin.js:7092
 msgid "BTC Fill"
 msgstr ""
 
-#: assets/js/admin.js:7091
+#: assets/js/admin.js:7095
 msgid "BTC Line"
 msgstr ""
 
-#: assets/js/admin.js:7094
+#: assets/js/admin.js:7098
 msgid "CentOS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7097
+#: assets/js/admin.js:7101
 msgid "CentOS Line"
 msgstr ""
 
-#: assets/js/admin.js:7100
+#: assets/js/admin.js:7104
 msgid "Chrome Fill"
 msgstr ""
 
-#: assets/js/admin.js:7103
+#: assets/js/admin.js:7107
 msgid "Chrome Line"
 msgstr ""
 
-#: assets/js/admin.js:7106
+#: assets/js/admin.js:7110
 msgid "Claude Fill"
 msgstr ""
 
-#: assets/js/admin.js:7109
+#: assets/js/admin.js:7113
 msgid "Claude Line"
 msgstr ""
 
-#: assets/js/admin.js:7112
+#: assets/js/admin.js:7116
 msgid "Codepen Fill"
 msgstr ""
 
-#: assets/js/admin.js:7115
+#: assets/js/admin.js:7119
 msgid "Codepen Line"
 msgstr ""
 
-#: assets/js/admin.js:7118
+#: assets/js/admin.js:7122
 msgid "Copilot Fill"
 msgstr ""
 
-#: assets/js/admin.js:7121
+#: assets/js/admin.js:7125
 msgid "Copilot Line"
 msgstr ""
 
-#: assets/js/admin.js:7124
+#: assets/js/admin.js:7128
 msgid "CoreOS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7127
+#: assets/js/admin.js:7131
 msgid "CoreOS Line"
 msgstr ""
 
-#: assets/js/admin.js:7130
+#: assets/js/admin.js:7134
 msgid "CSS3 Fill"
 msgstr ""
 
-#: assets/js/admin.js:7133
+#: assets/js/admin.js:7137
 msgid "CSS3 Line"
 msgstr ""
 
-#: assets/js/admin.js:7136
+#: assets/js/admin.js:7140
 msgid "Deepseek Fill"
 msgstr ""
 
-#: assets/js/admin.js:7139
+#: assets/js/admin.js:7143
 msgid "Deepseek Line"
 msgstr ""
 
-#: assets/js/admin.js:7142
+#: assets/js/admin.js:7146
 msgid "DingDing Fill"
 msgstr ""
 
-#: assets/js/admin.js:7145
+#: assets/js/admin.js:7149
 msgid "DingDing Line"
 msgstr ""
 
-#: assets/js/admin.js:7148
+#: assets/js/admin.js:7152
 msgid "Discord Fill"
 msgstr ""
 
-#: assets/js/admin.js:7151
+#: assets/js/admin.js:7155
 msgid "Discord Line"
 msgstr ""
 
-#: assets/js/admin.js:7154
+#: assets/js/admin.js:7158
 msgid "Disqus Fill"
 msgstr ""
 
-#: assets/js/admin.js:7157
+#: assets/js/admin.js:7161
 msgid "Disqus Line"
 msgstr ""
 
-#: assets/js/admin.js:7160
+#: assets/js/admin.js:7164
 msgid "Douban Fill"
 msgstr ""
 
-#: assets/js/admin.js:7163
+#: assets/js/admin.js:7167
 msgid "Douban Line"
 msgstr ""
 
-#: assets/js/admin.js:7166
+#: assets/js/admin.js:7170
 msgid "Dribbble Fill"
 msgstr ""
 
-#: assets/js/admin.js:7169
+#: assets/js/admin.js:7173
 msgid "Dribbble Line"
 msgstr ""
 
-#: assets/js/admin.js:7172
+#: assets/js/admin.js:7176
 msgid "Dropbox Fill"
 msgstr ""
 
-#: assets/js/admin.js:7175
+#: assets/js/admin.js:7179
 msgid "Dropbox Line"
 msgstr ""
 
-#: assets/js/admin.js:7178
+#: assets/js/admin.js:7182
 msgid "Edge Fill"
 msgstr ""
 
-#: assets/js/admin.js:7181
+#: assets/js/admin.js:7185
 msgid "Edge Line"
 msgstr ""
 
-#: assets/js/admin.js:7184
+#: assets/js/admin.js:7188
 msgid "Edge New Fill"
 msgstr ""
 
-#: assets/js/admin.js:7187
+#: assets/js/admin.js:7191
 msgid "Edge New Line"
 msgstr ""
 
-#: assets/js/admin.js:7190
+#: assets/js/admin.js:7194
 msgid "ETH Fill"
 msgstr ""
 
-#: assets/js/admin.js:7193
+#: assets/js/admin.js:7197
 msgid "ETH Line"
 msgstr ""
 
-#: assets/js/admin.js:7196
+#: assets/js/admin.js:7200
 msgid "Evernote Fill"
 msgstr ""
 
-#: assets/js/admin.js:7199
+#: assets/js/admin.js:7203
 msgid "Evernote Line"
 msgstr ""
 
-#: assets/js/admin.js:7202
+#: assets/js/admin.js:7206
 msgid "Facebook Box Fill"
 msgstr ""
 
-#: assets/js/admin.js:7205
+#: assets/js/admin.js:7209
 msgid "Facebook Box Line"
 msgstr ""
 
-#: assets/js/admin.js:7208
+#: assets/js/admin.js:7212
 msgid "Facebook Circle Fill"
 msgstr ""
 
-#: assets/js/admin.js:7211
+#: assets/js/admin.js:7215
 msgid "Facebook Circle Line"
 msgstr ""
 
-#: assets/js/admin.js:7214
+#: assets/js/admin.js:7218
 msgid "Facebook Fill"
 msgstr ""
 
-#: assets/js/admin.js:7217
+#: assets/js/admin.js:7221
 msgid "Facebook Line"
 msgstr ""
 
-#: assets/js/admin.js:7220
+#: assets/js/admin.js:7224
 msgid "Fediverse Fill"
 msgstr ""
 
-#: assets/js/admin.js:7223
+#: assets/js/admin.js:7227
 msgid "Fediverse Line"
 msgstr ""
 
-#: assets/js/admin.js:7226
+#: assets/js/admin.js:7230
 msgid "Figma Fill"
 msgstr ""
 
-#: assets/js/admin.js:7229
+#: assets/js/admin.js:7233
 msgid "Figma Line"
 msgstr ""
 
-#: assets/js/admin.js:7232
+#: assets/js/admin.js:7236
 msgid "Finder Fill"
 msgstr ""
 
-#: assets/js/admin.js:7235
+#: assets/js/admin.js:7239
 msgid "Finder Line"
 msgstr ""
 
-#: assets/js/admin.js:7238
+#: assets/js/admin.js:7242
 msgid "Firebase Fill"
 msgstr ""
 
-#: assets/js/admin.js:7241
+#: assets/js/admin.js:7245
 msgid "Firebase Line"
 msgstr ""
 
-#: assets/js/admin.js:7244
+#: assets/js/admin.js:7248
 msgid "Firefox Browser Fill"
 msgstr ""
 
-#: assets/js/admin.js:7247
+#: assets/js/admin.js:7251
 msgid "Firefox Browser Line"
 msgstr ""
 
-#: assets/js/admin.js:7250
+#: assets/js/admin.js:7254
 msgid "Firefox Fill"
 msgstr ""
 
-#: assets/js/admin.js:7253
+#: assets/js/admin.js:7257
 msgid "Firefox Line"
 msgstr ""
 
-#: assets/js/admin.js:7256
+#: assets/js/admin.js:7260
 msgid "Flickr Fill"
 msgstr ""
 
-#: assets/js/admin.js:7259
+#: assets/js/admin.js:7263
 msgid "Flickr Line"
 msgstr ""
 
-#: assets/js/admin.js:7262
+#: assets/js/admin.js:7266
 msgid "Flutter Fill"
 msgstr ""
 
-#: assets/js/admin.js:7265
+#: assets/js/admin.js:7269
 msgid "Flutter Line"
 msgstr ""
 
-#: assets/js/admin.js:7268
+#: assets/js/admin.js:7272
 msgid "Friendica Fill"
 msgstr ""
 
-#: assets/js/admin.js:7271
+#: assets/js/admin.js:7275
 msgid "Friendica Line"
 msgstr ""
 
-#: assets/js/admin.js:7274
+#: assets/js/admin.js:7278
 msgid "Gatsby Fill"
 msgstr ""
 
-#: assets/js/admin.js:7277
+#: assets/js/admin.js:7281
 msgid "Gatsby Line"
 msgstr ""
 
-#: assets/js/admin.js:7280
+#: assets/js/admin.js:7284
 msgid "Gemini Fill"
 msgstr ""
 
-#: assets/js/admin.js:7283
+#: assets/js/admin.js:7287
 msgid "Gemini Line"
 msgstr ""
 
-#: assets/js/admin.js:7286
+#: assets/js/admin.js:7290
 msgid "GitHub Fill"
 msgstr ""
 
-#: assets/js/admin.js:7289
+#: assets/js/admin.js:7293
 msgid "GitHub Line"
 msgstr ""
 
-#: assets/js/admin.js:7292
+#: assets/js/admin.js:7296
 msgid "GitLab Fill"
 msgstr ""
 
-#: assets/js/admin.js:7295
+#: assets/js/admin.js:7299
 msgid "GitLab Line"
 msgstr ""
 
-#: assets/js/admin.js:7298
+#: assets/js/admin.js:7302
 msgid "Google Fill"
 msgstr ""
 
-#: assets/js/admin.js:7301
+#: assets/js/admin.js:7305
 msgid "Google Line"
 msgstr ""
 
-#: assets/js/admin.js:7304
+#: assets/js/admin.js:7308
 msgid "Google Play Fill"
 msgstr ""
 
-#: assets/js/admin.js:7307
+#: assets/js/admin.js:7311
 msgid "Google Play Line"
 msgstr ""
 
-#: assets/js/admin.js:7310
+#: assets/js/admin.js:7314
 msgid "Honor of Kings Fill"
 msgstr ""
 
-#: assets/js/admin.js:7313
+#: assets/js/admin.js:7317
 msgid "Honor of Kings Line"
 msgstr ""
 
-#: assets/js/admin.js:7316
+#: assets/js/admin.js:7320
 msgid "HTML5 Fill"
 msgstr ""
 
-#: assets/js/admin.js:7319
+#: assets/js/admin.js:7323
 msgid "HTML5 Line"
 msgstr ""
 
-#: assets/js/admin.js:7322
+#: assets/js/admin.js:7326
 msgid "IE Fill"
 msgstr ""
 
-#: assets/js/admin.js:7325
+#: assets/js/admin.js:7329
 msgid "IE Line"
 msgstr ""
 
-#: assets/js/admin.js:7328
+#: assets/js/admin.js:7332
 msgid "Instagram Fill"
 msgstr ""
 
-#: assets/js/admin.js:7331
+#: assets/js/admin.js:7335
 msgid "Instagram Line"
 msgstr ""
 
-#: assets/js/admin.js:7334
+#: assets/js/admin.js:7338
 msgid "Invision Fill"
 msgstr ""
 
-#: assets/js/admin.js:7337
+#: assets/js/admin.js:7341
 msgid "Invision Line"
 msgstr ""
 
-#: assets/js/admin.js:7340
+#: assets/js/admin.js:7344
 msgid "Java Fill"
 msgstr ""
 
-#: assets/js/admin.js:7343
+#: assets/js/admin.js:7347
 msgid "Java Line"
 msgstr ""
 
-#: assets/js/admin.js:7346
+#: assets/js/admin.js:7350
 msgid "JavaScript Fill"
 msgstr ""
 
-#: assets/js/admin.js:7349
+#: assets/js/admin.js:7353
 msgid "JavaScript Line"
 msgstr ""
 
-#: assets/js/admin.js:7352
+#: assets/js/admin.js:7356
 msgid "Kakao Talk Fill"
 msgstr ""
 
-#: assets/js/admin.js:7355
+#: assets/js/admin.js:7359
 msgid "Kakao Talk Line"
 msgstr ""
 
-#: assets/js/admin.js:7358
+#: assets/js/admin.js:7362
 msgid "Kick Fill"
 msgstr ""
 
-#: assets/js/admin.js:7361
+#: assets/js/admin.js:7365
 msgid "Kick Line"
 msgstr ""
 
-#: assets/js/admin.js:7364
+#: assets/js/admin.js:7368
 msgid "Line Fill"
 msgstr ""
 
-#: assets/js/admin.js:7367
+#: assets/js/admin.js:7371
 msgid "Line Line"
 msgstr ""
 
-#: assets/js/admin.js:7370
+#: assets/js/admin.js:7374
 msgid "LinkedIn Box Fill"
 msgstr ""
 
-#: assets/js/admin.js:7373
+#: assets/js/admin.js:7377
 msgid "LinkedIn Box Line"
 msgstr ""
 
-#: assets/js/admin.js:7376
+#: assets/js/admin.js:7380
 msgid "LinkedIn Fill"
 msgstr ""
 
-#: assets/js/admin.js:7379
+#: assets/js/admin.js:7383
 msgid "LinkedIn Line"
 msgstr ""
 
-#: assets/js/admin.js:7382
+#: assets/js/admin.js:7386
 msgid "Mac Fill"
 msgstr ""
 
-#: assets/js/admin.js:7385
+#: assets/js/admin.js:7389
 msgid "Mac Line"
 msgstr ""
 
-#: assets/js/admin.js:7388
+#: assets/js/admin.js:7392
 msgid "Macbook Fill"
 msgstr ""
 
-#: assets/js/admin.js:7391
+#: assets/js/admin.js:7395
 msgid "Macbook Line"
 msgstr ""
 
-#: assets/js/admin.js:7394
+#: assets/js/admin.js:7398
 msgid "Mastercard Fill"
 msgstr ""
 
-#: assets/js/admin.js:7397
+#: assets/js/admin.js:7401
 msgid "Mastercard Line"
 msgstr ""
 
-#: assets/js/admin.js:7400
+#: assets/js/admin.js:7404
 msgid "Mastodon Fill"
 msgstr ""
 
-#: assets/js/admin.js:7403
+#: assets/js/admin.js:7407
 msgid "Mastodon Line"
 msgstr ""
 
-#: assets/js/admin.js:7406
+#: assets/js/admin.js:7410
 msgid "Medium Fill"
 msgstr ""
 
-#: assets/js/admin.js:7409
+#: assets/js/admin.js:7413
 msgid "Medium Line"
 msgstr ""
 
-#: assets/js/admin.js:7412
+#: assets/js/admin.js:7416
 msgid "Messenger Fill"
 msgstr ""
 
-#: assets/js/admin.js:7415
+#: assets/js/admin.js:7419
 msgid "Messenger Line"
 msgstr ""
 
-#: assets/js/admin.js:7418
+#: assets/js/admin.js:7422
 msgid "Meta Fill"
 msgstr ""
 
-#: assets/js/admin.js:7421
+#: assets/js/admin.js:7425
 msgid "Meta Line"
 msgstr ""
 
-#: assets/js/admin.js:7424
+#: assets/js/admin.js:7428
 msgid "Microsoft Fill"
 msgstr ""
 
-#: assets/js/admin.js:7427
+#: assets/js/admin.js:7431
 msgid "Microsoft Line"
 msgstr ""
 
-#: assets/js/admin.js:7430
+#: assets/js/admin.js:7434
 msgid "Microsoft Loop Fill"
 msgstr ""
 
-#: assets/js/admin.js:7433
+#: assets/js/admin.js:7437
 msgid "Microsoft Loop Line"
 msgstr ""
 
-#: assets/js/admin.js:7436
+#: assets/js/admin.js:7440
 msgid "Mixtral Fill"
 msgstr ""
 
-#: assets/js/admin.js:7439
+#: assets/js/admin.js:7443
 msgid "Mixtral Line"
 msgstr ""
 
-#: assets/js/admin.js:7442
+#: assets/js/admin.js:7446
 msgid "Netease Cloud Music Fill"
 msgstr ""
 
-#: assets/js/admin.js:7445
+#: assets/js/admin.js:7449
 msgid "Netease Cloud Music Line"
 msgstr ""
 
-#: assets/js/admin.js:7448
+#: assets/js/admin.js:7452
 msgid "Netflix Fill"
 msgstr ""
 
-#: assets/js/admin.js:7451
+#: assets/js/admin.js:7455
 msgid "Netflix Line"
 msgstr ""
 
-#: assets/js/admin.js:7454
+#: assets/js/admin.js:7458
 msgid "Next.js Fill"
 msgstr ""
 
-#: assets/js/admin.js:7457
+#: assets/js/admin.js:7461
 msgid "Next.js Line"
 msgstr ""
 
-#: assets/js/admin.js:7460
+#: assets/js/admin.js:7464
 msgid "Node.js Fill"
 msgstr ""
 
-#: assets/js/admin.js:7463
+#: assets/js/admin.js:7467
 msgid "Node.js Line"
 msgstr ""
 
-#: assets/js/admin.js:7466
+#: assets/js/admin.js:7470
 msgid "Notion Fill"
 msgstr ""
 
-#: assets/js/admin.js:7469
+#: assets/js/admin.js:7473
 msgid "Notion Line"
 msgstr ""
 
-#: assets/js/admin.js:7472
+#: assets/js/admin.js:7476
 msgid "NPM.js Fill"
 msgstr ""
 
-#: assets/js/admin.js:7475
+#: assets/js/admin.js:7479
 msgid "NPM.js Line"
 msgstr ""
 
-#: assets/js/admin.js:7478
+#: assets/js/admin.js:7482
 msgid "OpenAI Fill"
 msgstr ""
 
-#: assets/js/admin.js:7481
+#: assets/js/admin.js:7485
 msgid "OpenAI Line"
 msgstr ""
 
-#: assets/js/admin.js:7484
+#: assets/js/admin.js:7488
 msgid "Openbase Fill"
 msgstr ""
 
-#: assets/js/admin.js:7487
+#: assets/js/admin.js:7491
 msgid "Openbase Line"
 msgstr ""
 
-#: assets/js/admin.js:7490
+#: assets/js/admin.js:7494
 msgid "Opera Fill"
 msgstr ""
 
-#: assets/js/admin.js:7493
+#: assets/js/admin.js:7497
 msgid "Opera Line"
 msgstr ""
 
-#: assets/js/admin.js:7496
+#: assets/js/admin.js:7500
 msgid "Patreon Fill"
 msgstr ""
 
-#: assets/js/admin.js:7499
+#: assets/js/admin.js:7503
 msgid "Patreon Line"
 msgstr ""
 
-#: assets/js/admin.js:7502
+#: assets/js/admin.js:7506
 msgid "PayPal Fill"
 msgstr ""
 
-#: assets/js/admin.js:7505
+#: assets/js/admin.js:7509
 msgid "PayPal Line"
 msgstr ""
 
-#: assets/js/admin.js:7508
+#: assets/js/admin.js:7512
 msgid "Perplexity Fill"
 msgstr ""
 
-#: assets/js/admin.js:7511
+#: assets/js/admin.js:7515
 msgid "Perplexity Line"
 msgstr ""
 
-#: assets/js/admin.js:7514
+#: assets/js/admin.js:7518
 msgid "PHP Fill"
 msgstr ""
 
-#: assets/js/admin.js:7517
+#: assets/js/admin.js:7521
 msgid "PHP Line"
 msgstr ""
 
-#: assets/js/admin.js:7520
+#: assets/js/admin.js:7524
 msgid "Pinterest Fill"
 msgstr ""
 
-#: assets/js/admin.js:7523
+#: assets/js/admin.js:7527
 msgid "Pinterest Line"
 msgstr ""
 
-#: assets/js/admin.js:7526
+#: assets/js/admin.js:7530
 msgid "Pix Fill"
 msgstr ""
 
-#: assets/js/admin.js:7529
+#: assets/js/admin.js:7533
 msgid "Pix Line"
 msgstr ""
 
-#: assets/js/admin.js:7532
+#: assets/js/admin.js:7536
 msgid "Pixelfed Fill"
 msgstr ""
 
-#: assets/js/admin.js:7535
+#: assets/js/admin.js:7539
 msgid "Pixelfed Line"
 msgstr ""
 
-#: assets/js/admin.js:7538
+#: assets/js/admin.js:7542
 msgid "PlayStation Fill"
 msgstr ""
 
-#: assets/js/admin.js:7541
+#: assets/js/admin.js:7545
 msgid "PlayStation Line"
 msgstr ""
 
-#: assets/js/admin.js:7544
+#: assets/js/admin.js:7548
 msgid "Product Hunt Fill"
 msgstr ""
 
-#: assets/js/admin.js:7547
+#: assets/js/admin.js:7551
 msgid "Product Hunt Line"
 msgstr ""
 
-#: assets/js/admin.js:7550
+#: assets/js/admin.js:7554
 msgid "QQ Fill"
 msgstr ""
 
-#: assets/js/admin.js:7553
+#: assets/js/admin.js:7557
 msgid "QQ Line"
 msgstr ""
 
-#: assets/js/admin.js:7556
+#: assets/js/admin.js:7560
 msgid "ReactJS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7559
+#: assets/js/admin.js:7563
 msgid "ReactJS Line"
 msgstr ""
 
-#: assets/js/admin.js:7562
+#: assets/js/admin.js:7566
 msgid "Reddit Fill"
 msgstr ""
 
-#: assets/js/admin.js:7565
+#: assets/js/admin.js:7569
 msgid "Reddit Line"
 msgstr ""
 
-#: assets/js/admin.js:7568
+#: assets/js/admin.js:7572
 msgid "Remixicon Fill"
 msgstr ""
 
-#: assets/js/admin.js:7571
+#: assets/js/admin.js:7575
 msgid "Remixicon Line"
 msgstr ""
 
-#: assets/js/admin.js:7574
+#: assets/js/admin.js:7578
 msgid "Remix Run Fill"
 msgstr ""
 
-#: assets/js/admin.js:7577
+#: assets/js/admin.js:7581
 msgid "Remix Run Line"
 msgstr ""
 
-#: assets/js/admin.js:7580
+#: assets/js/admin.js:7584
 msgid "Safari Fill"
 msgstr ""
 
-#: assets/js/admin.js:7583
+#: assets/js/admin.js:7587
 msgid "Safari Line"
 msgstr ""
 
-#: assets/js/admin.js:7586
+#: assets/js/admin.js:7590
 msgid "Skype Fill"
 msgstr ""
 
-#: assets/js/admin.js:7589
+#: assets/js/admin.js:7593
 msgid "Skype Line"
 msgstr ""
 
-#: assets/js/admin.js:7592
+#: assets/js/admin.js:7596
 msgid "Slack Fill"
 msgstr ""
 
-#: assets/js/admin.js:7595
+#: assets/js/admin.js:7599
 msgid "Slack Line"
 msgstr ""
 
-#: assets/js/admin.js:7598
+#: assets/js/admin.js:7602
 msgid "Snapchat Fill"
 msgstr ""
 
-#: assets/js/admin.js:7601
+#: assets/js/admin.js:7605
 msgid "Snapchat Line"
 msgstr ""
 
-#: assets/js/admin.js:7604
+#: assets/js/admin.js:7608
 msgid "SoundCloud Fill"
 msgstr ""
 
-#: assets/js/admin.js:7607
+#: assets/js/admin.js:7611
 msgid "SoundCloud Line"
 msgstr ""
 
-#: assets/js/admin.js:7610
+#: assets/js/admin.js:7614
 msgid "Spotify Fill"
 msgstr ""
 
-#: assets/js/admin.js:7613
+#: assets/js/admin.js:7617
 msgid "Spotify Line"
 msgstr ""
 
-#: assets/js/admin.js:7616
+#: assets/js/admin.js:7620
 msgid "Stack Overflow Fill"
 msgstr ""
 
-#: assets/js/admin.js:7619
+#: assets/js/admin.js:7623
 msgid "Stack Overflow Line"
 msgstr ""
 
-#: assets/js/admin.js:7622
+#: assets/js/admin.js:7626
 msgid "Stackshare Fill"
 msgstr ""
 
-#: assets/js/admin.js:7625
+#: assets/js/admin.js:7629
 msgid "Stackshare Line"
 msgstr ""
 
-#: assets/js/admin.js:7628
+#: assets/js/admin.js:7632
 msgid "Steam Fill"
 msgstr ""
 
-#: assets/js/admin.js:7631
+#: assets/js/admin.js:7635
 msgid "Steam Line"
 msgstr ""
 
-#: assets/js/admin.js:7634
+#: assets/js/admin.js:7638
 msgid "Supabase Fill"
 msgstr ""
 
-#: assets/js/admin.js:7637
+#: assets/js/admin.js:7641
 msgid "Supabase Line"
 msgstr ""
 
-#: assets/js/admin.js:7640
+#: assets/js/admin.js:7644
 msgid "Svelte Fill"
 msgstr ""
 
-#: assets/js/admin.js:7643
+#: assets/js/admin.js:7647
 msgid "Svelte Line"
 msgstr ""
 
-#: assets/js/admin.js:7646
+#: assets/js/admin.js:7650
 msgid "Tailwind CSS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7649
+#: assets/js/admin.js:7653
 msgid "Tailwind CSS Line"
 msgstr ""
 
-#: assets/js/admin.js:7652
+#: assets/js/admin.js:7656
 msgid "Taobao Fill"
 msgstr ""
 
-#: assets/js/admin.js:7655
+#: assets/js/admin.js:7659
 msgid "Taobao Line"
 msgstr ""
 
-#: assets/js/admin.js:7658
+#: assets/js/admin.js:7662
 msgid "Telegram Fill"
 msgstr ""
 
-#: assets/js/admin.js:7661
+#: assets/js/admin.js:7665
 msgid "Telegram Line"
 msgstr ""
 
-#: assets/js/admin.js:7664
+#: assets/js/admin.js:7668
 msgid "Telegram 2 Fill"
 msgstr ""
 
-#: assets/js/admin.js:7667
+#: assets/js/admin.js:7671
 msgid "Telegram 2 Line"
 msgstr ""
 
-#: assets/js/admin.js:7673
+#: assets/js/admin.js:7677
 msgid "Threads Line"
 msgstr ""
 
-#: assets/js/admin.js:7676
+#: assets/js/admin.js:7680
 msgid "TikTok Fill"
 msgstr ""
 
-#: assets/js/admin.js:7679
+#: assets/js/admin.js:7683
 msgid "TikTok Line"
 msgstr ""
 
-#: assets/js/admin.js:7682
+#: assets/js/admin.js:7686
 msgid "Trello Fill"
 msgstr ""
 
-#: assets/js/admin.js:7685
+#: assets/js/admin.js:7689
 msgid "Trello Line"
 msgstr ""
 
-#: assets/js/admin.js:7688
+#: assets/js/admin.js:7692
 msgid "Tumblr Fill"
 msgstr ""
 
-#: assets/js/admin.js:7691
+#: assets/js/admin.js:7695
 msgid "Tumblr Line"
 msgstr ""
 
-#: assets/js/admin.js:7694
+#: assets/js/admin.js:7698
 msgid "Twitch Fill"
 msgstr ""
 
-#: assets/js/admin.js:7697
+#: assets/js/admin.js:7701
 msgid "Twitch Line"
 msgstr ""
 
-#: assets/js/admin.js:7700
+#: assets/js/admin.js:7704
 msgid "Twitter Fill"
 msgstr ""
 
-#: assets/js/admin.js:7703
+#: assets/js/admin.js:7707
 msgid "Twitter Line"
 msgstr ""
 
-#: assets/js/admin.js:7706
+#: assets/js/admin.js:7710
 msgid "Twitter X Fill"
 msgstr ""
 
-#: assets/js/admin.js:7709
+#: assets/js/admin.js:7713
 msgid "Twitter X Line"
 msgstr ""
 
-#: assets/js/admin.js:7712
+#: assets/js/admin.js:7716
 msgid "Ubuntu Fill"
 msgstr ""
 
-#: assets/js/admin.js:7715
+#: assets/js/admin.js:7719
 msgid "Ubuntu Line"
 msgstr ""
 
-#: assets/js/admin.js:7718
+#: assets/js/admin.js:7722
 msgid "Unsplash Fill"
 msgstr ""
 
-#: assets/js/admin.js:7721
+#: assets/js/admin.js:7725
 msgid "Unsplash Line"
 msgstr ""
 
-#: assets/js/admin.js:7724
+#: assets/js/admin.js:7728
 msgid "Vercel Fill"
 msgstr ""
 
-#: assets/js/admin.js:7727
+#: assets/js/admin.js:7731
 msgid "Vercel Line"
 msgstr ""
 
-#: assets/js/admin.js:7730
+#: assets/js/admin.js:7734
 msgid "Vimeo Fill"
 msgstr ""
 
-#: assets/js/admin.js:7733
+#: assets/js/admin.js:7737
 msgid "Vimeo Line"
 msgstr ""
 
-#: assets/js/admin.js:7736
+#: assets/js/admin.js:7740
 msgid "Visa Fill"
 msgstr ""
 
-#: assets/js/admin.js:7739
+#: assets/js/admin.js:7743
 msgid "Visa Line"
 msgstr ""
 
-#: assets/js/admin.js:7742
+#: assets/js/admin.js:7746
 msgid "VK Fill"
 msgstr ""
 
-#: assets/js/admin.js:7745
+#: assets/js/admin.js:7749
 msgid "VK Line"
 msgstr ""
 
-#: assets/js/admin.js:7748
+#: assets/js/admin.js:7752
 msgid "VueJS Fill"
 msgstr ""
 
-#: assets/js/admin.js:7751
+#: assets/js/admin.js:7755
 msgid "VueJS Line"
 msgstr ""
 
-#: assets/js/admin.js:7754
+#: assets/js/admin.js:7758
 msgid "WeChat Fill"
 msgstr ""
 
-#: assets/js/admin.js:7757
+#: assets/js/admin.js:7761
 msgid "WeChat Line"
 msgstr ""
 
-#: assets/js/admin.js:7760
+#: assets/js/admin.js:7764
 msgid "WeChat 2 Fill"
 msgstr ""
 
-#: assets/js/admin.js:7763
+#: assets/js/admin.js:7767
 msgid "WeChat 2 Line"
 msgstr ""
 
-#: assets/js/admin.js:7766
+#: assets/js/admin.js:7770
 msgid "WeChat Channels Fill"
 msgstr ""
 
-#: assets/js/admin.js:7769
+#: assets/js/admin.js:7773
 msgid "WeChat Channels Line"
 msgstr ""
 
-#: assets/js/admin.js:7772
+#: assets/js/admin.js:7776
 msgid "WeChat Pay Fill"
 msgstr ""
 
-#: assets/js/admin.js:7775
+#: assets/js/admin.js:7779
 msgid "WeChat Pay Line"
 msgstr ""
 
-#: assets/js/admin.js:7778
+#: assets/js/admin.js:7782
 msgid "Weibo Fill"
 msgstr ""
 
-#: assets/js/admin.js:7781
+#: assets/js/admin.js:7785
 msgid "Weibo Line"
 msgstr ""
 
-#: assets/js/admin.js:7784
+#: assets/js/admin.js:7788
 msgid "WhatsApp Fill"
 msgstr ""
 
-#: assets/js/admin.js:7787
+#: assets/js/admin.js:7791
 msgid "WhatsApp Line"
 msgstr ""
 
-#: assets/js/admin.js:7790
+#: assets/js/admin.js:7794
 msgid "Windows Fill"
 msgstr ""
 
-#: assets/js/admin.js:7793
+#: assets/js/admin.js:7797
 msgid "Windows Line"
 msgstr ""
 
-#: assets/js/admin.js:7796
+#: assets/js/admin.js:7800
 msgid "WordPress Fill"
 msgstr ""
 
-#: assets/js/admin.js:7799
+#: assets/js/admin.js:7803
 msgid "WordPress Line"
 msgstr ""
 
-#: assets/js/admin.js:7802
+#: assets/js/admin.js:7806
 msgid "Xbox Fill"
 msgstr ""
 
-#: assets/js/admin.js:7805
+#: assets/js/admin.js:7809
 msgid "Xbox Line"
 msgstr ""
 
-#: assets/js/admin.js:7808
+#: assets/js/admin.js:7812
 msgid "Xing Fill"
 msgstr ""
 
-#: assets/js/admin.js:7811
+#: assets/js/admin.js:7815
 msgid "Xing Line"
 msgstr ""
 
-#: assets/js/admin.js:7814
+#: assets/js/admin.js:7818
 msgid "XRP Fill"
 msgstr ""
 
-#: assets/js/admin.js:7817
+#: assets/js/admin.js:7821
 msgid "XRP Line"
 msgstr ""
 
-#: assets/js/admin.js:7820
+#: assets/js/admin.js:7824
 msgid "XTZ Fill"
 msgstr ""
 
-#: assets/js/admin.js:7823
+#: assets/js/admin.js:7827
 msgid "XTZ Line"
 msgstr ""
 
-#: assets/js/admin.js:7826
+#: assets/js/admin.js:7830
 msgid "YouTube Fill"
 msgstr ""
 
-#: assets/js/admin.js:7829
+#: assets/js/admin.js:7833
 msgid "YouTube Line"
 msgstr ""
 
-#: assets/js/admin.js:7832
+#: assets/js/admin.js:7836
 msgid "Yuque Fill"
 msgstr ""
 
-#: assets/js/admin.js:7835
+#: assets/js/admin.js:7839
 msgid "Yuque Line"
 msgstr ""
 
-#: assets/js/admin.js:7838
+#: assets/js/admin.js:7842
 msgid "Zcool Fill"
 msgstr ""
 
-#: assets/js/admin.js:7841
+#: assets/js/admin.js:7845
 msgid "Zcool Line"
 msgstr ""
 
-#: assets/js/admin.js:7844
+#: assets/js/admin.js:7848
 msgid "Zhihu Fill"
 msgstr ""
 
-#: assets/js/admin.js:7847
+#: assets/js/admin.js:7851
 msgid "Zhihu Line"
 msgstr ""
 
-#: assets/js/admin.js:7857
+#: assets/js/admin.js:7861
 msgid "Adobe"
 msgstr ""
 
-#: assets/js/admin.js:7860
+#: assets/js/admin.js:7864
 msgid "Adonis"
 msgstr ""
 
-#: assets/js/admin.js:7866
+#: assets/js/admin.js:7870
 msgid "Airtable"
 msgstr ""
 
-#: assets/js/admin.js:7869
+#: assets/js/admin.js:7873
 msgid "Alpinejs"
 msgstr ""
 
-#: assets/js/admin.js:7875
+#: assets/js/admin.js:7879
 msgid "Amazon Original"
 msgstr ""
 
-#: assets/js/admin.js:7884
+#: assets/js/admin.js:7888
 msgid "Amex"
 msgstr ""
 
-#: assets/js/admin.js:7890
+#: assets/js/admin.js:7894
 msgid "Android Old"
 msgstr ""
 
-#: assets/js/admin.js:7893
+#: assets/js/admin.js:7897
 msgid "Angellist"
 msgstr ""
 
-#: assets/js/admin.js:7902
+#: assets/js/admin.js:7906
 msgid "Apple Brand"
 msgstr ""
 
-#: assets/js/admin.js:7908
+#: assets/js/admin.js:7912
 msgid "Apple Music Alt"
 msgstr ""
 
-#: assets/js/admin.js:7914
+#: assets/js/admin.js:7918
 msgid "Arc Browser"
 msgstr ""
 
-#: assets/js/admin.js:7917
+#: assets/js/admin.js:7921
 msgid "Asana"
 msgstr ""
 
-#: assets/js/admin.js:7920
+#: assets/js/admin.js:7924
 msgid "Astro"
 msgstr ""
 
-#: assets/js/admin.js:7926
+#: assets/js/admin.js:7930
 msgid "Audi"
 msgstr ""
 
-#: assets/js/admin.js:7929
+#: assets/js/admin.js:7933
 msgid "Audi Alt"
 msgstr ""
 
-#: assets/js/admin.js:7935
+#: assets/js/admin.js:7939
 msgid "Azure"
 msgstr ""
 
-#: assets/js/admin.js:7950
+#: assets/js/admin.js:7954
 msgid "Bittorrent"
 msgstr ""
 
-#: assets/js/admin.js:7956
+#: assets/js/admin.js:7960
 msgid "Blogger Alt"
 msgstr ""
 
-#: assets/js/admin.js:7962
+#: assets/js/admin.js:7966
 msgid "Bluetooth Logo"
 msgstr ""
 
-#: assets/js/admin.js:7965
+#: assets/js/admin.js:7969
 msgid "BMW"
 msgstr ""
 
-#: assets/js/admin.js:7968
+#: assets/js/admin.js:7972
 msgid "Bootstrap 5"
 msgstr ""
 
-#: assets/js/admin.js:7971
+#: assets/js/admin.js:7975
 msgid "Bootstrap 5 Square"
 msgstr ""
 
-#: assets/js/admin.js:7980
+#: assets/js/admin.js:7984
 msgid "Canva"
 msgstr ""
 
-#: assets/js/admin.js:7992
+#: assets/js/admin.js:7996
 msgid "Cisco"
 msgstr ""
 
-#: assets/js/admin.js:7998
+#: assets/js/admin.js:8002
 msgid "Clickup"
 msgstr ""
 
-#: assets/js/admin.js:8004
+#: assets/js/admin.js:8008
 msgid "Codepen"
 msgstr ""
 
-#: assets/js/admin.js:8007
+#: assets/js/admin.js:8011
 msgid "Coinbase"
 msgstr ""
 
-#: assets/js/admin.js:8010
+#: assets/js/admin.js:8014
 msgid "Connectdevelop"
 msgstr ""
 
-#: assets/js/admin.js:8013
+#: assets/js/admin.js:8017
 msgid "Copilot"
 msgstr ""
 
-#: assets/js/admin.js:8016
+#: assets/js/admin.js:8020
 msgid "Coral"
 msgstr ""
 
-#: assets/js/admin.js:8019
+#: assets/js/admin.js:8023
 msgid "Cpanel"
 msgstr ""
 
-#: assets/js/admin.js:8028
+#: assets/js/admin.js:8032
 msgid "Deno"
 msgstr ""
 
-#: assets/js/admin.js:8034
+#: assets/js/admin.js:8038
 msgid "Dialogflow"
 msgstr ""
 
-#: assets/js/admin.js:8037
+#: assets/js/admin.js:8041
 msgid "Digitalocean"
 msgstr ""
 
-#: assets/js/admin.js:8040
+#: assets/js/admin.js:8044
 msgid "Diners Club"
 msgstr ""
 
-#: assets/js/admin.js:8046
+#: assets/js/admin.js:8050
 msgid "Discord Chat"
 msgstr ""
 
-#: assets/js/admin.js:8049
+#: assets/js/admin.js:8053
 msgid "Discover"
 msgstr ""
 
-#: assets/js/admin.js:8058
+#: assets/js/admin.js:8062
 msgid "Dribbble Symbol"
 msgstr ""
 
-#: assets/js/admin.js:8061
+#: assets/js/admin.js:8065
 msgid "Drizzle"
 msgstr ""
 
-#: assets/js/admin.js:8073
+#: assets/js/admin.js:8077
 msgid "Envato"
 msgstr ""
 
-#: assets/js/admin.js:8076
+#: assets/js/admin.js:8080
 msgid "Ethereum Logo"
 msgstr ""
 
-#: assets/js/admin.js:8079
+#: assets/js/admin.js:8083
 msgid "Expressjs"
 msgstr ""
 
-#: assets/js/admin.js:8088
+#: assets/js/admin.js:8092
 msgid "Facebook Rounded"
 msgstr ""
 
-#: assets/js/admin.js:8091
+#: assets/js/admin.js:8095
 msgid "Facebook Square"
 msgstr ""
 
-#: assets/js/admin.js:8094
+#: assets/js/admin.js:8098
 msgid "Facetime"
 msgstr ""
 
-#: assets/js/admin.js:8100
+#: assets/js/admin.js:8104
 msgid "Firebase"
 msgstr ""
 
-#: assets/js/admin.js:8106
+#: assets/js/admin.js:8110
 msgid "Fitbit"
 msgstr ""
 
-#: assets/js/admin.js:8115
+#: assets/js/admin.js:8119
 msgid "Ford"
 msgstr ""
 
-#: assets/js/admin.js:8118
+#: assets/js/admin.js:8122
 msgid "Framer"
 msgstr ""
 
-#: assets/js/admin.js:8121
+#: assets/js/admin.js:8125
 msgid "Gatsby"
 msgstr ""
 
-#: assets/js/admin.js:8124
+#: assets/js/admin.js:8128
 msgid "Gemini"
 msgstr ""
 
-#: assets/js/admin.js:8130
+#: assets/js/admin.js:8134
 msgid "Github"
 msgstr ""
 
-#: assets/js/admin.js:8133
+#: assets/js/admin.js:8137
 msgid "Go"
 msgstr ""
 
-#: assets/js/admin.js:8142
+#: assets/js/admin.js:8146
 msgid "Google Cloud"
 msgstr ""
 
-#: assets/js/admin.js:8148
+#: assets/js/admin.js:8152
 msgid "Google Meet"
 msgstr ""
 
-#: assets/js/admin.js:8157
+#: assets/js/admin.js:8161
 msgid "Grammarly"
 msgstr ""
 
-#: assets/js/admin.js:8169
+#: assets/js/admin.js:8173
 msgid "IBM"
 msgstr ""
 
-#: assets/js/admin.js:8178
+#: assets/js/admin.js:8182
 msgid "Instagram Logotype"
 msgstr ""
 
-#: assets/js/admin.js:8181
+#: assets/js/admin.js:8185
 msgid "Intel"
 msgstr ""
 
-#: assets/js/admin.js:8184
+#: assets/js/admin.js:8188
 msgid "iOS"
 msgstr ""
 
-#: assets/js/admin.js:8187
+#: assets/js/admin.js:8191
 msgid "Jaguar"
 msgstr ""
 
-#: assets/js/admin.js:8190
+#: assets/js/admin.js:8194
 msgid "Jamstack"
 msgstr ""
 
-#: assets/js/admin.js:8196
+#: assets/js/admin.js:8200
 msgid "Javascript"
 msgstr ""
 
-#: assets/js/admin.js:8199
+#: assets/js/admin.js:8203
 msgid "JCB"
 msgstr ""
 
-#: assets/js/admin.js:8208
+#: assets/js/admin.js:8212
 msgid "Kubernetes"
 msgstr ""
 
-#: assets/js/admin.js:8214
+#: assets/js/admin.js:8218
 msgid "Lemon Squeezy"
 msgstr ""
 
-#: assets/js/admin.js:8220
+#: assets/js/admin.js:8224
 msgid "Lineicons"
 msgstr ""
 
-#: assets/js/admin.js:8226
+#: assets/js/admin.js:8230
 msgid "Loom"
 msgstr ""
 
-#: assets/js/admin.js:8238
+#: assets/js/admin.js:8242
 msgid "Mastercard"
 msgstr ""
 
-#: assets/js/admin.js:8244
+#: assets/js/admin.js:8248
 msgid "Medium Alt"
 msgstr ""
 
-#: assets/js/admin.js:8247
+#: assets/js/admin.js:8251
 msgid "Mercedes"
 msgstr ""
 
-#: assets/js/admin.js:8253
+#: assets/js/admin.js:8257
 msgid "Meta Alt"
 msgstr ""
 
-#: assets/js/admin.js:8259
+#: assets/js/admin.js:8263
 msgid "Microsoft Edge"
 msgstr ""
 
-#: assets/js/admin.js:8265
+#: assets/js/admin.js:8269
 msgid "MongoDB"
 msgstr ""
 
-#: assets/js/admin.js:8268
+#: assets/js/admin.js:8272
 msgid "MySQL"
 msgstr ""
 
-#: assets/js/admin.js:8271
+#: assets/js/admin.js:8275
 msgid "NASA"
 msgstr ""
 
-#: assets/js/admin.js:8274
+#: assets/js/admin.js:8278
 msgid "Netflix"
 msgstr ""
 
-#: assets/js/admin.js:8277
+#: assets/js/admin.js:8281
 msgid "Netlify"
 msgstr ""
 
-#: assets/js/admin.js:8280
+#: assets/js/admin.js:8284
 msgid "Nextjs"
 msgstr ""
 
-#: assets/js/admin.js:8283
+#: assets/js/admin.js:8287
 msgid "Nike"
 msgstr ""
 
-#: assets/js/admin.js:8286
+#: assets/js/admin.js:8290
 msgid "Nissan"
 msgstr ""
 
-#: assets/js/admin.js:8289
+#: assets/js/admin.js:8293
 msgid "Nodejs"
 msgstr ""
 
-#: assets/js/admin.js:8292
+#: assets/js/admin.js:8296
 msgid "Nodejs Alt"
 msgstr ""
 
-#: assets/js/admin.js:8301
+#: assets/js/admin.js:8305
 msgid "Nuxt"
 msgstr ""
 
-#: assets/js/admin.js:8307
+#: assets/js/admin.js:8311
 msgid "Oculus"
 msgstr ""
 
-#: assets/js/admin.js:8313
+#: assets/js/admin.js:8317
 msgid "Opera Mini"
 msgstr ""
 
-#: assets/js/admin.js:8316
+#: assets/js/admin.js:8320
 msgid "Oracle"
 msgstr ""
 
-#: assets/js/admin.js:8319
+#: assets/js/admin.js:8323
 msgid "Paddle"
 msgstr ""
 
-#: assets/js/admin.js:8325
+#: assets/js/admin.js:8329
 msgid "Payoneer"
 msgstr ""
 
-#: assets/js/admin.js:8331
+#: assets/js/admin.js:8335
 msgid "Pepsi"
 msgstr ""
 
-#: assets/js/admin.js:8337
+#: assets/js/admin.js:8341
 msgid "Pimjo Logo"
 msgstr ""
 
-#: assets/js/admin.js:8340
+#: assets/js/admin.js:8344
 msgid "Pimjo Symbol"
 msgstr ""
 
-#: assets/js/admin.js:8346
+#: assets/js/admin.js:8350
 msgid "Plantscale"
 msgstr ""
 
-#: assets/js/admin.js:8349
+#: assets/js/admin.js:8353
 msgid "Play Store"
 msgstr ""
 
-#: assets/js/admin.js:8352
+#: assets/js/admin.js:8356
 msgid "Playstation"
 msgstr ""
 
-#: assets/js/admin.js:8355
+#: assets/js/admin.js:8359
 msgid "PNPM"
 msgstr ""
 
-#: assets/js/admin.js:8358
+#: assets/js/admin.js:8362
 msgid "PostgreSQL"
 msgstr ""
 
-#: assets/js/admin.js:8361
+#: assets/js/admin.js:8365
 msgid "Postman"
 msgstr ""
 
-#: assets/js/admin.js:8364
+#: assets/js/admin.js:8368
 msgid "Prisma"
 msgstr ""
 
-#: assets/js/admin.js:8367
+#: assets/js/admin.js:8371
 msgid "Producthunt"
 msgstr ""
 
-#: assets/js/admin.js:8370
+#: assets/js/admin.js:8374
 msgid "Proton Mail Logo"
 msgstr ""
 
-#: assets/js/admin.js:8373
+#: assets/js/admin.js:8377
 msgid "Proton Mail Symbol"
 msgstr ""
 
-#: assets/js/admin.js:8382
+#: assets/js/admin.js:8386
 msgid "Radis"
 msgstr ""
 
-#: assets/js/admin.js:8391
+#: assets/js/admin.js:8395
 msgid "Remix JS"
 msgstr ""
 
-#: assets/js/admin.js:8397
+#: assets/js/admin.js:8401
 msgid "Sanity"
 msgstr ""
 
-#: assets/js/admin.js:8400
+#: assets/js/admin.js:8404
 msgid "Signal App"
 msgstr ""
 
-#: assets/js/admin.js:8412
+#: assets/js/admin.js:8416
 msgid "Slideshare"
 msgstr ""
 
-#: assets/js/admin.js:8418
+#: assets/js/admin.js:8422
 msgid "Soundcloud"
 msgstr ""
 
-#: assets/js/admin.js:8421
+#: assets/js/admin.js:8425
 msgid "SpaceX"
 msgstr ""
 
-#: assets/js/admin.js:8427
+#: assets/js/admin.js:8431
 msgid "Spotify Alt"
 msgstr ""
 
-#: assets/js/admin.js:8433
+#: assets/js/admin.js:8437
 msgid "Stackoverflow"
 msgstr ""
 
-#: assets/js/admin.js:8436
+#: assets/js/admin.js:8440
 msgid "Statista"
 msgstr ""
 
-#: assets/js/admin.js:8445
+#: assets/js/admin.js:8449
 msgid "Stumbleupon"
 msgstr ""
 
-#: assets/js/admin.js:8448
+#: assets/js/admin.js:8452
 msgid "Supabase"
 msgstr ""
 
-#: assets/js/admin.js:8451
+#: assets/js/admin.js:8455
 msgid "Svelte"
 msgstr ""
 
-#: assets/js/admin.js:8457
+#: assets/js/admin.js:8461
 msgid "Tailwindcss"
 msgstr ""
 
-#: assets/js/admin.js:8463
+#: assets/js/admin.js:8467
 msgid "Tesla"
 msgstr ""
 
-#: assets/js/admin.js:8469
+#: assets/js/admin.js:8473
 msgid "TikTok Alt"
 msgstr ""
 
-#: assets/js/admin.js:8472
+#: assets/js/admin.js:8476
 msgid "Toyota"
 msgstr ""
 
-#: assets/js/admin.js:8481
+#: assets/js/admin.js:8485
 msgid "Turborepo"
 msgstr ""
 
-#: assets/js/admin.js:8487
+#: assets/js/admin.js:8491
 msgid "Twitter Old"
 msgstr ""
 
-#: assets/js/admin.js:8490
+#: assets/js/admin.js:8494
 msgid "Typescript"
 msgstr ""
 
-#: assets/js/admin.js:8496
+#: assets/js/admin.js:8500
 msgid "Uber Symbol"
 msgstr ""
 
-#: assets/js/admin.js:8505
+#: assets/js/admin.js:8509
 msgid "Vercel"
 msgstr ""
 
-#: assets/js/admin.js:8511
+#: assets/js/admin.js:8515
 msgid "Visa"
 msgstr ""
 
-#: assets/js/admin.js:8514
+#: assets/js/admin.js:8518
 msgid "Vite"
 msgstr ""
 
-#: assets/js/admin.js:8520
+#: assets/js/admin.js:8524
 msgid "VMware"
 msgstr ""
 
-#: assets/js/admin.js:8523
+#: assets/js/admin.js:8527
 msgid "Volkswagen"
 msgstr ""
 
-#: assets/js/admin.js:8526
+#: assets/js/admin.js:8530
 msgid "VS Code"
 msgstr ""
 
-#: assets/js/admin.js:8529
+#: assets/js/admin.js:8533
 msgid "Vuejs"
 msgstr ""
 
-#: assets/js/admin.js:8535
+#: assets/js/admin.js:8539
 msgid "Webhooks"
 msgstr ""
 
-#: assets/js/admin.js:8547
+#: assets/js/admin.js:8551
 msgid "Wise"
 msgstr ""
 
-#: assets/js/admin.js:8553
+#: assets/js/admin.js:8557
 msgid "X"
 msgstr ""
 
-#: assets/js/admin.js:8556
+#: assets/js/admin.js:8560
 msgid "XAMPP"
 msgstr ""
 
-#: assets/js/admin.js:8562
+#: assets/js/admin.js:8566
 msgid "XRP"
 msgstr ""
 
-#: assets/js/admin.js:8571
+#: assets/js/admin.js:8575
 msgid "YCombinator"
 msgstr ""
 
-#: assets/js/admin.js:8577
+#: assets/js/admin.js:8581
 msgid "YouTube Kids"
 msgstr ""
 
-#: assets/js/admin.js:8580
+#: assets/js/admin.js:8584
 msgid "YouTube Music"
 msgstr ""
 
-#: assets/js/admin.js:8583
+#: assets/js/admin.js:8587
 msgid "Zapier"
 msgstr ""
 
-#: assets/js/admin.js:8586
+#: assets/js/admin.js:8590
 msgid "Zoom"
 msgstr ""
 
-#: assets/js/admin.js:8597
+#: assets/js/admin.js:8601
 msgid "Sticky Social Icons Settings"
 msgstr ""
 
-#: assets/js/admin.js:8614
+#: assets/js/admin.js:8618
 msgid "Enable or disable the sticky social icons."
 msgstr ""
 
-#: assets/js/admin.js:8626
+#: assets/js/admin.js:8630
 msgid "Icons Style"
 msgstr ""
 
-#: assets/js/admin.js:8640
+#: assets/js/admin.js:8644
 msgid "Select the social icons style on the frontend."
 msgstr ""
 
-#: assets/js/admin.js:8652
+#: assets/js/admin.js:8656
 msgid "Social Icons"
 msgstr ""
 
-#: assets/js/admin.js:8681
+#: assets/js/admin.js:8685
 msgid "Enter URL"
 msgstr ""
 
-#: assets/js/admin.js:8732
+#: assets/js/admin.js:8736
 msgid "Add New"
 msgstr ""
 
-#: assets/js/admin.js:8736
+#: assets/js/admin.js:8740
 msgid "Icon Menu Background Color"
 msgstr ""
 
-#: assets/js/admin.js:8766
+#: assets/js/admin.js:8770
 msgid "Icon Background Color"
 msgstr ""
 
-#: assets/js/admin.js:8826
+#: assets/js/admin.js:8830
 msgid "Right"
 msgstr ""
 
-#: assets/js/admin.js:8829
+#: assets/js/admin.js:8833
 msgid "Left"
 msgstr ""
 
-#: assets/js/admin.js:8833
+#: assets/js/admin.js:8837
 msgid "Top"
 msgstr ""
 
-#: assets/js/admin.js:8836
+#: assets/js/admin.js:8840
 msgid "Bottom"
 msgstr ""
 
-#: assets/js/admin.js:8908
+#: assets/js/admin.js:8912
 msgid "Sticky Table of Contents Settings"
 msgstr ""
 
-#: assets/js/admin.js:8928
+#: assets/js/admin.js:8932
 msgid "Enable or disable the table of contents."
 msgstr ""
 
-#: assets/js/admin.js:8932
+#: assets/js/admin.js:8936
 msgid "TOC Post Type"
 msgstr ""
 
-#: assets/js/admin.js:8949
-#: assets/js/admin.js:8969
+#: assets/js/admin.js:8953
+#: assets/js/admin.js:8973
 msgid "Heading text shown in both the inline block and the sidebar."
 msgstr ""
 
-#: assets/js/admin.js:8957
+#: assets/js/admin.js:8961
 msgid "TOC Title"
 msgstr ""
 
-#: assets/js/admin.js:8973
+#: assets/js/admin.js:8977
 msgid "Content Selector"
 msgstr ""
 
-#: assets/js/admin.js:8985
+#: assets/js/admin.js:8989
 msgid "CSS selector of the article wrapper table of contents will scan for headings."
 msgstr ""
 
-#: assets/js/admin.js:8987
+#: assets/js/admin.js:8991
 msgid "Content Parsing"
 msgstr ""
 
-#: assets/js/admin.js:8992
+#: assets/js/admin.js:8996
 msgid "Heading Levels"
 msgstr ""
 
-#: assets/js/admin.js:9004
+#: assets/js/admin.js:9008
 msgid "Which heading tags table of contents will detect. At least one must be selected."
 msgstr ""
 
-#: assets/js/admin.js:9008
+#: assets/js/admin.js:9012
 msgid "Max Depth"
 msgstr ""
 
-#: assets/js/admin.js:9011
+#: assets/js/admin.js:9015
 msgid "H2 Only"
 msgstr ""
 
-#: assets/js/admin.js:9014
+#: assets/js/admin.js:9018
 msgid "H2 + H3"
 msgstr ""
 
-#: assets/js/admin.js:9017
+#: assets/js/admin.js:9021
 msgid "H2 + H3 + H4"
 msgstr ""
 
-#: assets/js/admin.js:9031
+#: assets/js/admin.js:9035
 msgid "Maximum nesting depth visible in the TOC. Deeper headings are still given IDs but are hidden."
 msgstr ""
 
-#: assets/js/admin.js:9035
+#: assets/js/admin.js:9039
 msgid "Minimum Headings"
 msgstr ""
 
-#: assets/js/admin.js:9050
+#: assets/js/admin.js:9054
 msgid "Minimum number of headings required before any TOC is rendered."
 msgstr ""
 
-#: assets/js/admin.js:9054
+#: assets/js/admin.js:9058
 msgid "Section Numbers"
 msgstr ""
 
-#: assets/js/admin.js:9065
+#: assets/js/admin.js:9069
 msgid "Prepend nested numbers (e.g. \"1.\", \"1.2.\") before each TOC link."
 msgstr ""
 
-#: assets/js/admin.js:9069
+#: assets/js/admin.js:9073
 msgid "Scroll Offset (px)"
 msgstr ""
 
-#: assets/js/admin.js:9084
+#: assets/js/admin.js:9088
 msgid "Pixels subtracted from the scroll position to account for a sticky header."
 msgstr ""
 
-#: assets/js/admin.js:9088
+#: assets/js/admin.js:9092
 msgid "Scroll Behaviour"
 msgstr ""
 
-#: assets/js/admin.js:9091
+#: assets/js/admin.js:9095
 msgid "Smooth"
 msgstr ""
 
-#: assets/js/admin.js:9094
+#: assets/js/admin.js:9098
 msgid "Instant"
 msgstr ""
 
-#: assets/js/admin.js:9108
+#: assets/js/admin.js:9112
 msgid "Animation style when clicking a TOC link."
 msgstr ""
 
-#: assets/js/admin.js:9110
+#: assets/js/admin.js:9114
 msgid "Inline TOC Block"
 msgstr ""
 
-#: assets/js/admin.js:9115
+#: assets/js/admin.js:9119
 msgid "Show Inline Block"
 msgstr ""
 
-#: assets/js/admin.js:9126
+#: assets/js/admin.js:9130
 msgid "Inject a collapsible TOC block inside the article content (above the first paragraph)."
 msgstr ""
 
-#: assets/js/admin.js:9134
+#: assets/js/admin.js:9138
 msgid "Start Collapsed"
 msgstr ""
 
-#: assets/js/admin.js:9145
+#: assets/js/admin.js:9149
 msgid "Open the inline block collapsed by default. Visitors can expand it on click."
 msgstr ""
 
-#: assets/js/admin.js:9147
+#: assets/js/admin.js:9151
 msgid "Sticky Sidebar & Topnav"
 msgstr ""
 
-#: assets/js/admin.js:9152
+#: assets/js/admin.js:9156
 msgid "Sticky"
 msgstr ""
 
-#: assets/js/admin.js:9163
+#: assets/js/admin.js:9167
 msgid "Sticky sidebar or topnav."
 msgstr ""
 
-#: assets/js/admin.js:9185
+#: assets/js/admin.js:9189
 msgid "Pin the topnav chip to the top or bottom of the viewport."
 msgstr ""
 
-#: assets/js/admin.js:9185
+#: assets/js/admin.js:9189
 msgid "Pin the sidebar to the left or right side of the viewport."
 msgstr ""
 
-#: assets/js/admin.js:9196
+#: assets/js/admin.js:9200
 msgid "Accent Color"
 msgstr ""
 
-#: assets/js/admin.js:9207
+#: assets/js/admin.js:9211
 msgid "Primary accent colour used for active links, progress bar, and highlights (CSS var --stoc-color)."
 msgstr ""
 
-#: assets/js/admin.js:9222
+#: assets/js/admin.js:9226
 msgid "Widget background colour (CSS var --stoc-color-bg). Leave as-is to follow the active preset."
 msgstr ""
 
-#: assets/js/admin.js:9226
+#: assets/js/admin.js:9230
 msgid "Border Radius (px)"
 msgstr ""
 
-#: assets/js/admin.js:9241
+#: assets/js/admin.js:9245
 msgid "Border radius of the widget (CSS var --stoc-border-radius)."
 msgstr ""
 
-#: assets/js/admin.js:9284
+#: assets/js/admin.js:9288
 msgid "Reset Data"
 msgstr ""
 
-#: assets/js/admin.js:9292
+#: assets/js/admin.js:9296
 msgid "Reset"
 msgstr ""
 
-#: assets/js/admin.js:9294
+#: assets/js/admin.js:9298
 msgid "Reset all settings to default."
 msgstr ""
 
-#: assets/js/admin.js:9298
+#: assets/js/admin.js:9302
 msgid "Delete Data"
 msgstr ""
 
-#: assets/js/admin.js:9309
+#: assets/js/admin.js:9313
 msgid "Delete all settings on plugin uninstall."
 msgstr ""
 
-#: assets/js/admin.js:9351
+#: assets/js/admin.js:9355
 msgid "Experimental"
 msgstr ""
 
-#: assets/js/admin.js:9361
+#: assets/js/admin.js:9365
 msgid "Experimental — behavior can vary by theme, please test after enabling."
 msgstr ""
 
-#: assets/js/admin.js:9381
+#: assets/js/admin.js:9385
 msgid "Genaral"
 msgstr ""
 
-#: assets/js/admin.js:9476
+#: assets/js/admin.js:9480
 msgid "Selector captured."
 msgstr ""
 
-#: assets/js/admin.js:9476
+#: assets/js/admin.js:9480
 msgid "Selector captured — matches"
 msgstr ""
 
-#: assets/js/admin.js:9476
+#: assets/js/admin.js:9480
 msgid "elements on the page."
 msgstr ""
 
-#: assets/js/admin.js:9490
+#: assets/js/admin.js:9494
 msgid "Pick Your Logo Image"
 msgstr ""
 
-#: assets/js/admin.js:9490
+#: assets/js/admin.js:9494
 msgid "Pick Your Sticky Header"
 msgstr ""
 
-#: assets/js/admin.js:9491
+#: assets/js/admin.js:9495
 msgid "Hover over your site below and click your logo — hovering near it (e.g. its link wrapper) also works, the actual `<img>` is always what gets picked. Press Esc to cancel."
 msgstr ""
 
-#: assets/js/admin.js:9491
+#: assets/js/admin.js:9495
 msgid "Hover over your site below and click your header (or use \"Select Parent\" if the click lands on something inside it, like your logo). Press Esc to cancel."
 msgstr ""
 
-#: assets/js/admin.js:9491
+#: assets/js/admin.js:9495
 msgid "Your site"
 msgstr ""
 
-#: assets/js/admin.js:9491
+#: assets/js/admin.js:9495
 msgid "This site can't be previewed in a frame here."
 msgstr ""
 
-#: assets/js/admin.js:9491
+#: assets/js/admin.js:9495
 msgid "Open in a New Tab to Pick"
 msgstr ""
 
-#: assets/js/block-editor.js:43
+#: assets/js/block-editor.js:46
 msgid "Enable Fixed Widget"
 msgstr ""
 
-#: assets/js/block-editor.js:50
+#: assets/js/block-editor.js:53
 msgid "Make this widget a fixed widget."
 msgstr ""
 
-#: assets/js/sticky-notes.js:112
+#: assets/js/sticky-notes.js:115
 msgid "Type your note…"
 msgstr ""
 
-#: assets/js/sticky-notes.js:136
+#: assets/js/sticky-notes.js:139
 msgid "Delete this note?"
 msgstr ""
 
-#: assets/js/sticky-notes.js:527
+#: assets/js/sticky-notes.js:530
 msgid "Add sticky note"
 msgstr ""

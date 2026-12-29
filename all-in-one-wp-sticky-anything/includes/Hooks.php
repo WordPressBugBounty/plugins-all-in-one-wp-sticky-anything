@@ -18,6 +18,8 @@ class Hooks {
 		add_action('in_widget_form', array($this, 'add_widget_option'), 10, 3);
 		add_action('widget_update_callback', array($this, 'widget_update'), 10, 3);
 		add_filter('dynamic_sidebar_params', array($this, 'add_fixed_widget_attribute'));
+		add_filter('register_block_type_args', array($this, 'register_fixed_widget_block_attribute'));
+		add_filter('render_block', array($this, 'render_fixed_widget_block'), 10, 2);
 	}
 
 	/**
@@ -470,6 +472,55 @@ class Hooks {
 		return $instance;
 	}
 
+
+	/**
+	 * Register the `fixedWidget` attribute on every block, on the server too.
+	 *
+	 * The block editor script adds this attribute in the browser. Server-side rendered blocks (Latest Comments,
+	 * Archives and so on) are previewed through the REST API, which rejects any attribute the server does not
+	 * know ("fixedWidget is not a valid property of Object"), so the server has to know it as well.
+	 *
+	 * @param array $args Block type arguments.
+	 *
+	 * @return array
+	 *
+	 * @since 1.2.3
+	 */
+	public function register_fixed_widget_block_attribute($args) {
+		if (! isset($args['attributes']) || ! is_array($args['attributes'])) {
+			$args['attributes'] = array();
+		}
+
+		if (! isset($args['attributes']['fixedWidget'])) {
+			$args['attributes']['fixedWidget'] = array(
+				'type'    => 'boolean',
+				'default' => false,
+			);
+		}
+
+		return $args;
+	}
+
+	/**
+	 * Mark a server-side rendered block as a fixed widget.
+	 *
+	 * Blocks saved as HTML get the data attribute from the editor script. Blocks rendered by PHP do not, so it is
+	 * added here, as a wrapper the front end script looks for.
+	 *
+	 * @param string $content Rendered block.
+	 * @param array  $block   Parsed block.
+	 *
+	 * @return string
+	 *
+	 * @since 1.2.3
+	 */
+	public function render_fixed_widget_block($content, $block) {
+		if (empty($block['attrs']['fixedWidget']) || '' === trim((string) $content) || false !== strpos($content, 'data-ai1wpsa-fixed')) {
+			return $content;
+		}
+
+		return '<div data-ai1wpsa-fixed="true">' . $content . '</div>';
+	}
 
 	/**
 	 * Add a fixed widget attribute to a widget.

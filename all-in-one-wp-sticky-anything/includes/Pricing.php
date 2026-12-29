@@ -140,7 +140,6 @@ class Pricing {
             'plans'         => $plans,
             'compare'       => $compare,
             'faq'           => $faq,
-            'url'           => '#',
         );
     }
 }

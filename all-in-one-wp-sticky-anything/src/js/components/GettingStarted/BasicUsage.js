@@ -41,7 +41,7 @@ export default function BasicUsage() {
                     </div>
 
                     <div class="settings-col">
-                        {/* <iframe width="100%" height="315" src="https://www.youtube.com/embed/Y-x0efG1seA?si=1ts_suH0PKZJddXi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> */}
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/ZvacCQDD1WM" title="Fixed Widget in WordPress" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                 </div>
                 {/* sticky header stop here */}

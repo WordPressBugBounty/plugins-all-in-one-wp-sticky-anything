@@ -2,9 +2,9 @@
 Contributors: monzuralam
 Tags: sticky header, sticky menu, fixed sidebar, sticky sidebar, social icons
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -153,6 +153,12 @@ Example: `<div class="sticky">I am stikcy</div>`
 
 Open any page with Elementor → Select a container or section → Go to the **Advanced Tab** → **Sticky Anything** → Enable Sticky Settings.
 
+= How to Make a Fixed Widget in WordPress =
+
+[youtube https://youtu.be/ZvacCQDD1WM]
+
+Go to **Settings > Sticky Anything > Fixed Widget** and turn it on. Then open **Appearance > Widgets**, pick a widget and turn on **Fixed Widget**.
+
 = Credits =
 Plugin integrates magnificent [Theia Sticky Sidebar][https://github.com/WeCodePixels/theia-sticky-sidebar] v1.7.0 javascript code (Released under the MIT license, Copyright 2013-2016 WeCodePixels and other contributors) with WordPress.
 
@@ -251,6 +257,13 @@ Please use the support forum.
 
 
 == Changelog ==
+= 1.2.3 (29-12-2026) =
+* **New:** The Fixed Widget now stops above the footer instead of covering it, and keeps its place when you resize the window.
+* **Fix:** Block widgets such as Latest Comments no longer fail with "fixedWidget is not a valid property" in Appearance > Widgets, and can be set as a Fixed Widget.
+* **Fix:** The cookie banner now stays above the chat button, forms button and other sticky elements, so nothing covers Accept and Reject.
+* **Fix:** The Pricing page no longer has a button that goes nowhere.
+* **Fix:** The review notice no longer makes admin pages scroll sideways on phones.
+
 = 1.2.2 (27-11-2026) =
 * **New:** A Pricing page with the Pro plans and a Free vs Pro comparison. Hidden when Pro is active.
 * **New:** An early-bird offer card under the settings tabs. Never shown with Pro active.
